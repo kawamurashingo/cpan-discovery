@@ -20,3 +20,11 @@
 - Record release and commit dates independently. Do not infer abandonment from age or promise active maintenance from a non-archived repository.
 - Separate reverse dependencies, Perl-core inclusion and sourced production case studies. CPAN dependency counts do not establish the backend used, number of companies or production installations.
 - Update `checkedAt`, `displayDate`, source links and evidence together only after refreshing every fact in the snapshot. Keep dated history in `CHANGELOG.md`.
+
+## Help visitors choose Perl for a real task
+
+- Lead with a concrete problem, a complete script, its input/output and the commands needed to try it. Explain the setup cost and where the module is useful.
+- Map familiar Python/Ruby names to starting points for the same task. Do not imply interchangeable APIs, identical feature sets or measured superiority without a reproducible comparison.
+- Present specific benefits such as core inclusion or a Pure Perl parser with primary documentation. Do not generalize those benefits to every CPAN module or every deployment environment.
+- Keep one recipe source for displayed/copied/downloaded code and execution checks. Publish the interpreter, module versions and the exact test scope; separate fixtures and example output from live service results.
+- Preserve the dated catalogue evidence and its unknown states. A successful small recipe is not a full test suite, support matrix, security review or production case study.

@@ -1,10 +1,10 @@
 # CPAN Discovery
 
-Find great modules, not just popular ones. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
+Your next useful script starts here. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
 
 ## Preview
 
-Open `index.html` in a browser. No dependencies or build step. English is the default; Japanese is available via the language switch. Search filters the displayed candidates by purpose, bilingual keywords, Perl requirements, dated security evidence, maintenance signals and adoption evidence. Filtered URLs can be bookmarked or shared. Initial entries are documentation-based previews, not verified recommendations.
+Open `index.html` in a browser. No dependencies or build step. English is the default; Japanese is available via the language switch. Search filters the displayed candidates by purpose, bilingual keywords, Perl requirements, dated security evidence, maintenance signals and adoption evidence. Filtered URLs can be bookmarked or shared. Catalogue entries remain documentation-based previews. The separate starter recipes have scoped local execution checks described in RECIPE_CHECKS.md.
 
 ## Public website
 
@@ -22,6 +22,25 @@ GitHub is the canonical source and revision history. The requested public host i
 
 For a self-contained HTML export, run `python3 tools/export_site.py` from the repository root. The output is `dist/index.html`. Deploy the generated `dist/index.html` through the supported Sites publishing workflow; the script does not publish anything. Set `.openai/hosting.json` in the deployment checkout to the existing Sites project ID above and `static.directory` to `dist`. Keep GitHub as the canonical source; Sites stores a deployment copy. Verify the resulting site in the browser before recording a new deployment.
 
+## Start with a task, Python or Ruby
+
+The home page leads with three complete Perl starter scripts: quoted CSV parsing, an HTTP GET, and data inspection using core Data::Dumper. Visitors can start with a task or familiar Python/Ruby names, copy or download the script, view its output, and see project-local installation/run commands. Each recipe explains where it fits and links to documentation and the relevant catalogue candidate. Shared recipe links preserve language, origin and recipe selection.
+
+This is task guidance, not a claim of API equivalence or universal language superiority. Python/Ruby names are also searchable aliases; exact familiar names rank ahead of partial module-name matches. Existing compatibility, vulnerability, maintenance and adoption filters remain available. Advanced evidence is progressively disclosed so a visitor can try a useful example first.
+
+- `recipes.js`: the single source for recipe code, commands, bilingual text and illustrative output.
+- `onramp.js`: accessible task/origin controls, clipboard feedback, script download and sharing.
+- `RECIPE_CHECKS.md`: exact local checks and their limits.
+
+Run the execution checks with Perl, Text::CSV_PP 2.06 and HTTP::Tiny 0.096 available:
+
+```sh
+cpanm --local-lib-contained ./local Text::CSV@2.06 HTTP::Tiny@0.096
+PERL5LIB=local/lib/perl5 node --test tests/search.test.cjs tests/recipes.test.cjs
+```
+
+The HTTP execution check uses a local fixture; it does not contact the public HTTPS example. The site does not execute Perl in the browser. The existing catalogue test-evidence filter continues to require sourced module/environment records; a starter recipe check is not imported as a comprehensive compatibility result.
+
 ## Search and evidence
 
 - `index.html`: equivalent English/Japanese editorial cards and accessible filter controls.
@@ -32,7 +51,7 @@ For a self-contained HTML export, run `python3 tools/export_site.py` from the re
 
 Search accepts module names, Japanese/English use cases, full-width characters and recorded CVE IDs. Filters combine with AND; keywords can use all-word or any-word matching. Empty states offer changes that actually produce results. English is the default for new visitors; shared URLs explicitly preserve language and all search conditions.
 
-Perl filters distinguish declared minimums from sourced test records for a Perl series. No verified test records or production case studies are currently stored. Missing evidence never satisfies a confirmed-evidence filter. CPANSA checks are tied to the listed distribution version; no matching record is not a safety guarantee or a dependency audit, and the negative result expires after 30 days. Release/commit recency is an observable signal, not an automatic maintained/unmaintained label. Reverse-dependency counts are distribution-level snapshots, not company or production-installation counts.
+Perl filters distinguish declared minimums from sourced test records for a Perl series. No comprehensive module/environment test records or production case studies are currently stored in the catalogue; starter recipe checks are documented separately. Missing evidence never satisfies a confirmed-evidence filter. CPANSA checks are tied to the listed distribution version; no matching record is not a safety guarantee or a dependency audit, and the negative result expires after 30 days. Release/commit recency is an observable signal, not an automatic maintained/unmaintained label. Reverse-dependency counts are distribution-level snapshots, not company or production-installation counts.
 
 ## Maintenance
 
