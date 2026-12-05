@@ -10,11 +10,11 @@ Open `index.html` in a browser. No dependencies or build step. English is the de
 
 [CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
 
-Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site.
+Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.5 task recipes were published and checked at the public URL on 2026-12-06 (JST).
 
-- Website source commit: [`8a00f808cb6280cc56ab9918babab43ad5e06e16`](https://github.com/kawamurashingo/cpan-discovery/commit/8a00f808cb6280cc56ab9918babab43ad5e06e16)
+- Website source commit: [`468066322d2a44e0b2424d7cbc2ac32fd11d9e37`](https://github.com/kawamurashingo/cpan-discovery/commit/468066322d2a44e0b2424d7cbc2ac32fd11d9e37)
 - Sites project ID: `appgprj_6b149139cfa4819180d6681904dda0a7`
-- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_130255548f308191b2001230caa7e448`
+- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_e4e01db808c881918c9d515ac1e47729`
 
 ## Publish with ChatGPT Sites
 
