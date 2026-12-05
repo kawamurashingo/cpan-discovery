@@ -1,0 +1,51 @@
+name: Verify discovery registry and Perl recipes
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    name: Perl ${{ matrix.perl }} on Linux
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        perl: ['5.40', '5.42', '5.44']
+    env:
+      CPAN_DISCOVERY_SOURCE_REVISION: ${{ github.event.pull_request.head.sha || github.sha }}
+      PERL5LIB: local/lib/perl5
+    steps:
+      - name: Check out the exact tested source
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - name: Set up Node for the registry and test runner
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Set up Perl
+        uses: shogo82148/actions-setup-perl@5ea674d4659deeadfc66a192e90a239404c012f2 # v1
+        with:
+          perl-version: ${{ matrix.perl }}
+          enable-modules-cache: false
+      - name: Install the exact recipe runtime versions locally
+        run: cpanm --local-lib-contained local --mirror https://cpan.metacpan.org --mirror-only Text::CSV@2.06 HTTP::Tiny@0.096
+      - name: Validate every published recipe and write scoped execution evidence
+        if: always()
+        run: node tools/check.cjs reports/recipe-checks.json
+      - name: Check the complete static export
+        run: python3 tools/export_site.py
+      - name: Retain the actual environment and execution result
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: recipe-checks-perl-${{ matrix.perl }}
+          path: reports/recipe-checks.json
+          retention-days: 14
+          if-no-files-found: warn
+

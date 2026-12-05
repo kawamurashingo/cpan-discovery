@@ -2,6 +2,7 @@
 """Build a self-contained HTML export for manual or supported Sites import."""
 from pathlib import Path
 import argparse
+import subprocess
 
 root = Path(__file__).resolve().parent.parent
 parser = argparse.ArgumentParser(description=__doc__)
@@ -27,5 +28,6 @@ if html.count("</body>") != 1:
 html = html.replace("</body>", "".join("<script>" + js + "</script>" for _, js in scripts) + "</body>")
 output = Path(args.output)
 output.parent.mkdir(parents=True, exist_ok=True)
+subprocess.run(["node", str(root / "tools/export_registry.cjs"), str(output.resolve().parent)], check=True)
 output.write_text(html, encoding="utf-8")
 print(output)

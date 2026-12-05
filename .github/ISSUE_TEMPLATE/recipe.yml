@@ -1,0 +1,38 @@
+name: Propose a practical Perl solution
+description: Add a task with reproducible input, output and primary sources.
+title: "[Recipe] "
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Concrete task and intended users
+      description: Explain the real problem and why a Perl solution is useful.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Module versions and primary documentation
+      description: Link release/source documentation and identify any maintainer relationship.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Complete input, script, output and setup
+      description: Include the full example and the commands needed to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Actual checks and limitations
+      description: Record Perl/OS/module versions, scope, failed checks and unknowns. Unverified proposals are welcome when labelled honestly.
+    validations:
+      required: true
+  - type: textarea
+    id: mapping
+    attributes:
+      label: Familiar Python/Ruby starting points and translations
+      description: Describe task-specific differences and provide or request English/Japanese wording.
+

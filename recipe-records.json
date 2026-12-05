@@ -1,0 +1,95 @@
+{
+  "csv": {
+    "domain": "data-processing",
+    "input": {
+      "kind": "embedded-data",
+      "text": "alpha,\"Tokyo, Japan\"\nbeta,Osaka\n"
+    },
+    "runtimeDependencies": [
+      {
+        "module": "Text::CSV_PP",
+        "distribution": "Text-CSV",
+        "version": "2.06",
+        "origin": "cpan",
+        "source": "https://metacpan.org/release/ISHIGAKI/Text-CSV-2.06"
+      }
+    ],
+    "check": {
+      "protocol": "script-output-v1"
+    },
+    "verificationEvidence": {
+      "status": "checked-example",
+      "checkedAt": "2026-12-06",
+      "source": "https://github.com/kawamurashingo/cpan-discovery/blob/468066322d2a44e0b2424d7cbc2ac32fd11d9e37/RECIPE_CHECKS.md",
+      "environment": {
+        "perl": "5.40.1",
+        "os": "Linux",
+        "architecture": "x86_64"
+      },
+      "scope": "script-output-v1",
+      "codeSha256": "257fe0f4aabb05b50e1f1b3b05f1f14d4c6ff99e21a31e8695f8e26ec479fb84"
+    }
+  },
+  "http": {
+    "domain": "service-integration",
+    "input": {
+      "kind": "loopback-http",
+      "successStatus": 200,
+      "errorStatus": 503
+    },
+    "runtimeDependencies": [
+      {
+        "module": "HTTP::Tiny",
+        "distribution": "HTTP-Tiny",
+        "version": "0.096",
+        "origin": "cpan",
+        "source": "https://metacpan.org/release/HAARG/HTTP-Tiny-0.096"
+      }
+    ],
+    "check": {
+      "protocol": "http-fixture-v1"
+    },
+    "verificationEvidence": {
+      "status": "checked-example",
+      "checkedAt": "2026-12-06",
+      "source": "https://github.com/kawamurashingo/cpan-discovery/blob/468066322d2a44e0b2424d7cbc2ac32fd11d9e37/RECIPE_CHECKS.md",
+      "environment": {
+        "perl": "5.40.1",
+        "os": "Linux",
+        "architecture": "x86_64"
+      },
+      "scope": "http-fixture-v1",
+      "codeSha256": "2980c184f4a1820e7ac51d0b671610dec18807609033bf7acfece05ed6ddf0e4"
+    }
+  },
+  "inspect": {
+    "domain": "developer-tools",
+    "input": {
+      "kind": "inline"
+    },
+    "runtimeDependencies": [
+      {
+        "module": "Data::Dumper",
+        "distribution": null,
+        "version": null,
+        "origin": "perl-core",
+        "source": "https://perldoc.perl.org/Data::Dumper"
+      }
+    ],
+    "check": {
+      "protocol": "script-output-v1"
+    },
+    "verificationEvidence": {
+      "status": "checked-example",
+      "checkedAt": "2026-12-06",
+      "source": "https://github.com/kawamurashingo/cpan-discovery/blob/468066322d2a44e0b2424d7cbc2ac32fd11d9e37/RECIPE_CHECKS.md",
+      "environment": {
+        "perl": "5.40.1",
+        "os": "Linux",
+        "architecture": "x86_64"
+      },
+      "scope": "script-output-v1",
+      "codeSha256": "78aa7f339d9c351260dc52ced8937fdbd4b789c19df5d1da80b30d68e5b6e6d9"
+    }
+  }
+}

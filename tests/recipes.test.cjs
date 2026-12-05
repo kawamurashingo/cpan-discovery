@@ -30,43 +30,39 @@ async function runRecipe(recipe, args = []) {
   }
 }
 
-test('CSV recipe really parses the quoted comma and matches the published output', async () => {
-  const recipe = recipes.find(r => r.id === 'csv');
-  const result = await runRecipe(recipe);
-  assert.equal(result.stderr, '');
-  assert.equal(result.code, 0);
-  assert.equal(result.stdout, recipe.output);
-});
+const { buildRegistry } = require('../lib/registry.cjs');
 
-test('core data recipe runs without installing Data::Printer and matches its output', async () => {
-  const recipe = recipes.find(r => r.id === 'inspect');
-  const result = await runRecipe(recipe);
-  assert.equal(result.stderr, '');
-  assert.equal(result.code, 0);
-  assert.equal(result.stdout, recipe.output);
-});
-
-test('HTTP recipe handles both successful and failed local HTTP responses', async () => {
-  const server = http.createServer((request, response) => {
-    response.writeHead(request.url === '/ok' ? 200 : 503, { 'Content-Type': 'text/plain' });
-    response.end('fixture\n');
+// Every published recipe is exercised. Unknown protocols fail the registry gate.
+for (const recipe of buildRegistry().recipes) {
+  test('published recipe executes: ' + recipe.id + ' / ' + recipe.check.protocol, async () => {
+    if (recipe.check.protocol === 'script-output-v1') {
+      const result = await runRecipe(recipe);
+      assert.equal(result.stderr, '');
+      assert.equal(result.code, 0);
+      assert.equal(result.stdout, recipe.output);
+      return;
+    }
+    assert.equal(recipe.check.protocol, 'http-fixture-v1');
+    const server = http.createServer((request, response) => {
+      response.writeHead(request.url === '/ok' ? 200 : 503, { 'Content-Type': 'text/plain' });
+      response.end('fixture\n');
+    });
+    await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
+    try {
+      const base = 'http://127.0.0.1:' + server.address().port;
+      const ok = await runRecipe(recipe, [base + '/ok']);
+      assert.equal(ok.code, 0, ok.stderr);
+      assert.equal(ok.stderr, '');
+      assert.equal(ok.stdout, recipe.output);
+      const failed = await runRecipe(recipe, [base + '/fail']);
+      assert.notEqual(failed.code, 0);
+      assert.equal(failed.stdout, '');
+      assert.match(failed.stderr, /^HTTP 503:/);
+    } finally {
+      await new Promise(resolve => server.close(resolve));
+    }
   });
-  await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
-  try {
-    const recipe = recipes.find(r => r.id === 'http');
-    const base = 'http://127.0.0.1:' + server.address().port;
-    const ok = await runRecipe(recipe, [base + '/ok']);
-    assert.equal(ok.code, 0);
-    assert.equal(ok.stderr, '');
-    assert.equal(ok.stdout, recipe.output);
-    const failed = await runRecipe(recipe, [base + '/fail']);
-    assert.notEqual(failed.code, 0);
-    assert.equal(failed.stdout, '');
-    assert.match(failed.stderr, /^HTTP 503:/);
-  } finally {
-    await new Promise(resolve => server.close(resolve));
-  }
-});
+}
 
 test('familiar Python and Ruby names lead to candidates for the same task', () => {
   const find = q => engine.search(catalog.modules, { q }, catalog).map(e => e.id);

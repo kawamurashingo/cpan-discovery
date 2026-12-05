@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.6.0-preview — 2026-12-06
+
+- Defined the global north star, initial platform gates and eight prioritised implementation issues in ROADMAP.md and the parent goal issue.
+- Added a versioned public JSON registry and entry contract, exact per-task records, and generated script downloads from the same source.
+- Reject unsafe IDs, incomplete translations, unsupported protocols, metadata overrides and checked-example evidence that no longer matches the script hash.
+- Execute every published recipe through a common protocol harness and write actual interpreter/module versions and test scope to an execution report.
+- Added a GitHub Actions Linux matrix for Perl 5.40, 5.42 and 5.44 with immutable action revisions and retained reports; successful runs are required before calling the matrix verified.
+- Added contribution/correction forms, a PR checklist, an API guide and equivalent English/Japanese links to the shared project.
+
 ## 0.5.0-preview — 2026-12-06
 
 - Added a bilingual, task-first entry point with complete CSV, HTTP and core data-inspection recipes, code copy, script download, example output, setup instructions and shareable recipe links.

@@ -1,6 +1,12 @@
 # CPAN Discovery
 
-Your next useful script starts here. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
+Make Perl a deliberate first choice for practical work. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
+
+## Goal and issue management
+
+[Global goal and tracked issues](https://github.com/kawamurashingo/cpan-discovery/issues/3) · [Roadmap](ROADMAP.md) · [Contribution guide](CONTRIBUTING.md) · [Registry API](API.md)
+
+Build a worldwide, evidence-backed selection and execution platform for Perl. The initial platform gates are 100 recipes across 20 domains and 20 task comparisons; long-term impact targets are documented separately and are not current adoption claims. Work is prioritised and accepted through the linked issues.
 
 ## Preview
 
@@ -20,7 +26,7 @@ Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the st
 
 GitHub is the canonical source and revision history. The requested public host is ChatGPT Sites, not GitHub Pages. Deploy the HTML, CSS and JavaScript from the same Git commit to a separate CPAN Discovery Site, verify the bilingual content and search, and record the public URL and deployed commit once verified. Do not modify the CPAN Rescue site or configure a custom domain without a domain decision. The public URL and deployed website source commit are recorded above. Documentation-only commits may follow that source commit without changing the deployed page.
 
-For a self-contained HTML export, run `python3 tools/export_site.py` from the repository root. The output is `dist/index.html`. Deploy the generated `dist/index.html` through the supported Sites publishing workflow; the script does not publish anything. Set `.openai/hosting.json` in the deployment checkout to the existing Sites project ID above and `static.directory` to `dist`. Keep GitHub as the canonical source; Sites stores a deployment copy. Verify the resulting site in the browser before recording a new deployment.
+For a self-contained HTML export, run `python3 tools/export_site.py` from the repository root. The output includes `dist/index.html`, `/api/v1/` JSON records and matching `/downloads/` script files. Exporting requires Node 22+ and Python 3; visitors need no build tools. Deploy the generated `dist/index.html` through the supported Sites publishing workflow; the script does not publish anything. Set `.openai/hosting.json` in the deployment checkout to the existing Sites project ID above and `static.directory` to `dist`. Keep GitHub as the canonical source; Sites stores a deployment copy. Verify the resulting site in the browser before recording a new deployment.
 
 ## Start with a task, Python or Ruby
 
@@ -36,8 +42,10 @@ Run the execution checks with Perl, Text::CSV_PP 2.06 and HTTP::Tiny 0.096 avail
 
 ```sh
 cpanm --local-lib-contained ./local Text::CSV@2.06 HTTP::Tiny@0.096
-PERL5LIB=local/lib/perl5 node --test tests/search.test.cjs tests/recipes.test.cjs
+PERL5LIB=local/lib/perl5 node tools/check.cjs
 ```
+
+The check runner validates every published execution protocol and writes `reports/recipe-checks.json` with actual versions and scope. GitHub Actions runs the Linux matrix for Perl 5.40, 5.42 and 5.44 with pinned actions; consult its result rather than treating configuration as success.
 
 The HTTP execution check uses a local fixture; it does not contact the public HTTPS example. The site does not execute Perl in the browser. The existing catalogue test-evidence filter continues to require sourced module/environment records; a starter recipe check is not imported as a comprehensive compatibility result.
 
@@ -55,6 +63,6 @@ Perl filters distinguish declared minimums from sourced test records for a Perl 
 
 ## Maintenance
 
-Research weekly; update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the search tests and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
+Research weekly; update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
 
 The source license is not yet selected; confirm licensing before accepting external contributions.
