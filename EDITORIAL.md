@@ -9,3 +9,14 @@
 - Check versions and relevant security notices. Verify evidence before publication. Correct errors transparently, record dates, preserve history.
 - Maintain equivalent English and Japanese content. Separate personal projects from impartial editorial evaluation. Disclose conflicts.
 - This is not official CPAN certification.
+
+## Structured search evidence
+
+- Record facts once in `catalog.js`; do not assign a universal trust/quality score.
+- Minimum Perl requirements must name their basis (release metadata or author documentation). A minimum does not establish a tested environment, upper supported version or interpreter security support.
+- Verified Perl-series test filters require a sourced record with `version`, `source` and, when available, `os`/`architecture`. Report the observed scope without extrapolating to other platforms.
+- Security evidence must identify the exact distribution/version, database commit, lookup time, advisory ranges and affected IDs. A missing distribution entry is not a clean security audit. Do not inherit Text-CSV_XS advisories into Text-CSV or silently apply CPAN results to OS-bundled versions.
+- Store unknowns as `null`, `status: "unknown"`, or an empty verified-evidence list. Never interpret unknown values as false, zero incidents or confirmed compatibility. Negative CPANSA results become expired after 30 days without a fresh review.
+- Record release and commit dates independently. Do not infer abandonment from age or promise active maintenance from a non-archived repository.
+- Separate reverse dependencies, Perl-core inclusion and sourced production case studies. CPAN dependency counts do not establish the backend used, number of companies or production installations.
+- Update `checkedAt`, `displayDate`, source links and evidence together only after refreshing every fact in the snapshot. Keep dated history in `CHANGELOG.md`.

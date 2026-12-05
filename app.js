@@ -1,31 +1,326 @@
 "use strict";
-const sections = [...document.querySelectorAll('[data-lang]')];
-const searchInputs = [...document.querySelectorAll('[data-search]')];
-function filter(query) {
-  const words = query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
-  for (const section of sections) {
-    let count = 0;
-    const cards = [...section.querySelectorAll('article')];
-    for (const card of cards) {
-      const haystack = (card.textContent + ' ' + (card.dataset.keywords || '')).toLocaleLowerCase();
-      card.hidden = !words.every(word => haystack.includes(word));
-      if (!card.hidden) count++;
-    }
-    const empty = section.querySelector('[data-empty]');
-    if (empty) empty.hidden = count !== 0;
-    section.querySelector('[data-count]').textContent = section.dataset.lang === 'ja' ? count + ' / ' + cards.length + ' 件' : count + ' of ' + cards.length + ' modules';
+
+const DiscoverySearch = (() => {
+  const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", match: "all", sort: "relevance", lang: "en" });
+  const choices = {
+    purpose: ["all", "debugging", "csv", "http"], perlMode: ["minimum", "tested"],
+    security: ["all", "no-listed", "affected", "history", "unknown", "stale"],
+    maintenance: ["all", "release-year", "commit-year", "release-older", "archived", "unknown"],
+    adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
+    match: ["all", "any"], sort: ["relevance", "name", "release", "dependents"], lang: ["en", "ja"]
+  };
+  const fold = value => String(value || "").normalize("NFKC").toLowerCase();
+  const compact = value => fold(value).replace(/[^\p{L}\p{N}]+/gu, "");
+  const words = query => fold(query).trim().split(/[\s,、]+/u).map(compact).filter(Boolean);
+
+  function perlParts(value) {
+    const raw = fold(value).trim().replace(/^v/, "");
+    if (!/^5\.\d{1,3}(?:\.\d{1,3})?$/.test(raw)) return null;
+    const parts = raw.split(".").map(Number);
+    return [parts[0], parts[1], parts[2] || 0];
   }
-}
-function lang(value) {
-  document.documentElement.lang = value;
-  for (const section of sections) section.hidden = section.dataset.lang !== value;
-  for (const key of ['en', 'ja']) document.getElementById(key).setAttribute('aria-pressed', String(key === value));
-  try { localStorage.setItem('cpan-discovery-language', value); } catch (_) { /* storage optional */ }
-}
-for (const key of ['en', 'ja']) document.getElementById(key).addEventListener('click', () => lang(key));
-for (const input of searchInputs) input.addEventListener('input', () => {
-  for (const other of searchInputs) if (other !== input) other.value = input.value;
-  filter(input.value);
-});
-try { if (localStorage.getItem('cpan-discovery-language') === 'ja') lang('ja'); } catch (_) { /* storage optional */ }
-filter('');
+  function comparePerl(left, right) {
+    const a = perlParts(left), b = perlParts(right);
+    if (!a || !b) return null;
+    for (let i = 0; i < 3; i++) if (a[i] !== b[i]) return a[i] > b[i] ? 1 : -1;
+    return 0;
+  }
+  function ageDays(date, now) {
+    const parsed = date && Date.parse(date);
+    return Number.isFinite(parsed) ? (now - parsed) / 86400000 : null;
+  }
+  function securityStatus(entry, catalog, now = Date.now()) {
+    const s = entry.security;
+    const age = ageDays(catalog.checkedAt, now);
+    if (!s || !s.source || !catalog.securityDatabase?.commit || !Number.isFinite(catalog.securityMaxAgeDays) || catalog.securityMaxAgeDays <= 0 || s.status !== "reviewed" || s.version !== entry.version || !Array.isArray(s.affected) || !Array.isArray(s.known) || age === null || age < -1) return "unknown";
+    // Existing positive findings remain findings even if the review becomes old.
+    if (s.affected.length) return "affected";
+    if (age > catalog.securityMaxAgeDays) return "stale";
+    return "no-listed";
+  }
+  function cleanState(input = {}) {
+    const state = { ...defaults };
+    state.q = String(input.q || "").slice(0, 300);
+    state.perl = String(input.perl || "").slice(0, 20).trim();
+    for (const [key, values] of Object.entries(choices)) if (values.includes(input[key])) state[key] = input[key];
+    return state;
+  }
+  function fromURL(url, fallbackLanguage = "en") {
+    const params = new URL(url, "https://example.invalid/").searchParams;
+    const input = Object.fromEntries(params);
+    if (!choices.lang.includes(input.lang)) input.lang = fallbackLanguage;
+    return cleanState(input);
+  }
+  function toURL(base, input) {
+    const url = new URL(base, "https://example.invalid/");
+    const state = cleanState(input);
+    for (const key of Object.keys(defaults)) {
+      url.searchParams.delete(key);
+      const value = typeof state[key] === "string" ? state[key].trim() : state[key];
+      if (key === "lang" || value !== defaults[key]) url.searchParams.set(key, value);
+    }
+    return url.href;
+  }
+  function matchesFacets(entry, state, catalog, now) {
+    if (state.purpose !== "all" && entry.purpose !== state.purpose) return false;
+    const target = state.perl && perlParts(state.perl);
+    if (state.perl && !target) return false;
+    if (state.perlMode === "tested") {
+      if (!entry.perl?.tested?.some(test => {
+        const version = perlParts(test.version);
+        return test.source && version && (!target || (version[0] === target[0] && version[1] === target[1]));
+      })) return false;
+    } else if (target) {
+      const comparison = entry.perl?.source ? comparePerl(state.perl, entry.perl.minimum) : null;
+      if (comparison === null || comparison < 0) return false;
+    }
+    const security = securityStatus(entry, catalog, now);
+    if (state.security === "history") {
+      if (!entry.security?.known?.length) return false;
+    } else if (state.security !== "all" && security !== state.security) return false;
+    const releaseAge = entry.release?.source ? ageDays(entry.release.date, now) : null;
+    const commitAge = entry.maintenance?.source ? ageDays(entry.maintenance.commitDate, now) : null;
+    const repositoryKnown = typeof entry.maintenance?.archived === "boolean" && Boolean(entry.maintenance?.repository);
+    if (state.maintenance === "release-year" && !(releaseAge !== null && releaseAge >= 0 && releaseAge <= 365)) return false;
+    if (state.maintenance === "commit-year" && !(commitAge !== null && commitAge >= 0 && commitAge <= 365)) return false;
+    if (state.maintenance === "release-older" && !(releaseAge !== null && releaseAge > 730)) return false;
+    if (state.maintenance === "archived" && (!repositoryKnown || entry.maintenance.archived !== true)) return false;
+    if (state.maintenance === "unknown" && repositoryKnown && releaseAge !== null && commitAge !== null) return false;
+    const adoption = entry.adoption || {};
+    const hasCount = Boolean(adoption.source) && Number.isInteger(adoption.dependents) && adoption.dependents >= 0;
+    if (state.adoption === "dependents-100" && !(hasCount && adoption.dependents >= 100)) return false;
+    if (state.adoption === "dependents-200" && !(hasCount && adoption.dependents >= 200)) return false;
+    if (state.adoption === "core" && !adoption.core?.source) return false;
+    if (state.adoption === "case-study" && !adoption.caseStudies?.some(study => study.source)) return false;
+    if (state.adoption === "unknown" && (hasCount || adoption.core?.source || adoption.caseStudies?.some(study => study.source))) return false;
+    return true;
+  }
+  function search(entries, input, catalog, now = Date.now()) {
+    const state = cleanState(input), terms = words(state.q);
+    const result = entries.map((entry, index) => {
+      const name = compact(entry.id);
+      const aliases = compact(entry.keywords);
+      const haystack = compact([entry.id, entry.distribution, entry.keywords, entry.searchText || "", ...(entry.security?.known || []).flatMap(a => [a.id, a.cve])].join(" "));
+      const hits = terms.map(term => haystack.includes(term));
+      const textMatch = !terms.length || (state.match === "any" ? hits.some(Boolean) : hits.every(Boolean));
+      const score = (compact(state.q) === name ? 1000 : 0) + terms.reduce((sum, term) => sum + (name.includes(term) ? 100 : aliases.includes(term) ? 10 : haystack.includes(term) ? 1 : 0), 0);
+      return { entry, index, score, matches: textMatch && matchesFacets(entry, state, catalog, now) };
+    }).filter(row => row.matches);
+    result.sort((a, b) => {
+      if (state.sort === "name") return a.entry.id.localeCompare(b.entry.id, "en");
+      if (state.sort === "release") return String(b.entry.release?.date || "").localeCompare(String(a.entry.release?.date || "")) || a.index - b.index;
+      if (state.sort === "dependents") return (b.entry.adoption?.dependents ?? -1) - (a.entry.adoption?.dependents ?? -1) || a.index - b.index;
+      return b.score - a.score || a.index - b.index;
+    });
+    return result.map(row => row.entry);
+  }
+  return { defaults, fold, compact, words, perlParts, comparePerl, securityStatus, cleanState, fromURL, toURL, search };
+})();
+
+if (typeof module !== "undefined" && module.exports) module.exports = DiscoverySearch;
+
+if (typeof document !== "undefined") (() => {
+  const catalog = DISCOVERY_CATALOG;
+  const sections = [...document.querySelectorAll("[data-lang]")];
+  const cards = [...document.querySelectorAll("article[data-module]")];
+  const entries = catalog.modules.map(entry => ({ ...entry, searchText: cards.filter(card => card.dataset.module === entry.id).map(card => card.textContent + " " + card.dataset.keywords).join(" ") }));
+  let savedLanguage = "en";
+  try { if (localStorage.getItem("cpan-discovery-language") === "ja") savedLanguage = "ja"; } catch (_) { /* Storage is optional. */ }
+  let state = DiscoverySearch.fromURL(location.href, savedLanguage);
+  const text = {
+    en: {
+      unknown: "Not verified", noListed: "No matching advisory in checked CPANSA snapshot", affected: "Listed version affected by an advisory", stale: "Review older than 30 days; recheck needed",
+      perl: "Minimum Perl", docs: "author documentation", metadata: "release metadata", release: "CPAN release (UTC)", maintenance: "Repository snapshot", commit: "Last commit", archived: "Archived", notArchived: "Not archived",
+      security: "Vulnerability review", adoption: "Track record", dependents: "dependent distributions", facts: "Evidence, sources & limits", minimumNote: "The minimum requirement does not establish an upper supported version or reproduce a test on your Perl/OS.", testsNote: "No independently verified Perl/OS test records are stored for this candidate yet.",
+      securityNote: "Distribution only; dependencies, system packages and local installations were not audited. No matching advisory is not a guarantee of safety.", checked: "Checked", database: "CPANSA database snapshot", noEntry: "No advisory entry for this exact distribution was present in that snapshot.", history: "Historical reports (listed version is outside these affected ranges):", affectedHistory: "Advisory ranges; inspect the linked report for applicability:",
+      adoptionNote: "MetaCPAN distribution-level dependents may include test/build dependencies. Counts are not production installations or companies.", csvScope: "This count is for Text-CSV; it does not prove use of the Text::CSV_PP backend.", core: "Bundled with Perl", bundledVersion: "bundled module version", coreNote: "The bundled version differs from the CPAN version shown above.", casesNote: "No production case study has been verified here.",
+      verifiedTests: "Sourced test records (only the reported environment)", verifiedCases: "Sourced production case studies", invalidPerl: "Enter a Perl version such as 5.14, 5.32.1 or v5.40.0.", reset: "Remove", query: "Search", purpose: "Purpose", perlMode: "Perl evidence", sort: "Sort", match: "Match", clearFacet: "Clear", alternative: "Try any word", count: (n,t) => `${n} of ${t} research candidates`,
+      emptyTested: "No independently verified tests for this Perl series are recorded here. Try the declared-minimum option to continue researching."
+    },
+    ja: {
+      unknown: "未確認", noListed: "確認したCPANSAで掲載版への該当報告なし", affected: "掲載版に影響する脆弱性報告あり", stale: "確認から30日超過・再照合が必要",
+      perl: "最低Perl要件", docs: "作者の文書", metadata: "配布メタデータ", release: "CPANリリース（UTC）", maintenance: "リポジトリの確認結果", commit: "最終コミット", archived: "アーカイブ済み", notArchived: "アーカイブされていません",
+      security: "脆弱性の照合", adoption: "利用実績", dependents: "件の配布物が依存", facts: "根拠・参照元・未確認の項目", minimumNote: "最低要件は対応上限の宣言でも、お使いのPerl・OSで動作を再現した結果でもありません。", testsNote: "この候補のPerl・OS別の独立した検証記録は、まだ収録していません。",
+      securityNote: "配布物単体の照合です。依存先・OSパッケージ・手元のインストール環境は未調査です。該当報告がないことは安全性の保証ではありません。", checked: "確認日", database: "照合したCPANSAのスナップショット", noEntry: "このスナップショットに当該配布物名の脆弱性レコードはありませんでした。", history: "過去の報告（掲載版は次の影響範囲に含まれません）：", affectedHistory: "報告の影響範囲。掲載版への該当性は参照元でも確認できます：",
+      adoptionNote: "MetaCPAN上で配布物に依存している数です。テスト・ビルド時の依存を含む場合があり、本番導入件数や企業数を示しません。", csvScope: "Text-CSV全体の件数であり、Text::CSV_PPバックエンドの利用件数ではありません。", core: "Perl本体への同梱実績", bundledVersion: "同梱モジュール版", coreNote: "同梱版は、このページで掲載しているCPAN版と異なります。", casesNote: "本番導入の公開事例は、このページでは未確認です。",
+      verifiedTests: "参照元を確認した試験記録（報告された環境のみ）", verifiedCases: "参照元を確認した本番導入事例", invalidPerl: "5.14、5.32.1、v5.40.0 のようなPerlバージョンを入力してください。", reset: "解除", query: "検索語", purpose: "用途", perlMode: "Perl対応の根拠", sort: "並び順", match: "一致方法", clearFacet: "条件を解除", alternative: "いずれかの語で検索", count: (n,t) => `${n} / ${t} 件の調査候補`,
+      emptyTested: "このPerl系列の独立した検証記録は、まだ収録していません。調査を続けるには「宣言された最低要件で照合」に切り替えられます。"
+    }
+  };
+  const node = (tag, value, className) => {
+    const element = document.createElement(tag);
+    if (value != null) element.textContent = value;
+    if (className) element.className = className;
+    return element;
+  };
+  const link = (label, href) => {
+    const a = node("a", label);
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    return a;
+  };
+  const securityLabel = (entry, language) => {
+    const status = DiscoverySearch.securityStatus(entry, catalog);
+    return text[language][{ "no-listed": "noListed", affected: "affected", stale: "stale", unknown: "unknown" }[status]];
+  };
+  function populateFacts(card, entry, language) {
+    const t = text[language], facts = card.querySelector("[data-facts]"), dl = node("dl", null, "facts-list");
+    const perl = entry.perl || {}, release = entry.release || {}, maintenanceData = entry.maintenance || {}, securityData = entry.security || {}, adoptionData = entry.adoption || {};
+    const knownAdvisories = securityData.known || [];
+    const fact = (label, value) => {
+      const group = node("div"), dd = node("dd");
+      group.append(node("dt", label));
+      dd.append(typeof value === "string" ? document.createTextNode(value) : value);
+      group.append(dd); dl.append(group);
+    };
+    fact(t.perl, perl.minimum ? `${perl.minimum}+ (${perl.basis === "metadata" ? t.metadata : t.docs})` : t.unknown);
+    fact(t.release, release.date && release.source ? link(release.date, release.source) : t.unknown);
+    const security = node("span", securityLabel(entry, language), "security-label");
+    security.dataset.securityStatus = "";
+    security.dataset.verdict = DiscoverySearch.securityStatus(entry, catalog);
+    fact(t.security, security);
+    const maintenance = node("span", `${maintenanceData.archived === true ? t.archived : maintenanceData.archived === false ? t.notArchived : t.unknown}. ${t.commit}: `);
+    maintenance.append(maintenanceData.commitDate && maintenanceData.source ? link(maintenanceData.commitDate, maintenanceData.source) : document.createTextNode(t.unknown));
+    fact(t.maintenance, maintenance);
+    fact(t.adoption, Number.isInteger(adoptionData.dependents) && adoptionData.dependents >= 0 ? `${adoptionData.dependents} ${t.dependents} (${entry.distribution})` : t.unknown);
+    const details = node("details", null, "evidence-details"); details.append(node("summary", t.facts));
+    const minimum = node("p", t.minimumNote + " ");
+    if (perl.source) minimum.append(link(perl.basis === "metadata" ? "META.json" : "README", perl.source));
+    details.append(minimum);
+    const testRecords = (perl.tested || []).filter(record => record.source && DiscoverySearch.perlParts(record.version));
+    if (testRecords.length) {
+      details.append(node("p", t.verifiedTests));
+      const list = node("ul");
+      for (const record of testRecords) { const li = node("li"); li.append(link([`Perl ${record.version}`, record.os, record.architecture].filter(Boolean).join(" / "), record.source)); list.append(li); }
+      details.append(list);
+    } else details.append(node("p", t.testsNote));
+    const review = node("p", `${t.checked}: ${catalog.displayDate}. ${t.securityNote} `);
+    if (securityData.source) review.append(link("CPANSA", securityData.source));
+    details.append(review);
+    const snapshot = node("p", `${t.database}: ${catalog.securityDatabase.commit.slice(0, 12)} (${catalog.securityDatabase.updatedAt.slice(0,10)}).`); details.append(snapshot);
+    if (securityData.status === "reviewed" && !knownAdvisories.length) details.append(node("p", t.noEntry));
+    if (knownAdvisories.length) {
+      details.append(node("p", securityData.affected?.length ? t.affectedHistory : t.history));
+      const list = node("ul");
+      for (const advisory of knownAdvisories) list.append(node("li", `${advisory.cve || advisory.id}: ${advisory.affected}; ${language === "ja" ? "修正版" : "fixed"} ${advisory.fixed}`));
+      details.append(list);
+    }
+    const adoption = node("p", t.adoptionNote + " ");
+    if (adoptionData.source) adoption.append(link(entry.distribution, adoptionData.source));
+    details.append(adoption);
+    if (entry.id === "Text::CSV_PP") details.append(node("p", t.csvScope));
+    if (adoptionData.core?.source) {
+      const core = adoptionData.core;
+      const p = node("p", `${t.core}: Perl ${core.perl}; ${t.bundledVersion} ${core.version}. ${t.coreNote} `);
+      p.append(link("Perldoc", core.source)); details.append(p);
+    }
+    const caseStudies = (adoptionData.caseStudies || []).filter(study => study.source);
+    if (caseStudies.length) {
+      details.append(node("p", t.verifiedCases));
+      const list = node("ul");
+      for (const study of caseStudies) { const li = node("li"); li.append(link(study.title || study.source, study.source)); list.append(li); }
+      details.append(list);
+    } else details.append(node("p", t.casesNote));
+    facts.append(dl, details);
+  }
+  for (const card of cards) {
+    const entry = entries.find(entry => entry.id === card.dataset.module);
+    if (entry) populateFacts(card, entry, card.closest("[data-lang]").dataset.lang);
+  }
+  const activeKeys = () => Object.keys(DiscoverySearch.defaults).filter(key => key !== "lang" && state[key] !== DiscoverySearch.defaults[key] && String(state[key]).trim());
+  const apply = patch => { state = { ...state, ...patch }; render(); };
+  function reset() { apply({ ...DiscoverySearch.defaults, lang: state.lang }); }
+  function fieldLabel(section, key) {
+    if (key === "q") return text[section.dataset.lang].query;
+    if (key === "purpose") return section.querySelector(`button[data-purpose="${state.purpose}"]`).childNodes[0].textContent;
+    const control = section.querySelector(`[data-filter="${key}"]`);
+    if (!control) return key;
+    if (control.tagName === "SELECT") return control.selectedOptions[0].dataset.baseLabel;
+    return `Perl ${state.perl}`;
+  }
+  function render() {
+    document.documentElement.lang = state.lang;
+    const result = DiscoverySearch.search(entries, state, catalog);
+    const selected = new Set(result.map(entry => entry.id));
+    const invalidPerl = state.perl && !DiscoverySearch.perlParts(state.perl);
+    for (const key of ["en", "ja"]) document.getElementById(key).setAttribute("aria-pressed", String(key === state.lang));
+    for (const section of sections) {
+      const language = section.dataset.lang, t = text[language]; section.hidden = language !== state.lang;
+      const input = section.querySelector("[data-search]"); if (input.value !== state.q) input.value = state.q;
+      for (const control of section.querySelectorAll("[data-filter]")) {
+        const key = control.dataset.filter;
+        // Preserve a partially typed Perl version until the visitor finishes typing.
+        if (control.value !== state[key]) control.value = state[key];
+        for (const option of control.querySelectorAll("option")) {
+          if (!option.dataset.baseLabel) option.dataset.baseLabel = option.textContent;
+          if (["security", "maintenance", "adoption"].includes(key)) {
+            const count = DiscoverySearch.search(entries, { ...state, [key]: option.value }, catalog).length;
+            option.textContent = `${option.dataset.baseLabel} (${count})`;
+          }
+        }
+      }
+      const perlInput = section.querySelector('[data-filter="perl"]');
+      perlInput.setAttribute("aria-invalid", String(Boolean(invalidPerl)));
+      const error = section.querySelector("[data-perl-error]"); error.hidden = !invalidPerl; error.textContent = invalidPerl ? t.invalidPerl : "";
+      for (const button of section.querySelectorAll("button[data-purpose]")) {
+        button.setAttribute("aria-pressed", String(button.dataset.purpose === state.purpose));
+        button.querySelector("[data-purpose-count]").textContent = DiscoverySearch.search(entries, { ...state, purpose: button.dataset.purpose }, catalog).length;
+      }
+      section.querySelector("[data-count]").textContent = t.count(result.length, entries.length);
+      section.querySelector("[data-clear-query]").hidden = !state.q;
+      section.querySelector("[data-filter-number]").textContent = activeKeys().filter(key => key !== "q" && key !== "purpose").length || "";
+      section.querySelector("[data-empty]").hidden = result.length !== 0 || Boolean(invalidPerl);
+      for (const button of section.querySelectorAll("[data-reset]")) button.disabled = activeKeys().length === 0;
+      const grid = section.querySelector(".grid");
+      for (const entry of [...result, ...entries.filter(entry => !selected.has(entry.id))]) {
+        const card = [...grid.children].find(card => card.dataset.module === entry.id);
+        card.hidden = !selected.has(entry.id);
+        const security = card.querySelector("[data-security-status]");
+        security.textContent = securityLabel(entry, language);
+        security.dataset.verdict = DiscoverySearch.securityStatus(entry, catalog);
+        grid.append(card);
+      }
+      const active = section.querySelector("[data-active-search]"); active.replaceChildren();
+      for (const key of activeKeys()) {
+        const value = key === "q" ? state.q : fieldLabel(section, key);
+        const button = node("button", `${key === "q" ? t.query + ": " : ""}${value}`, "active-filter");
+        button.type = "button"; button.title = `${t.reset}: ${value}`; button.setAttribute("aria-label", button.title);
+        button.addEventListener("click", () => apply({ [key]: DiscoverySearch.defaults[key] })); active.append(button);
+      }
+      const relax = section.querySelector("[data-relax]"); relax.replaceChildren();
+      if (!result.length && !invalidPerl) {
+        if (state.perlMode === "tested") relax.append(node("p", t.emptyTested));
+        let suggestions = 0;
+        for (const key of ["purpose", "perlMode", "security", "maintenance", "adoption", "perl"]) {
+          if (state[key] === DiscoverySearch.defaults[key]) continue;
+          const count = DiscoverySearch.search(entries, { ...state, [key]: DiscoverySearch.defaults[key] }, catalog).length;
+          if (!count || suggestions >= 3) continue;
+          const button = node("button", `${t.clearFacet}: ${fieldLabel(section, key)} (${count})`); button.type = "button";
+          button.addEventListener("click", () => apply({ [key]: DiscoverySearch.defaults[key] })); relax.append(button); suggestions++;
+        }
+        if (state.match === "all" && DiscoverySearch.words(state.q).length > 1 && DiscoverySearch.search(entries, { ...state, match: "any" }, catalog).length) {
+          const button = node("button", t.alternative); button.type = "button"; button.addEventListener("click", () => apply({ match: "any" })); relax.append(button);
+        }
+      }
+      section.querySelector("[data-share]").href = DiscoverySearch.toURL(location.href, state);
+      const meta = new URL("https://metacpan.org/search");
+      const query = state.q.trim() || { debugging: "data debugging", csv: "CSV", http: "HTTP client", all: "" }[state.purpose];
+      if (query) meta.searchParams.set("q", query);
+      section.querySelector("[data-metacpan]").href = meta.href;
+    }
+    try { history.replaceState(null, "", DiscoverySearch.toURL(location.href, state)); } catch (_) { /* file:// preview is supported. */ }
+    try { localStorage.setItem("cpan-discovery-language", state.lang); } catch (_) { /* Storage is optional. */ }
+  }
+  for (const key of ["en", "ja"]) document.getElementById(key).addEventListener("click", () => apply({ lang: key }));
+  for (const section of sections) {
+    section.querySelector("[data-search-form]").addEventListener("submit", event => { event.preventDefault(); render(); });
+    section.querySelector("[data-search]").addEventListener("input", event => apply({ q: event.target.value }));
+    section.querySelector("[data-clear-query]").addEventListener("click", () => { apply({ q: "" }); section.querySelector("[data-search]").focus(); });
+    for (const button of section.querySelectorAll("button[data-purpose]")) button.addEventListener("click", () => apply({ purpose: button.dataset.purpose }));
+    for (const control of section.querySelectorAll("[data-filter]")) control.addEventListener(control.tagName === "SELECT" ? "change" : "input", event => apply({ [control.dataset.filter]: event.target.value }));
+    for (const button of section.querySelectorAll("[data-reset]")) button.addEventListener("click", reset);
+  }
+  window.addEventListener("popstate", () => { state = DiscoverySearch.fromURL(location.href, state.lang); render(); });
+  render();
+})();
