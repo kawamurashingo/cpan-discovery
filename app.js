@@ -7,10 +7,12 @@ function filter(query) {
     let count = 0;
     const cards = [...section.querySelectorAll('article')];
     for (const card of cards) {
-      const haystack = card.textContent.toLocaleLowerCase();
+      const haystack = (card.textContent + ' ' + (card.dataset.keywords || '')).toLocaleLowerCase();
       card.hidden = !words.every(word => haystack.includes(word));
       if (!card.hidden) count++;
     }
+    const empty = section.querySelector('[data-empty]');
+    if (empty) empty.hidden = count !== 0;
     section.querySelector('[data-count]').textContent = section.dataset.lang === 'ja' ? count + ' / ' + cards.length + ' 件' : count + ' of ' + cards.length + ' modules';
   }
 }
