@@ -137,8 +137,14 @@ if (typeof document !== "undefined") (() => {
       p.commands.textContent = [recipe.install, recipe.run].filter(Boolean).join("\n");
       p.verification.textContent = tr.verification; p.status.textContent = "";
       if (p.blobURL) URL.revokeObjectURL(p.blobURL);
-      p.blobURL = URL.createObjectURL(new Blob([recipe.code], { type: "text/plain;charset=utf-8" }));
-      p.download.href = p.blobURL; p.download.download = recipe.filename;
+      if (location.protocol === "file:") {
+        p.blobURL = URL.createObjectURL(new Blob([recipe.code], { type: "text/plain;charset=utf-8" }));
+        p.download.href = p.blobURL;
+      } else {
+        p.blobURL = null;
+        p.download.href = new URL("downloads/" + recipe.filename, location.href).href;
+      }
+      p.download.download = recipe.filename;
       const share = new URL(location.href);
       for (const key of Object.keys(DiscoverySearch.defaults)) share.searchParams.delete(key);
       share.searchParams.set("lang", p.lang);

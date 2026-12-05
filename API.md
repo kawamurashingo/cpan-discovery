@@ -1,0 +1,45 @@
+# Public registry API v1
+
+The registry makes the same task recipes and dated observations available to developers, discovery tools and AI applications. It is a static, versioned JSON API; no key, account or visitor tracking is required.
+
+| Endpoint | Contents |
+| --- | --- |
+| /api/v1/registry.json | Complete registry, recipes, catalogue observations and interpretation policy |
+| /api/v1/contract.json | Versioned entry contract, required fields and execution protocols |
+| /api/v1/recipes/csv.json | Quoted CSV task record |
+| /api/v1/recipes/http.json | HTTP task record |
+| /api/v1/recipes/inspect.json | Core data-inspection task record |
+| /downloads/read_csv.pl | The exact CSV script shown on the site |
+| /downloads/get_page.pl | The exact HTTP script shown on the site |
+| /downloads/inspect_data.pl | The exact data-inspection script shown on the site |
+
+The base URL is https://cpan-discovery.pannakoota.chatgpt.site. For example, request https://cpan-discovery.pannakoota.chatgpt.site/api/v1/registry.json using an HTTP client and parse its JSON. Recipe paths are also listed in each record's links object, relative to the Site root.
+
+## Contract and provenance
+
+schemaVersion is 1.0.0. Fields may be added within v1; incompatible changes require a new major endpoint. Consumers should ignore unknown fields and reject unsupported schema versions or execution protocols.
+
+sourceRevision identifies the canonical GitHub commit. It is null for an unpinned local export; the exporter never guesses that a local checkout is a published canonical revision. CI and publishing explicitly set CPAN_DISCOVERY_SOURCE_REVISION to the actual checked commit. Catalogue checkedAt and recipe verificationEvidence.checkedAt identify different observations and must not be merged.
+
+Each recipe retains the exact code, output, bilingual guidance, source links, runtime dependencies, input kind and execution protocol. The contract is implemented by lib/registry.cjs and published in contract.json. It is a documented domain contract, not a general-purpose JSON Schema validator.
+
+A checked-example record requires a dated source, actual environment, matching scope and the SHA-256 of the checked code. Changing that code invalidates the old example evidence until a new check and record are made. Unverified records remain unverified.
+
+## Scope of the evidence
+
+A successful script-output-v1 check means the complete script produced the expected output from its inline/embedded input in the recorded environment. An http-fixture-v1 check uses loopback 200/503 responses; it does not establish live HTTPS, TLS trust, a full module support matrix or a production workload.
+
+CPANSA observations cover the listed distribution/version and dated snapshot. Apply securityMaxAgeDays to checkedAt when interpreting a negative match. A missing entry, fetch failure or expired observation is not a clean security audit. Catalogue reverse-dependency counts do not count production deployments or companies.
+
+Python/Ruby mappings are entry points for the same task. They do not establish equivalent APIs or a universal language ranking. Read the task-specific fit and boundary fields before recommending a module.
+
+## Build and verify
+
+Use Node 22+, Python 3 and Perl with the recipe runtime modules. Run node tools/check.cjs to execute every published recipe protocol and the registry/search tests; it writes reports/recipe-checks.json with the measured interpreter/module versions, scope and outcome. Reports from a failed suite never claim successful recipe verification.
+
+Run python3 tools/export_site.py to build the self-contained HTML page plus the JSON endpoints and matching script files. Source data is validated before registry output is written. The test suite checks deterministic exports and exact equality between displayed-source code, JSON records and downloaded script files.
+
+The GitHub Actions workflow verifies the selected Linux Perl series and retains the actual reports as run artifacts. A configured matrix is not itself a successful run; consult its run result and artifacts.
+
+The project source license has not yet been selected. Public availability of the API does not imply an additional license grant.
+

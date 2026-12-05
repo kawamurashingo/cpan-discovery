@@ -1,0 +1,25 @@
+name: Correct a result or evidence claim
+description: Report an incorrect recipe, stale fact or misleading claim.
+title: "[Correction] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Affected recipe, version or URL
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behavior or incorrect statement
+      description: Include reproducible input and actual versions when applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Expected result and primary evidence
+      description: Link supporting release metadata, documentation, advisory or execution record.
+    validations:
+      required: true
+
