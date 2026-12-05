@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.4.0-preview — 2026-12-06
+
+- Added purpose shortcuts, bilingual aliases, full-width/module-name normalization and all/any keyword matching.
+- Added combined Perl minimum/test-evidence, vulnerability, maintenance and adoption filters with contextual result counts.
+- Recorded dated primary sources for minimum Perl requirements, releases, repository commits, CPANSA records and reverse dependencies.
+- Kept declared minimums separate from tested environments, old advisories separate from the listed version's scope, and dependent distributions separate from production adoption.
+- Added transparent unknown/expired states; a negative CPANSA check expires after 30 days.
+- Added relevance/name/release/adoption sorting, removable conditions, reset, useful zero-result recovery and shareable URLs that retain language.
+- Added 11 behavior/evidence regression tests and updated the self-contained exporter.
+
 ## 0.3.0-preview — 2026-12-06
 
 - Added distribution version, evidence date, installation command and links in both languages.
