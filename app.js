@@ -99,11 +99,11 @@ const DiscoverySearch = (() => {
     const state = cleanState(input), terms = words(state.q);
     const result = entries.map((entry, index) => {
       const name = compact(entry.id);
-      const aliases = compact(entry.keywords);
-      const haystack = compact([entry.id, entry.distribution, entry.keywords, entry.searchText || "", ...(entry.security?.known || []).flatMap(a => [a.id, a.cve])].join(" "));
+      const aliases = compact([entry.keywords, ...(entry.aliases || [])].join(" "));
+      const haystack = compact([entry.id, entry.distribution, entry.keywords, ...(entry.aliases || []), entry.searchText || "", ...(entry.security?.known || []).flatMap(a => [a.id, a.cve])].join(" "));
       const hits = terms.map(term => haystack.includes(term));
       const textMatch = !terms.length || (state.match === "any" ? hits.some(Boolean) : hits.every(Boolean));
-      const score = (compact(state.q) === name ? 1000 : 0) + terms.reduce((sum, term) => sum + (name.includes(term) ? 100 : aliases.includes(term) ? 10 : haystack.includes(term) ? 1 : 0), 0);
+      const score = (compact(state.q) === name ? 1000 : 0) + ((entry.aliases || []).some(alias => compact(alias) === compact(state.q)) ? 500 : 0) + terms.reduce((sum, term) => sum + (name.includes(term) ? 100 : aliases.includes(term) ? 10 : haystack.includes(term) ? 1 : 0), 0);
       return { entry, index, score, matches: textMatch && matchesFacets(entry, state, catalog, now) };
     }).filter(row => row.matches);
     result.sort((a, b) => {
@@ -321,6 +321,8 @@ if (typeof document !== "undefined") (() => {
     for (const control of section.querySelectorAll("[data-filter]")) control.addEventListener(control.tagName === "SELECT" ? "change" : "input", event => apply({ [control.dataset.filter]: event.target.value }));
     for (const button of section.querySelectorAll("[data-reset]")) button.addEventListener("click", reset);
   }
+  window.addEventListener("discovery:recipe", render);
   window.addEventListener("popstate", () => { state = DiscoverySearch.fromURL(location.href, state.lang); render(); });
+  if (activeKeys().some(key => !["q", "purpose"].includes(key))) for (const section of sections) section.querySelector(".filter-details").open = true;
   render();
 })();

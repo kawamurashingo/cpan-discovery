@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0-preview — 2026-12-06
+
+- Added a bilingual, task-first entry point with complete CSV, HTTP and core data-inspection recipes, code copy, script download, example output, setup instructions and shareable recipe links.
+- Added Python/Ruby origin controls and familiar-name search aliases; exact aliases outrank partial module-name matches while retaining related results.
+- Explained why each Perl option fits a concrete workflow and its task-specific limits, without unsupported language rankings or API equivalence claims.
+- Kept catalogue evidence separate and available through progressive disclosure; scoped local recipe checks do not satisfy the module test-matrix filter.
+- Added five checks for actual Perl execution, HTTP success/error handling, familiar-name ranking and combined recipe/search URL state (16 tests total).
+- Checked English/Japanese controls, native copy/paste, shared-link restoration and the 390px layout. A browser download-event completion was not captured; the download uses the same recipe source as display/copy/checks.
+
 ## 0.4.0-preview — 2026-12-06
 
 - Added purpose shortcuts, bilingual aliases, full-width/module-name normalization and all/any keyword matching.

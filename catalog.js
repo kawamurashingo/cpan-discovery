@@ -13,10 +13,11 @@ const DISCOVERY_CATALOG = {
   "modules": [
     {
       "id": "Data::Printer",
+      "aliases": ["pprint", "pprint.pprint", "pp"],
       "distribution": "Data-Printer",
       "version": "1.002001",
       "purpose": "debugging",
-      "keywords": "debug debugging dump dumper pretty print inspect data structures デバッグ データ表示 データ構造 ダンプ 可視化 整形 データを見たい",
+      "keywords": "python ruby pprint pprint.pprint pp prettyprint debug debugging dump dumper pretty print inspect data structures デバッグ データ表示 データ構造 ダンプ 可視化 整形 データを見たい",
       "perl": {
         "minimum": "5.8.0",
         "basis": "documentation",
@@ -50,10 +51,11 @@ const DISCOVERY_CATALOG = {
     },
     {
       "id": "Text::CSV_PP",
+      "aliases": ["csv.reader", "CSV.parse", "CSV.foreach"],
       "distribution": "Text-CSV",
       "version": "2.06",
       "purpose": "csv",
-      "keywords": "csv comma separated parser parsing read write csv file pure perl portability CSV処理 カンマ区切り 読み込み 書き込み CSVファイル 移植性 解析 コンパイル不要",
+      "keywords": "python ruby csv.reader csv.reader CSV.parse CSV.foreach csv comma separated parser parsing read write csv file pure perl portability CSV処理 カンマ区切り 読み込み 書き込み CSVファイル 移植性 解析 コンパイル不要",
       "perl": {
         "minimum": "5.6.1",
         "basis": "metadata",
@@ -87,10 +89,11 @@ const DISCOVERY_CATALOG = {
     },
     {
       "id": "HTTP::Tiny",
+      "aliases": ["requests", "requests.get", "Net::HTTP"],
       "distribution": "HTTP-Tiny",
       "version": "0.096",
       "purpose": "http",
-      "keywords": "http https web client http client API API client requests networking HTTPクライアント APIクライアント API通信 リクエスト 呼び出し 通信 軽量",
+      "keywords": "python ruby requests.get requests net.http Net::HTTP net-http http https web client http client API API client networking HTTPクライアント APIクライアント API通信 リクエスト 呼び出し 通信 軽量",
       "perl": {
         "minimum": "5.6.0",
         "basis": "metadata",
