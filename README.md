@@ -6,9 +6,9 @@ Find great modules, not just popular ones. An independent bilingual editorial pr
 
 Open `index.html` in a browser. No dependencies or build step. English is the default; Japanese is available via the language switch. Search filters the displayed candidates. Initial entries are documentation-based previews, not verified recommendations.
 
-## Publish with GitHub Pages
+## Publish with ChatGPT Sites
 
-Choose Settings → Pages → Deploy from a branch → main → / (root). Verify the deployment before announcing the URL. Do not configure DNS until a domain is chosen.
+GitHub is the canonical source and revision history. The requested public host is ChatGPT Sites, not GitHub Pages. Deploy the HTML, CSS and JavaScript from the same Git commit to a separate CPAN Discovery Site, verify the bilingual content and search, and record the public URL and deployed commit once verified. Do not modify the CPAN Rescue site or configure a custom domain without a domain decision. Publication is currently pending access to Sites.
 
 ## Maintenance
 
