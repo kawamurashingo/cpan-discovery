@@ -12,9 +12,9 @@ Open `index.html` in a browser. No dependencies or build step. English is the de
 
 Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site.
 
-- Website source commit: [`0b4dc5b2ce0960b03ee2df19f72d854e9d08e312`](https://github.com/kawamurashingo/cpan-discovery/commit/0b4dc5b2ce0960b03ee2df19f72d854e9d08e312)
+- Website source commit: [`8a00f808cb6280cc56ab9918babab43ad5e06e16`](https://github.com/kawamurashingo/cpan-discovery/commit/8a00f808cb6280cc56ab9918babab43ad5e06e16)
 - Sites project ID: `appgprj_6b149139cfa4819180d6681904dda0a7`
-- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_7a28a75d8ebc81918e60d4aa0ae5a081`
+- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_130255548f308191b2001230caa7e448`
 
 ## Publish with ChatGPT Sites
 
