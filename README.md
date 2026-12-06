@@ -16,13 +16,13 @@ Open `index.html` in a browser. No dependencies or build step. English is the de
 
 [CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
 
-Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.7 durable CI evidence, public JSON and equivalent EN/JA recipe observations were published and checked at the public URL on 2026-12-06 (JST).
+Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.8 catalogue source checks, public JSON and reported-PASS filtering were published and checked in English and Japanese at the public URL on 2026-12-06 (JST).
 
-- Website source commit: [`c47e31ab4fb615810e7f2a4fa99079900ab8037b`](https://github.com/kawamurashingo/cpan-discovery/commit/c47e31ab4fb615810e7f2a4fa99079900ab8037b)
+- Website source commit: [`68834722141ddc2505bacd10e9dc9d5c458b3329`](https://github.com/kawamurashingo/cpan-discovery/commit/68834722141ddc2505bacd10e9dc9d5c458b3329)
 - Sites project ID: `appgprj_6b149139cfa4819180d6681904dda0a7`
-- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_007b001cdfb48191a1c874f9abd5a301`
+- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_a3713b508060819188d711a6a4f4b615`
 
-Publication verification: 29 local tests passed; all three Linux Perl matrix jobs passed in [the reviewed CI run](https://github.com/kawamurashingo/cpan-discovery/actions/runs/47607173301). The published registry identifies the website source commit above. The retained example reports record actual Perl 5.40.5, 5.42.3 and 5.44.0; HTTP checks cover loopback fixtures. See [completed evidence increment #13](https://github.com/kawamurashingo/cpan-discovery/issues/13).
+Publication verification: 38 local tests passed; all three Linux Perl matrix jobs passed in [the reviewed CI run](https://github.com/kawamurashingo/cpan-discovery/actions/runs/47610699582). The 12 per-fact source records and all-grade CPAN Testers counts were verified in the published API and bilingual UI. The published registry identifies the website source commit above. The retained example reports record actual Perl 5.40.5, 5.42.3 and 5.44.0; HTTP checks cover loopback fixtures. See [completed catalogue increment #15](https://github.com/kawamurashingo/cpan-discovery/issues/15) and [the earlier CI increment #13](https://github.com/kawamurashingo/cpan-discovery/issues/13).
 
 ## Publish with ChatGPT Sites
 

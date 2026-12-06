@@ -31,7 +31,7 @@ The first release gates are not a claim that global practice has already changed
 | Scale and evidence | P0 | [#10](https://github.com/kawamurashingo/cpan-discovery/issues/10) Refresh compatibility, security and maintenance evidence with explicit provenance |
 | Independent impact | P2 | [#11](https://github.com/kawamurashingo/cpan-discovery/issues/11) Establish independent adoption evidence and measure whether developers choose Perl |
 
-Delivered: [durable, source-bound CI evidence (#13)](https://github.com/kawamurashingo/cpan-discovery/issues/13). Current P0 increment: [independent catalogue source checks (#15)](https://github.com/kawamurashingo/cpan-discovery/issues/15), under #10. Preserve actual observations, failures and per-fact dates before broadening catalogue coverage.
+Delivered: [durable, source-bound CI evidence (#13)](https://github.com/kawamurashingo/cpan-discovery/issues/13). Delivered: [independent catalogue source checks (#15)](https://github.com/kawamurashingo/cpan-discovery/issues/15), completing the current catalogue refresh foundation under #10. Next: [safe per-version evidence migrations (#17)](https://github.com/kawamurashingo/cpan-discovery/issues/17), alongside portable projects, comparisons and catalogue coverage in #7–#9. Preserve actual observations, failures and per-fact dates before broadening catalogue coverage.
 
 Parent goal and outcome gates: https://github.com/kawamurashingo/cpan-discovery/issues/3.
 
