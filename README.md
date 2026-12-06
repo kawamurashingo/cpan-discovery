@@ -16,11 +16,11 @@ Open `index.html` in a browser. No dependencies or build step. English is the de
 
 [CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
 
-Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.5 task recipes were published and checked at the public URL on 2026-12-06 (JST).
+Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.6 public registry, static scripts and contribution entry points were published and checked at the public URL on 2026-12-06 (JST).
 
-- Website source commit: [`468066322d2a44e0b2424d7cbc2ac32fd11d9e37`](https://github.com/kawamurashingo/cpan-discovery/commit/468066322d2a44e0b2424d7cbc2ac32fd11d9e37)
+- Website source commit: [`1f7280ad1c4948e0d7ebc4def16e48b819c771f3`](https://github.com/kawamurashingo/cpan-discovery/commit/1f7280ad1c4948e0d7ebc4def16e48b819c771f3)
 - Sites project ID: `appgprj_6b149139cfa4819180d6681904dda0a7`
-- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_e4e01db808c881918c9d515ac1e47729`
+- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_f8383e9fd9f48191b8857537a7c976c2`
 
 ## Publish with ChatGPT Sites
 
@@ -66,3 +66,7 @@ Perl filters distinguish declared minimums from sourced test records for a Perl 
 Research weekly; update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
 
 The source license is not yet selected; confirm licensing before accepting external contributions.
+
+## Verified foundation delivery
+
+PR #12 delivered issues #4–#6. The Linux Perl 5.40/5.42/5.44 matrix passed for the reviewed source: [verification run](https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365). Twenty-one local checks passed. The published API records canonical source revision 1f7280ad1c4948e0d7ebc4def16e48b819c771f3. The broader roadmap remains open; an exposed API is not a claim of external adoption.
