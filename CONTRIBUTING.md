@@ -39,3 +39,7 @@ Additional translations should introduce a locale contract and language-switch b
 
 Independent use matters more than a star count. Voluntary adoption reports should identify the task, alternatives considered, reason for choosing Perl and an outcome that can be confirmed publicly. Do not post customer details or private data. No contributor, country or adoption total is inferred from page visits.
 
+
+## Preserve useful observations
+
+Review and import original execution reports using [EXECUTION_EVIDENCE.md](EXECUTION_EVIDENCE.md). Keep code hashes, exact measured environments, input/protocol scope and original sources together. Include failed or unconfirmed runs consistently; a successful subset is not a universal compatibility result. Never invent adoption reasons or counts. Help the next person or AI tool make an informed decision from the same evidence.

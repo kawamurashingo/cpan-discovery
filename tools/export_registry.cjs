@@ -2,6 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { buildRegistry, textFields, protocols } = require('../lib/registry.cjs');
+const executionData = require('../execution-evidence-data.js');
 const root = path.resolve(__dirname, '..');
 const output = path.resolve(process.argv[2] || path.join(root, 'dist'));
 const revision = process.env.CPAN_DISCOVERY_SOURCE_REVISION || null;
@@ -13,6 +14,8 @@ const write = (name, value) => {
 };
 // All records are validated before any published data is written.
 write('api/v1/registry.json', registry);
+write('api/v1/execution-evidence.json', registry.executionEvidence);
+for (const artifact of executionData.artifacts) write('api/v1/execution/reports/' + artifact.artifactId + '.json', artifact.rawReport);
 write('api/v1/contract.json', {
   schemaVersion: '1.0.0',
   kind: 'cpan-discovery-contract',
@@ -22,6 +25,8 @@ write('api/v1/contract.json', {
   executionProtocols: protocols,
   verificationStatuses: ['checked-example', 'unverified'],
   runtimeDependencyOrigins: ['cpan', 'perl-core'],
+  executionAssessmentStatuses: ['checked-example', 'historical-only', 'not-confirmed', 'mixed', 'unverified'],
+  executionFreshness: 'Assessments are dated snapshots. Re-evaluate the original observations at consumer time; a series query only selects the actual observed patch versions.',
   checkedExampleRequirements: ['dated HTTPS evidence source', 'actual environment', 'matching codeSha256', 'matching execution scope'],
   versioning: 'Additive fields may appear within v1. Breaking changes require another API major version.',
   validator: registry.repository + '/blob/main/lib/registry.cjs',

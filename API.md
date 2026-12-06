@@ -5,6 +5,8 @@ The registry makes the same task recipes and dated observations available to dev
 | Endpoint | Contents |
 | --- | --- |
 | /api/v1/registry.json | Complete registry, recipes, catalogue observations and interpretation policy |
+| /api/v1/execution-evidence.json | Durable CI artifact metadata, source revisions and raw report links |
+| /api/v1/execution/reports/ARTIFACT_ID.json | Original report bytes, matching the recorded SHA-256 |
 | /api/v1/contract.json | Versioned entry contract, required fields and execution protocols |
 | /api/v1/recipes/csv.json | Quoted CSV task record |
 | /api/v1/recipes/http.json | HTTP task record |
@@ -43,3 +45,7 @@ The GitHub Actions workflow verifies the selected Linux Perl series and retains 
 
 The project source license has not yet been selected. Public availability of the API does not imply an additional license grant.
 
+
+## Durable execution observations
+
+Each recipe now includes executionEvidence: an assessment with evaluatedAt, exact measured environments, matching-code/runtime checks, original sources, outcomes, freshness and reasons for mismatches. Read [EXECUTION_EVIDENCE.md](EXECUTION_EVIDENCE.md) for the interpretation rules and reference query/import commands. The static API assessment is evaluated at its recorded snapshot time; consumers must re-evaluate recentUntil at their own read time. Failed or unconfirmed observations, historical successes and unknown environments are distinct states.

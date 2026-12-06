@@ -12,6 +12,8 @@ if (typeof document !== "undefined") (() => {
     };
   };
   let state = readState();
+  const evidenceRecipes = new Map(), evidenceHashes = new Map();
+  let evidenceLoaded = false;
   const labels = {
     en: {
       starting: "Start with what you know", task: "A task", python: "Python", ruby: "Ruby",
@@ -23,6 +25,10 @@ if (typeof document !== "undefined") (() => {
       evidence: "Explore", copy: "Copy code", copyCommands: "Copy commands", download: "Download .pl",
       copied: "Copied", copyFail: "Clipboard unavailable. The code is selected; copy it with your keyboard.",
       share: "Link to this recipe", checks: "Example check & scope",
+      ciLoading: "Loading recorded CI observations…", ciUnavailable: "CI observations are unavailable in this view; local example notes remain below.",
+      ciChecked: "Recent CI examples", ciHistorical: "Historical CI examples", ciUnverified: "No matching recent CI check", ciMixed: "Mixed or unconfirmed CI observations",
+      ciSource: "Original CI run", ciReport: "Preserved report", ciPerl: "Perl", ciOS: "OS / architecture", ciOutcome: "Observation", ciPassed: "Passed this example", ciOld: "Historical observation", ciMismatch: "Different code, protocol or runtime", ciUnknown: "Suite outcome not confirmed",
+      ciScope: "These are the recorded patch versions and small example checks. HTTP used local 200/503 fixtures; this does not establish full module support or public HTTPS.",
       familiarity: "Familiar tool", correspondence: "Starting points for the same task. APIs and features differ."
     },
     ja: {
@@ -35,6 +41,10 @@ if (typeof document !== "undefined") (() => {
       evidence: "候補を詳しく見る：", copy: "コードをコピー", copyCommands: "コマンドをコピー", download: ".plを保存",
       copied: "コピーしました", copyFail: "クリップボードを使えません。選択されたコードをキーボードでコピーしてください。",
       share: "このレシピのリンク", checks: "実行確認とその範囲",
+      ciLoading: "CIの実行記録を読み込み中…", ciUnavailable: "この表示ではCI記録を取得できません。従来のローカル確認範囲は下に記載しています。",
+      ciChecked: "最近のCI実行記録", ciHistorical: "過去のCI実行記録", ciUnverified: "現在の例に一致する最近のCI記録なし", ciMixed: "結果が混在・未確認のCI記録あり",
+      ciSource: "元のCI実行", ciReport: "保存した報告", ciPerl: "Perl", ciOS: "OS・構成", ciOutcome: "確認結果", ciPassed: "この例の成功を確認", ciOld: "過去の確認結果", ciMismatch: "コード・試験範囲・実行時の版が不一致", ciUnknown: "一連の検証結果は未確認",
+      ciScope: "記録されたパッチ版での小さな実用例の確認です。HTTPはローカル200/503応答が対象で、モジュール全体の対応や外部HTTPSを保証しません。",
       familiarity: "使い慣れたツール", correspondence: "同じ作業を始めるための候補です。APIや機能は異なります。"
     }
   };
@@ -89,10 +99,12 @@ if (typeof document !== "undefined") (() => {
     const commandsBox = make("pre"), commands = make("code"); commandsBox.append(commands);
     const copyCommands = make("button", t.copyCommands); copyCommands.type = "button";
     runDetails.append(runNote, prereq, setupLinks, noInstall, commandsBox, copyCommands);
+    const ciSummary = make("p", t.ciLoading, "ci-summary");
+    const ciRecords = make("div", null, "ci-records");
     const checkDetails = make("details", null, "recipe-check");
-    const verification = make("p"); checkDetails.append(make("summary", t.checks), verification);
+    const verification = make("p"); checkDetails.append(make("summary", t.checks), verification, ciRecords);
     const status = make("p", "", "copy-status"); status.setAttribute("role", "status"); status.setAttribute("aria-live", "polite");
-    demo.append(toolbar, codeBox, outputLabel, output, runDetails, checkDetails, status);
+    demo.append(toolbar, codeBox, outputLabel, output, runDetails, ciSummary, checkDetails, status);
     body.append(intro, demo); body.setAttribute("aria-labelledby", title.id);
     root.append(source, tasks, body);
     async function copyText(value, element) {
@@ -107,7 +119,7 @@ if (typeof document !== "undefined") (() => {
     }
     copy.addEventListener("click", () => copyText(recipes.find(r => r.id === state.recipe).code, code));
     copyCommands.addEventListener("click", () => copyText(commands.textContent, commands));
-    return { root, lang, t, sourceButtons, taskButtons, badge, title, mod, familiar, summary, fits, boundary, docs, evidence, share, filename, code, outputLabel, output, runNote, prereq, noInstall, commands, verification, status, download, blobURL: null };
+    return { root, lang, t, sourceButtons, taskButtons, badge, title, mod, familiar, summary, fits, boundary, docs, evidence, share, filename, code, outputLabel, output, runNote, prereq, noInstall, commands, verification, ciSummary, ciRecords, status, download, blobURL: null };
   });
   function render() {
     const recipe = recipes.find(r => r.id === state.recipe);
@@ -136,6 +148,7 @@ if (typeof document !== "undefined") (() => {
       p.runNote.textContent = tr.runNote; p.prereq.textContent = recipe.install ? p.t.prerequisites : p.t.corePrerequisites; p.noInstall.hidden = Boolean(recipe.install);
       p.commands.textContent = [recipe.install, recipe.run].filter(Boolean).join("\n");
       p.verification.textContent = tr.verification; p.status.textContent = "";
+      renderCI(p, recipe);
       if (p.blobURL) URL.revokeObjectURL(p.blobURL);
       if (location.protocol === "file:") {
         p.blobURL = URL.createObjectURL(new Blob([recipe.code], { type: "text/plain;charset=utf-8" }));
@@ -152,6 +165,50 @@ if (typeof document !== "undefined") (() => {
       share.hash = "start-" + p.lang; p.share.href = share.href;
     }
   }
+  function renderCI(panel, recipe) {
+    const t = panel.t;
+    panel.ciRecords.replaceChildren();
+    if (!evidenceLoaded) { panel.ciSummary.textContent = t.ciLoading; return; }
+    const published = evidenceRecipes.get(recipe.id), hash = evidenceHashes.get(recipe.id);
+    if (!published || !hash) { panel.ciSummary.textContent = t.ciUnavailable; return; }
+    const result = DiscoveryEvidence.assess(published, DISCOVERY_EXECUTIONS, hash);
+    const label = { "checked-example": t.ciChecked, "historical-only": t.ciHistorical, "mixed": t.ciMixed, "not-confirmed": t.ciMixed, "unverified": t.ciUnverified }[result.status];
+    const environments = result.observedEnvironments.map(row => row.os + " / Perl " + row.perl.replace(/^v/, ""));
+    panel.ciSummary.textContent = label + (environments.length ? ": " + [...new Set(environments)].join(", ") : "");
+    panel.ciSummary.dataset.verdict = result.status;
+    panel.ciRecords.append(make("p", t.ciScope));
+    if (!result.observations.length) return;
+    const table = make("table"), head = make("tr");
+    for (const value of [t.ciPerl, t.ciOS, t.ciOutcome, t.ciSource]) head.append(make("th", value));
+    const thead = make("thead"); thead.append(head); table.append(thead);
+    const body = make("tbody");
+    for (const observation of result.observations) {
+      const row = make("tr");
+      const verdict = !observation.matchesCurrentRecipe ? t.ciMismatch : observation.freshness === "future" ? t.ciUnknown : observation.freshness === "historical" ? t.ciOld : observation.outcome === "passed" ? t.ciPassed : t.ciUnknown;
+      row.append(make("td", observation.environment.perl.replace(/^v/, "")), make("td", observation.environment.os + " / " + observation.environment.architecture), make("td", verdict));
+      const links = make("td");
+      links.append(external(observation.checkedAt.slice(0, 10) + " UTC", observation.source), " · ", external(t.ciReport, new URL(observation.report, location.href).href));
+      row.append(links); body.append(row);
+    }
+    table.append(body); panel.ciRecords.append(table);
+  }
+  async function loadEvidence() {
+    try {
+      if (!window.crypto?.subtle || DiscoveryEvidence.validate(DISCOVERY_EXECUTIONS).length) throw new Error("Evidence unavailable");
+      const response = await fetch(new URL("api/v1/registry.json", location.href), { cache: "no-cache" });
+      if (!response.ok) throw new Error("Registry unavailable");
+      const registry = await response.json();
+      if (registry.schemaVersion !== "1.0.0" || registry.kind !== "cpan-discovery-registry") throw new Error("Unsupported registry");
+      for (const recipe of recipes) {
+        const published = registry.recipes.find(row => row.id === recipe.id);
+        if (!published || published.code !== recipe.code || published.install !== recipe.install || published.run !== recipe.run || published.module !== recipe.module) continue;
+        const bytes = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(recipe.code));
+        const hash = [...new Uint8Array(bytes)].map(value => value.toString(16).padStart(2, "0")).join("");
+        evidenceRecipes.set(recipe.id, published); evidenceHashes.set(recipe.id, hash);
+      }
+    } catch (_) { /* An unavailable record stays unknown, including offline previews. */ }
+    evidenceLoaded = true; render();
+  }
   function update(patch) {
     state = { ...state, ...patch };
     const url = new URL(location.href);
@@ -161,5 +218,6 @@ if (typeof document !== "undefined") (() => {
   }
   window.addEventListener("popstate", () => { state = readState(); render(); });
   render();
+  loadEvidence();
 })();
 

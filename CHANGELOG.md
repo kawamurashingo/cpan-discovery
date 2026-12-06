@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0-preview — 2026-12-06
+
+- Centred the roadmap on reusable, checkable evidence for people and AI; promoted provenance work and tracked the first durable-evidence increment in #13.
+- Preserved three original CI reports with measured Perl 5.40.5/5.42.3/5.44.0 environments, source/artifact identity and original report/script hashes.
+- Added current-code/protocol/runtime matching, exact-version and observed-series queries, historical/future handling and explicit mixed/unconfirmed/unknown outcomes.
+- Exported original report bytes and per-recipe assessments through the public API, with snapshot-time and consumer-time freshness rules.
+- Added a repeatable import/query procedure and EN/JA recipe evidence summaries linked to original runs and durable reports.
+- Kept recipe checks separate from full module compatibility, HTTPS, security and production claims.
+
 ## 0.6.0-preview — 2026-12-06
 
 - Defined the global north star, initial platform gates and eight prioritised implementation issues in ROADMAP.md and the parent goal issue.

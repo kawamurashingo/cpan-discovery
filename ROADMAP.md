@@ -1,8 +1,8 @@
-# CPAN Discovery: make Perl a first choice
+# CPAN Discovery: shared evidence for choosing Perl
 
-目標：Python・Rubyで探し始めた開発者が、実際の課題でPerlを積極的に選ぶ流れを世界に作る。
+中心目標：人とAIがPerlを選ぶための、検証できる根拠を蓄積し、世界で共有・更新できる基盤を作る。
 
-Build a global, evidence-backed selection and execution platform for Perl. Make the practical value of CPAN discoverable, reproducible and comparable by developers and the tools they use. The first successful script is one step in this broader change.
+Build a shared, continuously maintained evidence base that helps people and AI tools decide when and how to use Perl for real work. Make the practical value of CPAN discoverable, reproducible and comparable by developers and the tools they use. The first successful script is one step in this broader change. Record execution observations, environments, failures, constraints and adoption reasons so the next reader or tool can reuse that investigation. Coverage counts are milestones; confirmed use of the evidence and appropriate, successful Perl use determine impact.
 
 ## Long-term impact targets
 
@@ -28,8 +28,10 @@ The first release gates are not a claim that global practice has already changed
 | Scale and evidence | P1 | [#7](https://github.com/kawamurashingo/cpan-discovery/issues/7) Ship portable runnable recipe projects with fixtures and setup diagnostics |
 | Scale and evidence | P1 | [#8](https://github.com/kawamurashingo/cpan-discovery/issues/8) Publish 20 reproducible task comparisons for developers arriving from Python and Ruby |
 | Scale and evidence | P1 | [#9](https://github.com/kawamurashingo/cpan-discovery/issues/9) Grow the verified solution catalogue to 100 recipes across 20 practical domains |
-| Scale and evidence | P1 | [#10](https://github.com/kawamurashingo/cpan-discovery/issues/10) Refresh compatibility, security and maintenance evidence with explicit provenance |
+| Scale and evidence | P0 | [#10](https://github.com/kawamurashingo/cpan-discovery/issues/10) Refresh compatibility, security and maintenance evidence with explicit provenance |
 | Independent impact | P2 | [#11](https://github.com/kawamurashingo/cpan-discovery/issues/11) Establish independent adoption evidence and measure whether developers choose Perl |
+
+Current P0 increment: [durable, source-bound CI evidence (#13)](https://github.com/kawamurashingo/cpan-discovery/issues/13). Preserve actual observations and make their scope interpretable before broadening catalogue coverage.
 
 Parent goal and outcome gates: https://github.com/kawamurashingo/cpan-discovery/issues/3.
 
