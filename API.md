@@ -49,3 +49,10 @@ The project source license has not yet been selected. Public availability of the
 ## Durable execution observations
 
 Each recipe now includes executionEvidence: an assessment with evaluatedAt, exact measured environments, matching-code/runtime checks, original sources, outcomes, freshness and reasons for mismatches. Read [EXECUTION_EVIDENCE.md](EXECUTION_EVIDENCE.md) for the interpretation rules and reference query/import commands. The static API assessment is evaluated at its recorded snapshot time; consumers must re-evaluate recentUntil at their own read time. Failed or unconfirmed observations, historical successes and unknown environments are distinct states.
+
+
+## Catalogue source checks (0.8 additive fields)
+
+`/api/v1/catalogue-evidence.json` retains source observations. `/api/v1/catalogue/observations/<id>.json` returns one observation and the exported source revision. Catalogue `provenance` has separate `release`, `repository`, `security` and `tests` records with status, retrieval time, source and preserved-record links. The manifest contains selected factual excerpts and original response hashes, not original response bytes or signatures. See [CATALOGUE_EVIDENCE.md](CATALOGUE_EVIDENCE.md).
+
+Security uses its own checked time and database generation time; failed refreshes cannot yield a new negative result. An existing positive finding remains visible when refresh fails. CPAN Testers entries carry `distributionVersion`, `grade`, exact Perl/OS/platform, report date and original report URL. They are third-party summary observations, not independently reviewed logs or recipe CI. A two-component Perl query selects reported patches; a three-component query requires the same patch. The UI retains failures and makes newest-report sampling explicit. Re-evaluate freshness at consumer time.

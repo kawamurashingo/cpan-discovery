@@ -22,7 +22,12 @@ test('registry retains exact published code, output, language content and eviden
     assert.equal(recipe.verificationEvidence.environment.perl, '5.40.1');
   }
   assert.equal(registry.recipes.find(r => r.id === 'http').verificationEvidence.scope, 'http-fixture-v1');
-  assert.equal(registry.catalogue.modules[2].perl.tested.length, 0);
+  assert.ok(registry.catalogue.modules[2].perl.tested.length > 0);
+  for (const report of registry.catalogue.modules[2].perl.tested) {
+    assert.equal(report.distributionVersion, registry.catalogue.modules[2].version);
+    assert.match(report.source, /^https:\/\/www\.cpantesters\.org\/cpan\/report\//);
+    assert.ok(['pass', 'fail', 'na', 'unknown'].includes(report.grade));
+  }
 });
 
 test('unsafe IDs, missing translations, unsupported protocols and stale code evidence are rejected', () => {

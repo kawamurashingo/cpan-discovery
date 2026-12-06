@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { buildRegistry, textFields, protocols } = require('../lib/registry.cjs');
 const executionData = require('../execution-evidence-data.js');
+const catalogueEvidence = require('../catalogue-evidence.json');
 const root = path.resolve(__dirname, '..');
 const output = path.resolve(process.argv[2] || path.join(root, 'dist'));
 const revision = process.env.CPAN_DISCOVERY_SOURCE_REVISION || null;
@@ -14,6 +15,8 @@ const write = (name, value) => {
 };
 // All records are validated before any published data is written.
 write('api/v1/registry.json', registry);
+write('api/v1/catalogue-evidence.json', catalogueEvidence);
+for (const observation of catalogueEvidence.observations) write('api/v1/catalogue/observations/' + observation.id + '.json', { schemaVersion: catalogueEvidence.schemaVersion, sourceRevision: revision, observation });
 write('api/v1/execution-evidence.json', registry.executionEvidence);
 for (const artifact of executionData.artifacts) write('api/v1/execution/reports/' + artifact.artifactId + '.json', artifact.rawReport);
 write('api/v1/contract.json', {
@@ -26,6 +29,9 @@ write('api/v1/contract.json', {
   verificationStatuses: ['checked-example', 'unverified'],
   runtimeDependencyOrigins: ['cpan', 'perl-core'],
   executionAssessmentStatuses: ['checked-example', 'historical-only', 'not-confirmed', 'mixed', 'unverified'],
+  catalogueObservationStatuses: ['observed', 'unavailable'],
+  catalogueSourceKinds: ['release', 'repository', 'security', 'tests'],
+  catalogueFreshness: 'Facts have independent retrieval times. Security negatives require both retrieval and database generation within the review window. Exact Perl patch queries require the same recorded patch; a series query selects reported patches. Failed refreshes never renew confirmation.',
   executionFreshness: 'Assessments are dated snapshots. Re-evaluate the original observations at consumer time; a series query only selects the actual observed patch versions.',
   checkedExampleRequirements: ['dated HTTPS evidence source', 'actual environment', 'matching codeSha256', 'matching execution scope'],
   versioning: 'Additive fields may appear within v1. Breaking changes require another API major version.',

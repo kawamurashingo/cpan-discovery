@@ -14,3 +14,8 @@
 .global-project{background:#e7f1ec;border:1px solid #c4dbcf;padding:22px 24px;border-radius:12px}.global-project h2{margin-top:0}.project-links{display:flex;gap:12px 22px;flex-wrap:wrap;margin:18px 0;font-size:.875rem;font-weight:650}.global-project details{font-size:.875rem}.global-project details p{max-width:850px}
 
 .ci-summary{font-size:.875rem;color:var(--accent);font-weight:650;margin:14px 0}.ci-summary[data-verdict=unverified],.ci-summary[data-verdict=historical-only],.ci-summary[data-verdict=mixed],.ci-summary[data-verdict=not-confirmed]{color:var(--muted)}.ci-records{overflow:auto;margin-top:15px}.ci-records table{width:100%;border-collapse:collapse;font-size:.875rem;min-width:450px}.ci-records th,.ci-records td{padding:9px;text-align:left;border:1px solid var(--line);vertical-align:top}.ci-records th{background:var(--soft)}.ci-records td{overflow-wrap:anywhere}
+/* Source checks stay within expanded evidence details on narrow screens. */
+.catalogue-provenance { max-width: 100%; overflow-x: auto; margin-block: 1rem; }
+.catalogue-provenance table { border-collapse: collapse; font-size: .875rem; width: 100%; }
+.catalogue-provenance th, .catalogue-provenance td { padding: .65rem; text-align: left; border-bottom: 1px solid var(--border, #44535b); vertical-align: top; }
+.catalogue-provenance td:last-child { min-width: 7rem; }

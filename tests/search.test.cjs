@@ -2,7 +2,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const engine = require('../app.js');
 const catalog = require('../catalog.js');
-const now = Date.parse('2026-12-06T00:00:00Z');
+const now = Date.parse('2026-12-06T23:59:59Z');
 const find = patch => engine.search(catalog.modules, patch, catalog, now).map(entry => entry.id);
 
 test('module spelling, Japanese use cases and CVE identifiers are searchable', () => {
@@ -31,10 +31,13 @@ test('Perl versions use components and respect the exact minimum patch version',
 });
 
 test('declared minimums never pass a filter that requires verified tests', () => {
-  assert.deepEqual(find({ perl: '5.32.1', perlMode: 'tested' }), []);
   const entry = structuredClone(catalog.modules[0]);
-  entry.perl.tested = [{ version: '5.32.0', source: 'https://example.org/report' }];
-  assert.equal(engine.search([entry], { perl: '5.32.1', perlMode: 'tested' }, catalog, now).length, 1);
+  entry.perl.tested = [];
+  assert.equal(engine.search([entry], { perl: '5.32.1', perlMode: 'tested' }, catalog, now).length, 0);
+  entry.provenance.tests = { status: 'observed', retrievedAt: new Date(now).toISOString() };
+  entry.perl.tested = [{ version: '5.32.0', distributionVersion: entry.version, grade: 'pass', source: 'https://example.org/report' }];
+  assert.equal(engine.search([entry], { perl: '5.32', perlMode: 'tested' }, catalog, now).length, 1);
+  assert.equal(engine.search([entry], { perl: '5.32.1', perlMode: 'tested' }, catalog, now).length, 0);
   assert.equal(engine.search([entry], { perl: '5.34.0', perlMode: 'tested' }, catalog, now).length, 0);
 });
 

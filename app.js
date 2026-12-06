@@ -31,12 +31,22 @@ const DiscoverySearch = (() => {
   }
   function securityStatus(entry, catalog, now = Date.now()) {
     const s = entry.security;
-    const age = ageDays(catalog.checkedAt, now);
-    if (!s || !s.source || !catalog.securityDatabase?.commit || !Number.isFinite(catalog.securityMaxAgeDays) || catalog.securityMaxAgeDays <= 0 || s.status !== "reviewed" || s.version !== entry.version || !Array.isArray(s.affected) || !Array.isArray(s.known) || age === null || age < -1) return "unknown";
+    const age = ageDays(s?.checkedAt || catalog.checkedAt, now);
+    const database = s?.database || catalog.securityDatabase;
+    const databaseAge = ageDays(database?.updatedAt, now);
+    if (!s || !s.source || !/^[a-f0-9]{40}$/.test(database?.commit || '') || !Number.isFinite(catalog.securityMaxAgeDays) || catalog.securityMaxAgeDays <= 0 || s.version !== entry.version || !Array.isArray(s.affected) || !Array.isArray(s.known) || age === null || age < 0 || databaseAge === null || databaseAge < 0) return "unknown";
     // Existing positive findings remain findings even if the review becomes old.
     if (s.affected.length) return "affected";
-    if (age > catalog.securityMaxAgeDays) return "stale";
+    if (s.status !== "reviewed" || s.refreshStatus === "unavailable") return "unknown";
+    if (Math.max(age, databaseAge) > catalog.securityMaxAgeDays) return "stale";
     return "no-listed";
+  }
+  function factStatus(entry, kind, now = Date.now()) {
+    const source = entry.provenance?.[kind];
+    if (!source || source.status !== "observed") return "unknown";
+    const age = ageDays(source.retrievedAt, now);
+    if (age === null || age < 0) return "unknown";
+    return age > (kind === "tests" ? 90 : 30) ? "historical" : "observed";
   }
   function cleanState(input = {}) {
     const state = { ...defaults };
@@ -66,9 +76,11 @@ const DiscoverySearch = (() => {
     const target = state.perl && perlParts(state.perl);
     if (state.perl && !target) return false;
     if (state.perlMode === "tested") {
+      if (factStatus(entry, "tests", now) !== "observed") return false;
       if (!entry.perl?.tested?.some(test => {
         const version = perlParts(test.version);
-        return test.source && version && (!target || (version[0] === target[0] && version[1] === target[1]));
+        const exact = fold(state.perl).replace(/^v/i, "").split(".").length === 3;
+        return test.source && test.grade === "pass" && test.distributionVersion === entry.version && version && (!target || (version[0] === target[0] && version[1] === target[1] && (!exact || version[2] === target[2])));
       })) return false;
     } else if (target) {
       const comparison = entry.perl?.source ? comparePerl(state.perl, entry.perl.minimum) : null;
@@ -80,9 +92,9 @@ const DiscoverySearch = (() => {
     } else if (state.security !== "all" && security !== state.security) return false;
     const releaseAge = entry.release?.source ? ageDays(entry.release.date, now) : null;
     const commitAge = entry.maintenance?.source ? ageDays(entry.maintenance.commitDate, now) : null;
-    const repositoryKnown = typeof entry.maintenance?.archived === "boolean" && Boolean(entry.maintenance?.repository);
+    const repositoryKnown = typeof entry.maintenance?.archived === "boolean" && Boolean(entry.maintenance?.repository) && (!entry.provenance || factStatus(entry, "repository", now) === "observed");
     if (state.maintenance === "release-year" && !(releaseAge !== null && releaseAge >= 0 && releaseAge <= 365)) return false;
-    if (state.maintenance === "commit-year" && !(commitAge !== null && commitAge >= 0 && commitAge <= 365)) return false;
+    if (state.maintenance === "commit-year" && !(repositoryKnown && commitAge !== null && commitAge >= 0 && commitAge <= 365)) return false;
     if (state.maintenance === "release-older" && !(releaseAge !== null && releaseAge > 730)) return false;
     if (state.maintenance === "archived" && (!repositoryKnown || entry.maintenance.archived !== true)) return false;
     if (state.maintenance === "unknown" && repositoryKnown && releaseAge !== null && commitAge !== null) return false;
@@ -114,7 +126,7 @@ const DiscoverySearch = (() => {
     });
     return result.map(row => row.entry);
   }
-  return { defaults, fold, compact, words, perlParts, comparePerl, securityStatus, cleanState, fromURL, toURL, search };
+  return { defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = DiscoverySearch;
@@ -131,20 +143,22 @@ if (typeof document !== "undefined") (() => {
     en: {
       unknown: "Not verified", noListed: "No matching advisory in checked CPANSA snapshot", affected: "Listed version affected by an advisory", stale: "Review older than 30 days; recheck needed",
       perl: "Minimum Perl", docs: "author documentation", metadata: "release metadata", release: "CPAN release (UTC)", maintenance: "Repository snapshot", commit: "Last commit", archived: "Archived", notArchived: "Not archived",
-      security: "Vulnerability review", adoption: "Track record", dependents: "dependent distributions", facts: "Evidence, sources & limits", minimumNote: "The minimum requirement does not establish an upper supported version or reproduce a test on your Perl/OS.", testsNote: "No independently verified Perl/OS test records are stored for this candidate yet.",
+      security: "Vulnerability review", adoption: "Track record", dependents: "dependent distributions", facts: "Evidence, sources & limits", minimumNote: "The minimum requirement does not establish an upper supported version or reproduce a test on your Perl/OS.", testsNote: "No CPAN Testers summaries are retained for this candidate in the captured query.",
       securityNote: "Distribution only; dependencies, system packages and local installations were not audited. No matching advisory is not a guarantee of safety.", checked: "Checked", database: "CPANSA database snapshot", noEntry: "No advisory entry for this exact distribution was present in that snapshot.", history: "Historical reports (listed version is outside these affected ranges):", affectedHistory: "Advisory ranges; inspect the linked report for applicability:",
       adoptionNote: "MetaCPAN distribution-level dependents may include test/build dependencies. Counts are not production installations or companies.", csvScope: "This count is for Text-CSV; it does not prove use of the Text::CSV_PP backend.", core: "Bundled with Perl", bundledVersion: "bundled module version", coreNote: "The bundled version differs from the CPAN version shown above.", casesNote: "No production case study has been verified here.",
-      verifiedTests: "Sourced test records (only the reported environment)", verifiedCases: "Sourced production case studies", invalidPerl: "Enter a Perl version such as 5.14, 5.32.1 or v5.40.0.", reset: "Remove", query: "Search", purpose: "Purpose", perlMode: "Perl evidence", sort: "Sort", match: "Match", clearFacet: "Clear", alternative: "Try any word", count: (n,t) => `${n} of ${t} research candidates`,
-      emptyTested: "No independently verified tests for this Perl series are recorded here. Try the declared-minimum option to continue researching."
+      verifiedTests: "CPAN Testers summaries for this distribution version; reported environments, all grades. The original logs have not been independently reviewed here.", verifiedCases: "Sourced production case studies", invalidPerl: "Enter a Perl version such as 5.14, 5.32.1 or v5.40.0.", reset: "Remove", query: "Search", purpose: "Purpose", perlMode: "Perl evidence", sort: "Sort", match: "Match", clearFacet: "Clear", alternative: "Try any word", count: (n,t) => `${n} of ${t} research candidates`,
+      emptyTested: "No recent captured PASS summary matches this Perl version. A series selects reported patches; an exact patch requires that same version. Try the declared-minimum option to continue researching.",
+      provenance: "Source checks for each fact", provenanceNote: "Records retain selected facts and original response hashes. A failed refresh keeps earlier observations visible without renewing their confirmation. Release dates and declared minimums are separate from runtime support policy and recipe CI.", fact: "Fact", state: "Source check", retrieved: "Retrieved (UTC)", saved: "Preserved facts", observed: "Retrieved", historical: "Historical; recheck needed", unavailable: "Unavailable / unconfirmed", sourceKinds: { release: "Exact release metadata", repository: "Repository activity", security: "CPANSA lookup", tests: "CPAN Testers summaries" }, reportsCount: "Captured summaries in the requested 90-day window", shownReports: "Showing the newest 8 of up to 60 retained summaries. This is a sample, not a complete support matrix."
     },
     ja: {
       unknown: "未確認", noListed: "確認したCPANSAで掲載版への該当報告なし", affected: "掲載版に影響する脆弱性報告あり", stale: "確認から30日超過・再照合が必要",
       perl: "最低Perl要件", docs: "作者の文書", metadata: "配布メタデータ", release: "CPANリリース（UTC）", maintenance: "リポジトリの確認結果", commit: "最終コミット", archived: "アーカイブ済み", notArchived: "アーカイブされていません",
-      security: "脆弱性の照合", adoption: "利用実績", dependents: "件の配布物が依存", facts: "根拠・参照元・未確認の項目", minimumNote: "最低要件は対応上限の宣言でも、お使いのPerl・OSで動作を再現した結果でもありません。", testsNote: "この候補のPerl・OS別の独立した検証記録は、まだ収録していません。",
+      security: "脆弱性の照合", adoption: "利用実績", dependents: "件の配布物が依存", facts: "根拠・参照元・未確認の項目", minimumNote: "最低要件は対応上限の宣言でも、お使いのPerl・OSで動作を再現した結果でもありません。", testsNote: "この候補について、今回の照会範囲のCPAN Testers報告概要は保存されていません。",
       securityNote: "配布物単体の照合です。依存先・OSパッケージ・手元のインストール環境は未調査です。該当報告がないことは安全性の保証ではありません。", checked: "確認日", database: "照合したCPANSAのスナップショット", noEntry: "このスナップショットに当該配布物名の脆弱性レコードはありませんでした。", history: "過去の報告（掲載版は次の影響範囲に含まれません）：", affectedHistory: "報告の影響範囲。掲載版への該当性は参照元でも確認できます：",
       adoptionNote: "MetaCPAN上で配布物に依存している数です。テスト・ビルド時の依存を含む場合があり、本番導入件数や企業数を示しません。", csvScope: "Text-CSV全体の件数であり、Text::CSV_PPバックエンドの利用件数ではありません。", core: "Perl本体への同梱実績", bundledVersion: "同梱モジュール版", coreNote: "同梱版は、このページで掲載しているCPAN版と異なります。", casesNote: "本番導入の公開事例は、このページでは未確認です。",
-      verifiedTests: "参照元を確認した試験記録（報告された環境のみ）", verifiedCases: "参照元を確認した本番導入事例", invalidPerl: "5.14、5.32.1、v5.40.0 のようなPerlバージョンを入力してください。", reset: "解除", query: "検索語", purpose: "用途", perlMode: "Perl対応の根拠", sort: "並び順", match: "一致方法", clearFacet: "条件を解除", alternative: "いずれかの語で検索", count: (n,t) => `${n} / ${t} 件の調査候補`,
-      emptyTested: "このPerl系列の独立した検証記録は、まだ収録していません。調査を続けるには「宣言された最低要件で照合」に切り替えられます。"
+      verifiedTests: "この配布バージョンに対するCPAN Testersの報告概要です。成功以外の結果も含みます。このサイトでは元のログの独立した再検証は行っていません。", verifiedCases: "参照元を確認した本番導入事例", invalidPerl: "5.14、5.32.1、v5.40.0 のようなPerlバージョンを入力してください。", reset: "解除", query: "検索語", purpose: "用途", perlMode: "Perl対応の根拠", sort: "並び順", match: "一致方法", clearFacet: "条件を解除", alternative: "いずれかの語で検索", count: (n,t) => `${n} / ${t} 件の調査候補`,
+      emptyTested: "最近取得したPASS報告に、このPerl版への一致がありません。系列指定は報告されたパッチ版から選び、パッチ版指定は完全一致で照合します。「宣言された最低要件で照合」でも調査できます。",
+      provenance: "情報ごとの取得記録", provenanceNote: "照合に使った事実の抜粋と、元の応答のハッシュを保存しています。更新失敗時も過去の記録を残し、確認日時は更新しません。リリース日・宣言された最低要件・Perl自体のサポート方針・レシピのCIは、それぞれ別の情報です。", fact: "対象の情報", state: "取得状態", retrieved: "取得日時（UTC）", saved: "保存した根拠", observed: "取得済み", historical: "過去の記録・再確認が必要", unavailable: "取得不可・未確認", sourceKinds: { release: "掲載版の配布メタデータ", repository: "リポジトリの活動", security: "CPANSAとの照合", tests: "CPAN Testersの報告概要" }, reportsCount: "指定した90日間について取得した報告数", shownReports: "保存した最大60件のうち新しい8件を表示します。報告の標本であり、完全な対応表ではありません。"
     }
   };
   const node = (tag, value, className) => {
@@ -185,28 +199,31 @@ if (typeof document !== "undefined") (() => {
     fact(t.maintenance, maintenance);
     fact(t.adoption, Number.isInteger(adoptionData.dependents) && adoptionData.dependents >= 0 ? `${adoptionData.dependents} ${t.dependents} (${entry.distribution})` : t.unknown);
     const details = node("details", null, "evidence-details"); details.append(node("summary", t.facts));
-    const minimum = node("p", t.minimumNote + " ");
+    const minimum = node("p", t.minimumNote + " " + t.checked + ": " + (perl.checkedAt || catalog.checkedAt) + ". ");
     if (perl.source) minimum.append(link(perl.basis === "metadata" ? "META.json" : "README", perl.source));
     details.append(minimum);
-    const testRecords = (perl.tested || []).filter(record => record.source && DiscoverySearch.perlParts(record.version));
+    const testRecords = (perl.tested || []).filter(record => record.source && DiscoverySearch.perlParts(record.version) && record.distributionVersion === entry.version);
+    if (perl.testSummary) details.append(node("p", `${t.reportsCount}: ${perl.testSummary.total}. PASS ${perl.testSummary.counts.pass} / FAIL ${perl.testSummary.counts.fail} / NA ${perl.testSummary.counts.na} / UNKNOWN ${perl.testSummary.counts.unknown}.`));
     if (testRecords.length) {
       details.append(node("p", t.verifiedTests));
       const list = node("ul");
-      for (const record of testRecords) { const li = node("li"); li.append(link([`Perl ${record.version}`, record.os, record.architecture].filter(Boolean).join(" / "), record.source)); list.append(li); }
-      details.append(list);
+      for (const record of testRecords.slice(0, 8)) { const li = node("li"); li.append(link([record.grade.toUpperCase(), `Perl ${record.version}`, record.os, record.architecture, record.reportedAt].filter(Boolean).join(" / "), record.source)); list.append(li); }
+      details.append(list, node("p", t.shownReports));
+      if (entry.id === "Text::CSV_PP") details.append(node("p", language === "ja" ? "報告の対象はText-CSV配布物です。すべてのバックエンドや設定での動作確認を意味しません。" : "Reports target the Text-CSV distribution; they do not establish every backend or configuration."));
     } else details.append(node("p", t.testsNote));
-    const review = node("p", `${t.checked}: ${catalog.displayDate}. ${t.securityNote} `);
+    const review = node("p", `${t.checked}: ${securityData.checkedAt || catalog.checkedAt}. ${t.securityNote} `);
     if (securityData.source) review.append(link("CPANSA", securityData.source));
     details.append(review);
-    const snapshot = node("p", `${t.database}: ${catalog.securityDatabase.commit.slice(0, 12)} (${catalog.securityDatabase.updatedAt.slice(0,10)}).`); details.append(snapshot);
-    if (securityData.status === "reviewed" && !knownAdvisories.length) details.append(node("p", t.noEntry));
+    const database = securityData.database || catalog.securityDatabase;
+    const snapshot = node("p", `${t.database}: ${database.commit.slice(0, 12)} (${database.updatedAt.slice(0,10)}).`); details.append(snapshot);
+    if (securityData.status === "reviewed" && securityData.recordPresent !== true && !knownAdvisories.length) details.append(node("p", t.noEntry));
     if (knownAdvisories.length) {
-      details.append(node("p", securityData.affected?.length ? t.affectedHistory : t.history));
+      details.append(node("p", securityData.affected?.length || securityData.status !== "reviewed" ? t.affectedHistory : t.history));
       const list = node("ul");
       for (const advisory of knownAdvisories) list.append(node("li", `${advisory.cve || advisory.id}: ${advisory.affected}; ${language === "ja" ? "修正版" : "fixed"} ${advisory.fixed}`));
       details.append(list);
     }
-    const adoption = node("p", t.adoptionNote + " ");
+    const adoption = node("p", t.adoptionNote + " " + t.checked + ": " + (adoptionData.checkedAt || catalog.checkedAt) + ". ");
     if (adoptionData.source) adoption.append(link(entry.distribution, adoptionData.source));
     details.append(adoption);
     if (entry.id === "Text::CSV_PP") details.append(node("p", t.csvScope));
@@ -222,6 +239,20 @@ if (typeof document !== "undefined") (() => {
       for (const study of caseStudies) { const li = node("li"); li.append(link(study.title || study.source, study.source)); list.append(li); }
       details.append(list);
     } else details.append(node("p", t.casesNote));
+    if (entry.provenance) {
+      details.append(node("h4", t.provenance), node("p", t.provenanceNote));
+      const wrap = node("div", null, "catalogue-provenance"), table = node("table"), head = node("tr");
+      for (const label of [t.fact, t.state, t.retrieved, t.saved]) { const th = node("th", label); th.scope = "col"; head.append(th); }
+      const thead = node("thead"); thead.append(head); table.append(thead);
+      const body = node("tbody");
+      for (const kind of ["release", "repository", "security", "tests"]) {
+        const record = entry.provenance[kind]; if (!record) continue;
+        const status = DiscoverySearch.factStatus(entry, kind), row = node("tr"), saved = node("td");
+        row.append(node("td", t.sourceKinds[kind]), node("td", status === "observed" ? t.observed : status === "historical" ? t.historical : t.unavailable), node("td", record.retrievedAt));
+        saved.append(link(t.saved, record.preservedRecord)); row.append(saved); body.append(row);
+      }
+      table.append(body); wrap.append(table); details.append(wrap);
+    }
     facts.append(dl, details);
   }
   for (const card of cards) {
