@@ -1,3 +1,13 @@
+# Catalogue evidence — 2026-12-06 (JST)
+
+Current evidence is recorded per fact in `catalog.js`, with preserved observations in `catalogue-evidence.json`. [CATALOGUE_EVIDENCE.md](CATALOGUE_EVIDENCE.md) defines refresh, freshness, source/hash checks and interpretation. The historical manual snapshot below records the starting point; it is not the timestamp for later source checks.
+
+The 0.8 refresh retrieved all four providers for the three listed candidates. The bounded CPAN Testers responses contained 810 summaries: 760 PASS and 50 FAIL. These are third-party reports for a requested window, not unique installations, independently reviewed logs or a language-quality ranking. Each provider retains all-grade counts and the newest 60 summaries; the UI shows eight and links the preserved record. Text-CSV summaries concern the distribution, not every backend/configuration.
+
+Release and repository dates matched the earlier observations. The pinned CPANSA generated database contains five HTTP-Tiny advisory ranges; the listed 0.096 version is outside those supported ranges. Data-Printer and Text-CSV have no exact matching advisory record in that generated snapshot. This remains a scoped, expiring lookup. Dependency counts, core-inclusion notes and author-documentation minimums were not rechecked and keep their original date.
+
+## Historical manual snapshot
+
 # Evidence snapshot: 2026-12-06 (JST)
 
 This is a dated lookup of the three published candidates, not an automated audit of a visitor's environment. Filtering runs locally from `catalog.js`; no live CPAN data or vulnerability feed is fetched by the page.
@@ -33,9 +43,9 @@ Database: [CPANSA at 10e9cb70a7048b5a8183545471a0b281ea4b2649](https://github.co
 
 [Perldoc for Perl 5.42.0](https://perldoc.perl.org/5.42.0/HTTP::Tiny) documents bundled HTTP::Tiny 0.090. This is evidence of core inclusion for the module; it is **not** the 0.096 CPAN release in this catalogue, and its security state must be assessed separately.
 
-No independently verified Perl-series/OS test records or sourced production case studies are stored yet. Those filters intentionally return no candidates. MetaCPAN/CPAN Testers links alone are not imported as verified execution records.
+At this initial manual snapshot, no independently verified Perl-series/OS test records or sourced production case studies were stored. Later captured CPAN Testers summaries are described above and remain separate from recipe execution records and independently reviewed logs.
 
-## Refresh procedure
+## Original manual refresh procedure (superseded by CATALOGUE_EVIDENCE.md)
 
 1. Pin and inspect the listed release metadata/docs and upstream repository head. Record source links and observable dates; preserve unknowns.
 2. Refresh the exact distribution names against a pinned CPANSA snapshot. Compare every affected range with the listed version. Record known and affected advisory IDs separately; do not audit dependencies implicitly.

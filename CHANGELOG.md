@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.0-preview — 2026-12-06
+
+- Added a bounded read-only collector and review-only importer for exact release metadata, repository activity, pinned CPANSA and exact-version CPAN Testers summaries.
+- Preserved source identities, independent retrieval times, response hashes, factual excerpts and unavailable outcomes in the public API.
+- Kept old observations and unrelated fact dates; a fresh retrieval cannot renew an old security database.
+- Added EN/JA source-check tables and reported-PASS filters with exact patch matching, all-grade counts and explicit newest-report sampling.
+- Kept distribution reports separate from independently reviewed logs, recipe CI, backend coverage, runtime support policy and production adoption.
+- Documented source request limits and the manual refresh/review procedure; no scheduled writes were enabled.
+
 ## 0.7.0-preview — 2026-12-06
 
 - Centred the roadmap on reusable, checkable evidence for people and AI; promoted provenance work and tracked the first durable-evidence increment in #13.

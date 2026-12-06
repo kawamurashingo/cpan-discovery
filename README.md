@@ -10,7 +10,7 @@ Build a shared, continuously maintained evidence base that helps people and AI t
 
 ## Preview
 
-Open `index.html` in a browser. No dependencies or build step. English is the default; Japanese is available via the language switch. Search filters the displayed candidates by purpose, bilingual keywords, Perl requirements, dated security evidence, maintenance signals and adoption evidence. Filtered URLs can be bookmarked or shared. Catalogue entries remain documentation-based previews. The separate starter recipes have scoped local execution checks described in RECIPE_CHECKS.md.
+Open `index.html` in a browser. No dependencies or build step. English is the default; Japanese is available via the language switch. Search filters the displayed candidates by purpose, bilingual keywords, Perl requirements, dated security evidence, maintenance signals and adoption evidence. Filtered URLs can be bookmarked or shared. Catalogue entries remain documentation-based previews. The separate starter recipes have scoped execution checks described in RECIPE_CHECKS.md. Catalogue facts now carry independent source checks; see [catalogue evidence](CATALOGUE_EVIDENCE.md).
 
 ## Public website
 
@@ -29,6 +29,10 @@ Publication verification: 29 local tests passed; all three Linux Perl matrix job
 GitHub is the canonical source and revision history. The requested public host is ChatGPT Sites, not GitHub Pages. Deploy the HTML, CSS and JavaScript from the same Git commit to a separate CPAN Discovery Site, verify the bilingual content and search, and record the public URL and deployed commit once verified. Do not modify the CPAN Rescue site or configure a custom domain without a domain decision. The public URL and deployed website source commit are recorded above. Documentation-only commits may follow that source commit without changing the deployed page.
 
 For a self-contained HTML export, run `python3 tools/export_site.py` from the repository root. The output includes `dist/index.html`, `/api/v1/` JSON records and matching `/downloads/` script files. Exporting requires Node 22+ and Python 3; visitors need no build tools. Deploy the generated `dist/index.html` through the supported Sites publishing workflow; the script does not publish anything. Set `.openai/hosting.json` in the deployment checkout to the existing Sites project ID above and `static.directory` to `dist`. Keep GitHub as the canonical source; Sites stores a deployment copy. Verify the resulting site in the browser before recording a new deployment.
+
+## Refresh catalogue evidence
+
+[Catalogue evidence guide](CATALOGUE_EVIDENCE.md) documents the read-only collector, review-only importer, per-fact timestamps, preserved factual excerpts, unavailable states and request policy. The public JSON includes the same source checks as the English/Japanese cards. Partial refreshes do not renew unrelated evidence.
 
 ## Reuse the evidence
 
@@ -67,7 +71,7 @@ The HTTP execution check uses a local fixture; it does not contact the public HT
 
 Search accepts module names, Japanese/English use cases, full-width characters and recorded CVE IDs. Filters combine with AND; keywords can use all-word or any-word matching. Empty states offer changes that actually produce results. English is the default for new visitors; shared URLs explicitly preserve language and all search conditions.
 
-Perl filters distinguish declared minimums from sourced test records for a Perl series. No comprehensive module/environment test records or production case studies are currently stored in the catalogue; starter recipe checks are documented separately. Missing evidence never satisfies a confirmed-evidence filter. CPANSA checks are tied to the listed distribution version; no matching record is not a safety guarantee or a dependency audit, and the negative result expires after 30 days. Release/commit recency is an observable signal, not an automatic maintained/unmaintained label. Reverse-dependency counts are distribution-level snapshots, not company or production-installation counts.
+Perl filters distinguish declared minimums from sourced test records for a Perl series. Captured CPAN Testers summaries now record exact distribution versions, environments and all-grade counts; original logs are not independently reviewed here. These summaries do not establish a comprehensive support matrix. No production case studies are currently stored; starter recipe checks remain separate. Missing evidence never satisfies a confirmed-evidence filter. CPANSA checks are tied to the listed distribution version; no matching record is not a safety guarantee or a dependency audit, and the negative result requires both source retrieval and database generation within 30 days. Release/commit recency is an observable signal, not an automatic maintained/unmaintained label. Reverse-dependency counts are distribution-level snapshots, not company or production-installation counts.
 
 ## Maintenance
 
