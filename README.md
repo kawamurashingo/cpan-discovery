@@ -16,11 +16,13 @@ Open `index.html` in a browser. No dependencies or build step. English is the de
 
 [CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
 
-Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.6 public registry, static scripts and contribution entry points were published and checked at the public URL on 2026-12-06 (JST).
+Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.7 durable CI evidence, public JSON and equivalent EN/JA recipe observations were published and checked at the public URL on 2026-12-06 (JST).
 
-- Website source commit: [`1f7280ad1c4948e0d7ebc4def16e48b819c771f3`](https://github.com/kawamurashingo/cpan-discovery/commit/1f7280ad1c4948e0d7ebc4def16e48b819c771f3)
+- Website source commit: [`c47e31ab4fb615810e7f2a4fa99079900ab8037b`](https://github.com/kawamurashingo/cpan-discovery/commit/c47e31ab4fb615810e7f2a4fa99079900ab8037b)
 - Sites project ID: `appgprj_6b149139cfa4819180d6681904dda0a7`
-- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_f8383e9fd9f48191b8857537a7c976c2`
+- Sites saved version: `appgprj_6b149139cfa4819180d6681904dda0a7~appgver_007b001cdfb48191a1c874f9abd5a301`
+
+Publication verification: 29 local tests passed; all three Linux Perl matrix jobs passed in [the reviewed CI run](https://github.com/kawamurashingo/cpan-discovery/actions/runs/47607173301). The published registry identifies the website source commit above. The retained example reports record actual Perl 5.40.5, 5.42.3 and 5.44.0; HTTP checks cover loopback fixtures. See [completed evidence increment #13](https://github.com/kawamurashingo/cpan-discovery/issues/13).
 
 ## Publish with ChatGPT Sites
 
