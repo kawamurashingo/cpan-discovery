@@ -67,6 +67,24 @@ test('fresh retrieval cannot renew an old database and partial refresh cannot re
   assert.equal(search.securityStatus(http(next), next.catalog, now + 31 * 86400000), 'stale');
 });
 
+test('a later retrieval of an older advisory generation cannot replace a newer finding', () => {
+  for (const [newRange, oldRange, expected] of [
+    ['<0.100', '<0.095', 'affected'],
+    ['<0.095', '<0.100', 'no-listed'],
+  ]) {
+    const first = run([item('security', database(newRange))]);
+    const old = item('security', database(oldRange, '2026-11-20T00:00:00Z'), '2026-12-03T00:00:00Z');
+    const result = run([old], first.evidence, first.catalog);
+    assert.equal(search.securityStatus(http(result), result.catalog, now), expected);
+    assert.deepEqual(http(result).security, http(first).security);
+    assert.deepEqual(http(result).provenance.security, http(first).provenance.security);
+    const archived = result.evidence.observations[1];
+    assert.equal(archived.retrievedAt, '2026-12-03T00:00:00Z');
+    assert.equal(archived.data.generatedAt, '2026-11-20T00:00:00.000Z');
+    assert.deepEqual(engine.validateCatalogue(result.catalog, result.evidence), []);
+  }
+});
+
 test('failed refreshes preserve history and positive findings without becoming negative results', () => {
   for (const [range, expected] of [['<0.100', 'affected'], ['<0.095', 'unknown']]) {
     const first = run([item('security', database(range))]);
