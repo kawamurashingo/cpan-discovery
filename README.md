@@ -1,12 +1,12 @@
 # CPAN Discovery
 
-Make Perl a deliberate first choice for practical work. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
+Shared, checkable evidence for people and AI to choose Perl well. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
 
 ## Goal and issue management
 
 [Global goal and tracked issues](https://github.com/kawamurashingo/cpan-discovery/issues/3) · [Roadmap](ROADMAP.md) · [Contribution guide](CONTRIBUTING.md) · [Registry API](API.md)
 
-Build a worldwide, evidence-backed selection and execution platform for Perl. The initial platform gates are 100 recipes across 20 domains and 20 task comparisons; long-term impact targets are documented separately and are not current adoption claims. Work is prioritised and accepted through the linked issues.
+Build a shared, continuously maintained evidence base that helps people and AI tools decide when and how to use Perl for real work. The initial platform gates are 100 recipes across 20 domains and 20 task comparisons; long-term impact targets are documented separately and are not current adoption claims. Work is prioritised and accepted through the linked issues.
 
 ## Preview
 
@@ -27,6 +27,12 @@ Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the st
 GitHub is the canonical source and revision history. The requested public host is ChatGPT Sites, not GitHub Pages. Deploy the HTML, CSS and JavaScript from the same Git commit to a separate CPAN Discovery Site, verify the bilingual content and search, and record the public URL and deployed commit once verified. Do not modify the CPAN Rescue site or configure a custom domain without a domain decision. The public URL and deployed website source commit are recorded above. Documentation-only commits may follow that source commit without changing the deployed page.
 
 For a self-contained HTML export, run `python3 tools/export_site.py` from the repository root. The output includes `dist/index.html`, `/api/v1/` JSON records and matching `/downloads/` script files. Exporting requires Node 22+ and Python 3; visitors need no build tools. Deploy the generated `dist/index.html` through the supported Sites publishing workflow; the script does not publish anything. Set `.openai/hosting.json` in the deployment checkout to the existing Sites project ID above and `static.directory` to `dist`. Keep GitHub as the canonical source; Sites stores a deployment copy. Verify the resulting site in the browser before recording a new deployment.
+
+## Reuse the evidence
+
+[Execution evidence guide](EXECUTION_EVIDENCE.md) explains the durable CI snapshots, exact measured versions, matching-code requirements and historical/unknown states. The public registry includes per-recipe observations, source links and assessment times. The browser re-evaluates those observations at read time.
+
+For example, run `node tools/query_evidence.cjs --recipe csv --perl 5.42 --os linux` to inspect matching recorded patch versions without installing modules or running the example again. The query selects observations; it does not promise support for an entire Perl series.
 
 ## Start with a task, Python or Ruby
 
@@ -66,7 +72,3 @@ Perl filters distinguish declared minimums from sourced test records for a Perl 
 Research weekly; update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
 
 The source license is not yet selected; confirm licensing before accepting external contributions.
-
-## Verified foundation delivery
-
-PR #12 delivered issues #4–#6. The Linux Perl 5.40/5.42/5.44 matrix passed for the reviewed source: [verification run](https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365). Twenty-one local checks passed. The published API records canonical source revision 1f7280ad1c4948e0d7ebc4def16e48b819c771f3. The broader roadmap remains open; an exposed API is not a claim of external adoption.

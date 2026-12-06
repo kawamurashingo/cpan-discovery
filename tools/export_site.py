@@ -11,7 +11,7 @@ args = parser.parse_args()
 html = (root / "index.html").read_text(encoding="utf-8")
 css = (root / "style.css").read_text(encoding="utf-8")
 scripts = [(name, (root / name).read_text(encoding="utf-8"))
-           for name in ("catalog.js", "recipes.js", "app.js", "onramp.js")]
+           for name in ("catalog.js", "recipes.js", "execution-evidence-data.js", "execution-evidence.js", "app.js", "onramp.js")]
 style_tag = '<link rel="stylesheet" href="style.css">'
 if html.count(style_tag) != 1:
     raise SystemExit("Expected exactly one local stylesheet reference")
