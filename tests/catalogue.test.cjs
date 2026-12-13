@@ -137,6 +137,29 @@ test('published facts and exported observations agree and tampered claims are re
   assert.match(validateRegistry(registry).join(), /catalogue/);
 });
 
+test('import rejects corrupted existing history or drifted catalogue', () => {
+  const baseline = run([item('security', database())]);
+  const incoming = { schemaVersion: '1.0.0', items: [item('tests', [report()])] };
+
+  const damagedHistory = structuredClone(baseline.evidence);
+  damagedHistory.observations[0].data.version = '0.000';
+  assert.throws(
+    () => engine.importBundle(incoming, baseline.catalog, damagedHistory, now),
+    /existing catalogue evidence invalid:.*hash mismatch/
+  );
+
+  const driftedCatalogue = structuredClone(baseline.catalog);
+  driftedCatalogue.modules.find(e => e.id === 'HTTP::Tiny').security.affected = ['invented'];
+  assert.throws(
+    () => engine.importBundle(incoming, driftedCatalogue, baseline.evidence, now),
+    /existing catalogue evidence invalid:.*do not match/
+  );
+
+  const result = engine.importBundle(incoming, baseline.catalog, baseline.evidence, now);
+  assert.equal(result.evidence.observations.length, 2);
+  assert.deepEqual(result.evidence.observations[0], baseline.evidence.observations[0]);
+});
+
 test('import command is review-only by default and a bad hash leaves files unchanged', () => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'discovery-catalogue-'));
   const root = path.resolve(__dirname, '..');
