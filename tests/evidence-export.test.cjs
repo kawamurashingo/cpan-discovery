@@ -39,3 +39,17 @@ test('each language has one initially disabled JSON export button', () => {
     assert.equal(section.match(/data-export-evidence disabled/g)?.length, 1);
   }
 });
+
+test('shared evidence resolves beneath its publication directory without search or local details', () => {
+  const snapshot = url => engine.evidenceSnapshot(catalog.modules, catalog, now, url);
+  const data = snapshot('https://user:secret@example.org/discovery/index.html?q=private#frag');
+  assert.equal(data.evidenceBaseUrl, 'https://example.org/discovery/');
+  for (const m of data.modules) {
+    for (const source of Object.values(m.provenance)) {
+      if (source.preservedRecord) assert.equal(new URL(source.preservedRecord, data.evidenceBaseUrl).href,
+        'https://example.org/discovery/api/v1/catalogue/observations/' + source.id + '.json');
+    }
+  }
+  assert.equal(snapshot('file:///private/index.html').evidenceBaseUrl, 'https://cpan-rescue.com/discovery/');
+  assert.equal(snapshot('https://example.org/?q=private').evidenceBaseUrl, 'https://example.org/');
+});

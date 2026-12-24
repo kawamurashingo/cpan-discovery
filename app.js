@@ -127,9 +127,14 @@ const DiscoverySearch = (() => {
     return result.map(row => row.entry);
   }
   // Export only reviewed fields. Never include the visitor's query, URL or DOM text.
-  function evidenceSnapshot(results, catalog, now = Date.now()) {
+  function evidenceSnapshot(results, catalog, now = Date.now(), pageURL) {
+    const fallback = "https://cpan-rescue.com/discovery/";
+    const base = new URL(".", pageURL && /^https?:\/\//i.test(pageURL) ? pageURL : fallback);
+    base.username = "";
+    base.password = "";
     return {
       kind: "cpan-discovery-search-evidence", schemaVersion: "1.0.0",
+      evidenceBaseUrl: base.href,
       evaluatedAt: new Date(now).toISOString(),
       scope: "Selected catalogue releases only. Minimum Perl is not a test result. PASS applies only to the recorded environment. Missing evidence is unknown. No listed advisory does not establish safety.",
       securityMaxAgeDays: catalog.securityMaxAgeDays,
@@ -302,7 +307,7 @@ if (typeof document !== "undefined") (() => {
       download.disabled = !result.length || Boolean(invalidPerl);
       download.onclick = () => {
         if (download.disabled) return;
-        const snapshot = DiscoverySearch.evidenceSnapshot(result, catalog, evaluatedAt);
+        const snapshot = DiscoverySearch.evidenceSnapshot(result, catalog, evaluatedAt, location.href);
         const blob = new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" });
         const link = document.createElement("a");
         link.href = URL.createObjectURL(blob);

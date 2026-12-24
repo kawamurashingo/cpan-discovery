@@ -59,7 +59,7 @@ Security uses its own checked time and database generation time; failed refreshe
 
 ## Search evidence download
 
-Use **Download evidence (JSON)** after filtering. The browser creates `cpan-discovery-evidence.json` locally. This is a selection from the catalogue, separate from the complete registry. It excludes the query, page URL, rendered text and recipe checks. Selected module names can still reveal interests. Review before sharing.
+Use **Download evidence (JSON)** after filtering. The browser creates `cpan-discovery-evidence.json` locally. This is a selection from the catalogue, separate from the complete registry. Resolve each relative `provenance.*.preservedRecord` with `new URL(record.preservedRecord, snapshot.evidenceBaseUrl)`. The export includes the HTTP(S) publication directory, excluding credentials, query, fragment and page filename. Local files use `https://cpan-rescue.com/discovery/` as a fallback. The host must publish the matching API files. Rendered text and recipe checks are excluded. Selected module names can still reveal interests. Review before sharing.
 
 Read `kind=cpan-discovery-search-evidence` and `schemaVersion=1.0.0` before consuming `modules` in display order. Use `distribution` and `version` together. Compare `perl.minimum` with `perl.tested`. Cite each applicable `provenance` source and retrieval date. The browser clock at search time supplies `evaluatedAt`, not a new source check. Reassess freshness before reuse. Per-release security database metadata takes precedence over the top-level fallback.
 
