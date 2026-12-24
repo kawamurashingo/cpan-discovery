@@ -2,14 +2,14 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {base,rows} = require('./discovery-data.cjs');
-const out = process.argv[2];
+const index = path.resolve(process.argv[2]);
+const out = path.dirname(index);
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function write(file,data) {
   const dest = path.join(out,file);
   fs.mkdirSync(path.dirname(dest),{recursive:true});
   fs.writeFileSync(dest,data);
 }
-const index = path.join(out,'index.html');
 let html = fs.readFileSync(index,'utf8');
 const jsonld = data => '<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org',...data}).replaceAll('<','\\u003c')+'</script>';
 const items = [];
@@ -48,6 +48,6 @@ ${pass ? '<p>'+anchor(pass.source,'Example PASS · Perl '+pass.perl+' · '+pass.
 <p><small>${esc(m.tests_status)} · ${esc(m.tests_checked_at.slice(0,10))} UTC · Limited sample / 全環境の保証ではありません</small></p></section>
 <footer><a href="evidence.json">JSON</a><a href="../../?q=${encodeURIComponent(m.module)}#find-en">Full evidence</a><a href="../../?lang=ja&amp;q=${encodeURIComponent(m.module)}#find-ja" lang="ja">出典と詳細</a></footer></main></body></html>`);
 }
-write('index.html',html.replace('</head>','<link rel="alternate" type="application/json" href="api/v1/registry.json">'+jsonld({'@type':'ItemList',name:'CPAN Discovery',itemListElement:items})+'</head>'));
+write(path.basename(index),html.replace('</head>','<link rel="alternate" type="application/json" href="api/v1/registry.json">'+jsonld({'@type':'ItemList',name:'CPAN Discovery',itemListElement:items})+'</head>'));
 write('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+[base,...rows.map(m=>m.url)].map(url=>'<url><loc>'+esc(url)+'</loc></url>').join('\n')+'\n</urlset>\n');
 write('llms.txt','# CPAN Discovery\n\n> Selected Perl releases. Cite version, date and source. Missing tests are unknown. A PASS only covers the recorded environment.\n\n## Data\n\n- [Registry]('+base+'api/v1/registry.json)\n- [Contract]('+base+'api/v1/contract.json)\n\n## Modules\n\n'+links.join('\n')+'\n');

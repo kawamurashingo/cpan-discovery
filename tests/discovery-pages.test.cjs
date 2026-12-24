@@ -11,11 +11,11 @@ test('each release has linked HTML, JSON and sitemap entries', t => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(),'discovery-pages-'));
   t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
   const file = name => fs.readFileSync(path.join(dir,name),'utf8');
-  fs.copyFileSync(path.resolve(__dirname,'../index.html'),path.join(dir,'index.html'));
-  execFileSync(process.execPath,[path.resolve(__dirname,'../tools/discovery-pages.cjs'),dir]);
+  fs.copyFileSync(path.resolve(__dirname,'../index.html'),path.join(dir,'custom.html'));
+  execFileSync(process.execPath,[path.resolve(__dirname,'../tools/discovery-pages.cjs'),path.join(dir,'custom.html')]);
   for(const m of rows){
     const rel = m.url.slice(base.length);
-    assert.equal(file('index.html').split('href="'+rel+'"').length,3);
+    assert.equal(file('custom.html').split('href="'+rel+'"').length,3);
     assert.ok(file('sitemap.xml').includes('<loc>'+m.url+'</loc>'));
     assert.ok(file('llms.txt').includes(m.url));
     assert.deepEqual(JSON.parse(file(rel+'evidence.json')),m);
