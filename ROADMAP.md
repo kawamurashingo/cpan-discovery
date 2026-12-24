@@ -1,6 +1,17 @@
-# CPAN Discovery: shared evidence for choosing Perl
+# CPAN Discovery — evidence for choosing Perl modules
 
-中心目標：人とAIがPerlを選ぶための、検証できる根拠を蓄積し、世界で共有・更新できる基盤を作る。
+**人とAIが、知名度に左右されず、対象環境で使えるPerlモジュールを根拠付きで選べるようにする。**
+
+優先するのは、特定の版について「何が確認できたか」「何が分からないか」「どこで再確認できるか」に答えること。作者自身の作品にも同じ基準を適用する。古い環境での成功例も残し、今の版に当てはまるかを区別する。
+
+## Development priorities
+
+1. **P0 — Share evidence.** Keep the same version, sources, observation dates and gaps in the bilingual UI and downloadable search results. Check that no private query text is exported.
+2. **P0 — Extend coverage with review.** Track release changes and preserve prior evidence under its original version. Publish counts of covered releases and missing observations by field. Never turn a failed fetch into a positive finding.
+3. **P1 — Compare environments.** Record declared Perl requirements separately from reported OS/Perl tests. Add sourced Pure Perl and runtime dependency observations, distinguishing direct dependencies from transitive ones and core status by Perl version.
+4. **P2 — Validate reuse.** Test whether independent tools can cite the right release, identify gaps and reproduce an example. Consider MCP after validating the JSON workflow.
+
+Recipe counts and comparison targets below remain secondary milestones. Prioritise gaps affecting real selection decisions.
 
 Build a shared, continuously maintained evidence base that helps people and AI tools decide when and how to use Perl for real work. Make the practical value of CPAN discoverable, reproducible and comparable by developers and the tools they use. The first successful script is one step in this broader change. Record execution observations, environments, failures, constraints and adoption reasons so the next reader or tool can reuse that investigation. Coverage counts are milestones; confirmed use of the evidence and appropriate, successful Perl use determine impact.
 
@@ -43,7 +54,7 @@ Count independently confirmed, successful Perl use influenced by Discovery as th
 
 ## Delivery principles
 
-GitHub is canonical; publish the matching revision to the existing English/Japanese Site. Keep CPAN Rescue separate. Use primary sources and scoped checks; distinguish unknowns, stale observations, runtime policy, module compatibility and production evidence. Demonstrate task-specific reasons to choose Perl with fair comparisons. Do not declare a universal language winner.
+GitHub is canonical; publish the matching revision to the existing English/Japanese Site. Support embedding Discovery under CPAN Rescue at /discovery/. Use primary sources and scoped checks; distinguish unknowns, stale observations, runtime policy, module compatibility and production evidence. Demonstrate task-specific reasons to choose Perl with fair comparisons. Do not declare a universal language winner.
 
 Human readers and AI tools must be able to trace the same recipe code, execution evidence and limitations. The public registry is the first step toward that shared infrastructure.
 

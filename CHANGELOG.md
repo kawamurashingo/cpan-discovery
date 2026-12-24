@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — search evidence download
+
+- Refocused the English and Japanese introduction and roadmap on evidence for module selection.
+- Added a local JSON download of matching releases, source dates, evidence gaps and advisory status. The registry API and catalogue data are unchanged.
+
 ## Catalogue expansion — 2026-12-25
 
 - Expanded the bilingual searchable catalogue from 3 to 15 candidates: JSON::PP, Path::Tiny, DBI, Try::Tiny, URI, DateTime, Text::Diff, Getopt::Long, List::Util, MIME::Base64, Archive::Tar and Time::Piece.
