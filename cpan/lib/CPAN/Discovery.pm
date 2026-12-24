@@ -4,7 +4,7 @@ use strict;
 use warnings;
 use JSON::PP ();
 
-our $VERSION = '0.01';
+our $VERSION = '0.02';
 my $snapshot = do { local $/; <DATA> };
 
 sub search {
@@ -48,6 +48,25 @@ and does not load the modules it describes. Each distribution ships a fixed
 snapshot. Check L<https://cpan-rescue.com/discovery/> for newer observations.
 This is not an official CPAN index.
 
+=head1 MISSION
+
+Making Perl software discoverable by humans and AI.
+
+CPAN::Discovery helps people and AI tools choose Perl modules using
+evidence they can check, regardless of a module's popularity or visibility.
+For each release, compare the declared Perl requirement with the environments
+in which tests actually ran. Follow the dated sources and report any gaps.
+
+=head1 SOFTWARE LONGEVITY
+
+We want software written today to run on systems built twenty years ago
+and to remain usable twenty years from now. Software deserves to be
+discovered, understood and maintained for as long as it remains useful.
+
+Keeping dated observations available offline helps future maintainers
+understand which releases worked in which environments. The twenty-year
+goal is an aspiration, not a compatibility guarantee.
+
 =head1 METHODS
 
 =head2 search($term)
@@ -68,6 +87,13 @@ C<sampled_reports> and C<sampled_passes> count only retained examples for
 that release. Zero does not establish failure. C<example_pass>, when present,
 identifies one reported environment and its source. No result establishes
 production suitability or security. The linked catalogue may change over time.
+
+=head1 WEBSITE
+
+L<https://cpan-rescue.com/discovery/>
+
+Use the bilingual website to check for newer observations, inspect sources
+and download evidence for selected releases as JSON.
 
 =head1 AUTHOR
 
