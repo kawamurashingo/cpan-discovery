@@ -126,7 +126,26 @@ const DiscoverySearch = (() => {
     });
     return result.map(row => row.entry);
   }
-  return { defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
+  // Export only reviewed fields. Never include the visitor's query, URL or DOM text.
+  function evidenceSnapshot(results, catalog, now = Date.now()) {
+    return {
+      kind: "cpan-discovery-search-evidence", schemaVersion: "1.0.0",
+      evaluatedAt: new Date(now).toISOString(),
+      scope: "Selected catalogue releases only. Minimum Perl is not a test result. PASS applies only to the recorded environment. Missing evidence is unknown. No listed advisory does not establish safety.",
+      securityMaxAgeDays: catalog.securityMaxAgeDays,
+      securityDatabase: catalog.securityDatabase,
+      modules: results.map(entry => {
+        const { id, distribution, version, purpose, perl, release, maintenance, security, adoption, provenance } = entry;
+        return {
+          id, distribution, version, purpose, perl, release, maintenance, security, adoption, provenance,
+          securityStatus: securityStatus(entry, catalog, now),
+          sourceStatus: Object.fromEntries(["release", "repository", "tests", "security"]
+            .map(kind => [kind, factStatus(entry, kind, now)]))
+        };
+      })
+    };
+  }
+  return { evidenceSnapshot, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = DiscoverySearch;
@@ -272,12 +291,25 @@ if (typeof document !== "undefined") (() => {
   }
   function render() {
     document.documentElement.lang = state.lang;
-    const result = DiscoverySearch.search(entries, state, catalog);
+    const evaluatedAt = Date.now();
+    const result = DiscoverySearch.search(entries, state, catalog, evaluatedAt);
     const selected = new Set(result.map(entry => entry.id));
     const invalidPerl = state.perl && !DiscoverySearch.perlParts(state.perl);
     for (const key of ["en", "ja"]) document.getElementById(key).setAttribute("aria-pressed", String(key === state.lang));
     for (const section of sections) {
       const language = section.dataset.lang, t = text[language]; section.hidden = language !== state.lang;
+      const download = section.querySelector("[data-export-evidence]");
+      download.disabled = !result.length || Boolean(invalidPerl);
+      download.onclick = () => {
+        if (download.disabled) return;
+        const snapshot = DiscoverySearch.evidenceSnapshot(result, catalog, evaluatedAt);
+        const blob = new Blob([JSON.stringify(snapshot, null, 2)], { type: "application/json" });
+        const link = document.createElement("a");
+        link.href = URL.createObjectURL(blob);
+        link.download = "cpan-discovery-evidence.json";
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(link.href), 30000);
+      };
       const input = section.querySelector("[data-search]"); if (input.value !== state.q) input.value = state.q;
       for (const control of section.querySelectorAll("[data-filter]")) {
         const key = control.dataset.filter;

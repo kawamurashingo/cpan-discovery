@@ -56,3 +56,13 @@ Each recipe now includes executionEvidence: an assessment with evaluatedAt, exac
 `/api/v1/catalogue-evidence.json` retains source observations. `/api/v1/catalogue/observations/<id>.json` returns one observation and the exported source revision. Catalogue `provenance` has separate `release`, `repository`, `security` and `tests` records with status, retrieval time, source and preserved-record links. The manifest contains selected factual excerpts and original response hashes, not original response bytes or signatures. See [CATALOGUE_EVIDENCE.md](CATALOGUE_EVIDENCE.md).
 
 Security uses its own checked time and database generation time; failed refreshes cannot yield a new negative result. An existing positive finding remains visible when refresh fails. CPAN Testers entries carry `distributionVersion`, `grade`, exact Perl/OS/platform, report date and original report URL. They are third-party summary observations, not independently reviewed logs or recipe CI. A two-component Perl query selects reported patches; a three-component query requires the same patch. The UI retains failures and makes newest-report sampling explicit. Re-evaluate freshness at consumer time.
+
+## Search evidence download
+
+Use **Download evidence (JSON)** after filtering. The browser creates `cpan-discovery-evidence.json` locally. This is a selection from the catalogue, separate from the complete registry. It excludes the query, page URL, rendered text and recipe checks. Selected module names can still reveal interests. Review before sharing.
+
+Read `kind=cpan-discovery-search-evidence` and `schemaVersion=1.0.0` before consuming `modules` in display order. Use `distribution` and `version` together. Compare `perl.minimum` with `perl.tested`. Cite each applicable `provenance` source and retrieval date. The browser clock at search time supplies `evaluatedAt`, not a new source check. Reassess freshness before reuse. Per-release security database metadata takes precedence over the top-level fallback.
+
+`sourceStatus` records observed, historical or unknown source evidence. `securityStatus` records affected, no-listed, stale or unknown. A recent retrieval does not establish advisory coverage. Missing tests do not imply failure. A PASS does not cover other environments.
+
+Suggested question for an AI assistant: “Which of these releases have a reported PASS for my Perl version and OS? Cite the report and date. List declared-only and unknown cases separately.”

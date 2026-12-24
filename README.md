@@ -1,6 +1,8 @@
 # CPAN Discovery
 
-Shared, checkable evidence for people and AI to choose Perl well. An independent bilingual editorial project and sister initiative to [CPAN Rescue](https://cpan-rescue.com/).
+Help people and AI choose Perl modules by checking exact releases, environment-specific tests and dated sources. Compare the evidence in English or Japanese and download the filtered results as JSON. See [how to interpret an export](API.md#search-evidence-download).
+
+人とAIが、対象環境に合うPerlモジュールを根拠付きで選べるようにします。検索結果のJSONには、対象バージョン、出典、確認日時、未確認の項目が含まれます。
 
 ## Goal and issue management
 
@@ -13,6 +15,10 @@ Build a shared, continuously maintained evidence base that helps people and AI t
 Open `index.html` in a browser. No dependencies or build step. English is the default; Japanese is available via the language switch. Search filters the displayed candidates by purpose, bilingual keywords, Perl requirements, dated security evidence, maintenance signals and adoption evidence. Filtered URLs can be bookmarked or shared. Catalogue entries remain documentation-based previews. The separate starter recipes have scoped execution checks described in RECIPE_CHECKS.md. Catalogue facts now carry independent source checks; see [catalogue evidence](CATALOGUE_EVIDENCE.md).
 
 ## Public website
+
+[Discovery within CPAN Rescue](https://cpan-rescue.com/discovery/)
+
+### Original standalone publication (historical)
 
 [CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
 
