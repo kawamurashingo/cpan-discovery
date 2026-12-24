@@ -3,7 +3,7 @@
 const DiscoverySearch = (() => {
   const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", match: "all", sort: "relevance", lang: "en" });
   const choices = {
-    purpose: ["all", "debugging", "csv", "http"], perlMode: ["minimum", "tested"],
+    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli"], perlMode: ["minimum", "tested"],
     security: ["all", "no-listed", "affected", "history", "unknown", "stale"],
     maintenance: ["all", "release-year", "commit-year", "release-older", "archived", "unknown"],
     adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
@@ -336,7 +336,7 @@ if (typeof document !== "undefined") (() => {
       }
       section.querySelector("[data-share]").href = DiscoverySearch.toURL(location.href, state);
       const meta = new URL("https://metacpan.org/search");
-      const query = state.q.trim() || { debugging: "data debugging", csv: "CSV", http: "HTTP client", all: "" }[state.purpose];
+      const query = state.q.trim() || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", all: "" }[state.purpose];
       if (query) meta.searchParams.set("q", query);
       section.querySelector("[data-metacpan]").href = meta.href;
     }

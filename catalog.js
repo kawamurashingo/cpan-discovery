@@ -2265,7 +2265,7 @@ const DISCOVERY_CATALOG = {
             "cves": [
               "CVE-2023-31486"
             ],
-            "affected": "\u003c0.083",
+            "affected": "<0.083",
             "fixed": ">=0.083",
             "matches": false
           },
@@ -2275,7 +2275,7 @@ const DISCOVERY_CATALOG = {
             "cves": [
               "CVE-2016-1238"
             ],
-            "affected": "\u003c0.059",
+            "affected": "<0.059",
             "fixed": ">=0.059",
             "matches": false
           },
@@ -2283,7 +2283,7 @@ const DISCOVERY_CATALOG = {
             "id": "CPANSA-HTTP-Tiny-2013-01",
             "cve": null,
             "cves": [],
-            "affected": "\u003c0.039",
+            "affected": "<0.039",
             "fixed": ">=0.039",
             "matches": false
           },
@@ -2293,7 +2293,7 @@ const DISCOVERY_CATALOG = {
             "cves": [
               "CVE-2026-7010"
             ],
-            "affected": "\u003c0.093",
+            "affected": "<0.093",
             "fixed": ">=0.093",
             "matches": false
           },
@@ -2303,7 +2303,7 @@ const DISCOVERY_CATALOG = {
             "cves": [
               "CVE-2026-7017"
             ],
-            "affected": "\u003c0.095",
+            "affected": "<0.095",
             "fixed": ">=0.095",
             "matches": false
           }
@@ -2367,6 +2367,1508 @@ const DISCOVERY_CATALOG = {
           "preservedRecord": "api/v1/catalogue/observations/4e5ee4bcc54399dca9bf0c4cc384664a5538b4d7b202b0790bb8501c7e8008af.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
+        }
+      }
+    },
+    {
+      "id": "JSON::PP",
+      "aliases": [
+        "json.loads",
+        "json.dumps",
+        "JSON.parse"
+      ],
+      "distribution": "JSON-PP",
+      "version": "4.19",
+      "purpose": "json",
+      "keywords": "json decode encode serialize deserialize pure perl JSON 解析 変換 エンコード デコード",
+      "perl": {
+        "minimum": null,
+        "basis": "unknown",
+        "source": null,
+        "tested": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "release": {
+        "date": "2026-12-07",
+        "source": "https://metacpan.org/release/ISHIGAKI/JSON-PP-4.19",
+        "checkedAt": "2026-12-24T22:22:03.278Z",
+        "observationId": "25d49c6eace10b1d5c7e21a7e69d125e5bbd2b95f15a1b094e140b2d64711d44"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-12-07",
+        "source": "https://github.com/makamaka/JSON-PP/commit/a76d1fd40e5b092da4c880a5edb417e6f8443568",
+        "repository": "https://github.com/makamaka/JSON-PP",
+        "checkedAt": "2026-12-24T22:22:06.030Z",
+        "observationId": "d63c9c37a9ff217a07b2fde3f26a10012c1c079a3be4e68763d93ac9e0882ea5"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "4.19",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "7b88dfec11f093469baf2e72a162241aeb2267af6aaec69d31015e358b3d3c85",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": {
+          "perl": "5.40.1",
+          "version": "4.16",
+          "source": "https://perldoc.perl.org/5.40.1/JSON::PP"
+        },
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "7b88dfec11f093469baf2e72a162241aeb2267af6aaec69d31015e358b3d3c85",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/7b88dfec11f093469baf2e72a162241aeb2267af6aaec69d31015e358b3d3c85.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "25d49c6eace10b1d5c7e21a7e69d125e5bbd2b95f15a1b094e140b2d64711d44",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:03.278Z",
+          "source": "https://fastapi.metacpan.org/v1/release/ISHIGAKI/JSON-PP-4.19",
+          "preservedRecord": "api/v1/catalogue/observations/25d49c6eace10b1d5c7e21a7e69d125e5bbd2b95f15a1b094e140b2d64711d44.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "d63c9c37a9ff217a07b2fde3f26a10012c1c079a3be4e68763d93ac9e0882ea5",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:06.030Z",
+          "source": "https://api.github.com/repos/makamaka/JSON-PP",
+          "preservedRecord": "api/v1/catalogue/observations/d63c9c37a9ff217a07b2fde3f26a10012c1c079a3be4e68763d93ac9e0882ea5.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "cc17856475616b901ba5d4877a3284075ccf082360adf51126db9a0c58798e69",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:20.378Z",
+          "source": "https://api.cpantesters.org/v3/summary/JSON-PP/4.19?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/cc17856475616b901ba5d4877a3284075ccf082360adf51126db9a0c58798e69.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-503"
+        }
+      }
+    },
+    {
+      "id": "Path::Tiny",
+      "aliases": [
+        "pathlib",
+        "pathlib.Path",
+        "File.read"
+      ],
+      "distribution": "Path-Tiny",
+      "version": "0.150",
+      "purpose": "filesystem",
+      "keywords": "file filesystem path read write slurp utf8 ファイル パス 読み込み 書き込み",
+      "perl": {
+        "minimum": "5.8.1",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/DAGOLDEN/Path-Tiny-0.150",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:03.320Z",
+        "declaredRequirement": "5.008001"
+      },
+      "release": {
+        "date": "2025-07-21",
+        "source": "https://metacpan.org/release/DAGOLDEN/Path-Tiny-0.150",
+        "checkedAt": "2026-12-24T22:22:03.320Z",
+        "observationId": "711709da2648ad28286f3d88f9a27f0b675a5ae9faf5c3799b1e443ed73dd15b"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-12-20",
+        "source": "https://github.com/dagolden/Path-Tiny/commit/89bc8a814b4d2e4fe043fdfd734abef8996928c4",
+        "repository": "https://github.com/dagolden/Path-Tiny",
+        "checkedAt": "2026-12-24T22:22:08.618Z",
+        "observationId": "a223d906549fe91225f61d7c488b99ad322ed45796b2afb1bce8ce3929b66856"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "0.150",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "9718c84c31cb39f39ba4ecc5f7ceed180d4968dcf4d9833aff0d827dfab1a3bd",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "9718c84c31cb39f39ba4ecc5f7ceed180d4968dcf4d9833aff0d827dfab1a3bd",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/9718c84c31cb39f39ba4ecc5f7ceed180d4968dcf4d9833aff0d827dfab1a3bd.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "711709da2648ad28286f3d88f9a27f0b675a5ae9faf5c3799b1e443ed73dd15b",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:03.320Z",
+          "source": "https://fastapi.metacpan.org/v1/release/DAGOLDEN/Path-Tiny-0.150",
+          "preservedRecord": "api/v1/catalogue/observations/711709da2648ad28286f3d88f9a27f0b675a5ae9faf5c3799b1e443ed73dd15b.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "a223d906549fe91225f61d7c488b99ad322ed45796b2afb1bce8ce3929b66856",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:08.618Z",
+          "source": "https://api.github.com/repos/dagolden/Path-Tiny",
+          "preservedRecord": "api/v1/catalogue/observations/a223d906549fe91225f61d7c488b99ad322ed45796b2afb1bce8ce3929b66856.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "67f8f3fee86b34c0d72c3888f68cffecbd835b85e2f7e98b82341fa6d76bed31",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:28.329Z",
+          "source": "https://api.cpantesters.org/v3/summary/Path-Tiny/0.150?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/67f8f3fee86b34c0d72c3888f68cffecbd835b85e2f7e98b82341fa6d76bed31.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "fetch-unavailable"
+        }
+      }
+    },
+    {
+      "id": "DBI",
+      "aliases": [
+        "sqlite3",
+        "psycopg",
+        "DB-API",
+        "Sequel"
+      ],
+      "distribution": "DBI",
+      "version": "1.656",
+      "purpose": "database",
+      "keywords": "sql database database client dbi query sqlite mysql postgresql SQL データベース 接続 クエリ",
+      "perl": {
+        "minimum": "5.12.0",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/HMBRAND/DBI-1.656",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:08.412Z",
+        "declaredRequirement": "5.012000"
+      },
+      "release": {
+        "date": "2026-10-18",
+        "source": "https://metacpan.org/release/HMBRAND/DBI-1.656",
+        "checkedAt": "2026-12-24T22:22:08.412Z",
+        "observationId": "04ba24a99f873a90ddd88f644ec9cd0b4ec2251cd5e42252b87c8ea68fc65a2a"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-11-10",
+        "source": "https://github.com/perl5-dbi/dbi/commit/dd2c386c6d9d1e6bfdb97807f26f7c87c717de4e",
+        "repository": "https://github.com/perl5-dbi/dbi",
+        "checkedAt": "2026-12-24T22:22:12.247Z",
+        "observationId": "4f423910d84fffa77acfa23bf4e8990b35fe1bc42152354a351e9744cecc45e7"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "1.656",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [
+          {
+            "id": "CPANSA-DBI-2026-15392",
+            "cve": "CVE-2026-15392",
+            "cves": [
+              "CVE-2026-15392"
+            ],
+            "affected": "<1.651",
+            "fixed": ">=1.651",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-60081",
+            "cve": "CVE-2026-60081",
+            "cves": [
+              "CVE-2026-60081"
+            ],
+            "affected": "<1.651",
+            "fixed": ">=1.651",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-15043",
+            "cve": "CVE-2026-15043",
+            "cves": [
+              "CVE-2026-15043"
+            ],
+            "affected": ">=1.42,<1.651",
+            "fixed": ">=1.651",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2020-01",
+            "cve": "CVE-2020-14393",
+            "cves": [
+              "CVE-2020-14393"
+            ],
+            "affected": "<1.643",
+            "fixed": ">=1.643",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2020-03",
+            "cve": "CVE-2020-14392",
+            "cves": [
+              "CVE-2020-14392"
+            ],
+            "affected": "<1.643",
+            "fixed": ">=1.643",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2020-02",
+            "cve": "CVE-2019-20919",
+            "cves": [
+              "CVE-2019-20919"
+            ],
+            "affected": "<1.643",
+            "fixed": ">=1.643",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2014-01",
+            "cve": null,
+            "cves": [],
+            "affected": "<1.632",
+            "fixed": ">=1.632",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2005-01",
+            "cve": "CVE-2005-0077",
+            "cves": [
+              "CVE-2005-0077"
+            ],
+            "affected": "<1.47",
+            "fixed": ">=1.47",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2014-10402",
+            "cve": "CVE-2014-10402",
+            "cves": [
+              "CVE-2014-10402"
+            ],
+            "affected": "<=1.643",
+            "fixed": ">=1.644",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2014-10401",
+            "cve": "CVE-2014-10401",
+            "cves": [
+              "CVE-2014-10401"
+            ],
+            "affected": "<1.632",
+            "fixed": ">=1.632",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2013-7491",
+            "cve": "CVE-2013-7491",
+            "cves": [
+              "CVE-2013-7491"
+            ],
+            "affected": "<1.628",
+            "fixed": ">=1.628",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2013-7490",
+            "cve": "CVE-2013-7490",
+            "cves": [
+              "CVE-2013-7490"
+            ],
+            "affected": "<1.632",
+            "fixed": ">=1.632",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-10879",
+            "cve": "CVE-2026-10879",
+            "cves": [
+              "CVE-2026-10879"
+            ],
+            "affected": "<1.648",
+            "fixed": ">=1.648",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-9698",
+            "cve": "CVE-2026-9698",
+            "cves": [
+              "CVE-2026-9698"
+            ],
+            "affected": "<1.648",
+            "fixed": ">=1.648",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-14380",
+            "cve": "CVE-2026-14380",
+            "cves": [
+              "CVE-2026-14380"
+            ],
+            "affected": "<1.650",
+            "fixed": ">=1.650",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-14739",
+            "cve": "CVE-2026-14739",
+            "cves": [
+              "CVE-2026-14739"
+            ],
+            "affected": "<1.650",
+            "fixed": ">=1.650",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-14740",
+            "cve": "CVE-2026-14740",
+            "cves": [
+              "CVE-2026-14740"
+            ],
+            "affected": "<1.650",
+            "fixed": ">=1.650",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-60082",
+            "cve": "CVE-2026-60082",
+            "cves": [
+              "CVE-2026-60082"
+            ],
+            "affected": "<1.651",
+            "fixed": ">=1.651",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-73193",
+            "cve": "CVE-2026-73193",
+            "cves": [
+              "CVE-2026-73193"
+            ],
+            "affected": "<1.652",
+            "fixed": ">=1.652",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-73194",
+            "cve": "CVE-2026-73194",
+            "cves": [
+              "CVE-2026-73194"
+            ],
+            "affected": "<1.652",
+            "fixed": ">=1.652",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-78030",
+            "cve": "CVE-2026-78030",
+            "cves": [
+              "CVE-2026-78030"
+            ],
+            "affected": "<1.653",
+            "fixed": ">=1.653",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-88815",
+            "cve": "CVE-2026-88815",
+            "cves": [
+              "CVE-2026-88815"
+            ],
+            "affected": "<1.654",
+            "fixed": ">=1.654",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-88816",
+            "cve": "CVE-2026-88816",
+            "cves": [
+              "CVE-2026-88816"
+            ],
+            "affected": "<1.654",
+            "fixed": ">=1.654",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-108518",
+            "cve": "CVE-2026-108518",
+            "cves": [
+              "CVE-2026-108518"
+            ],
+            "affected": "<1.656",
+            "fixed": ">=1.656",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-DBI-2026-111879",
+            "cve": "CVE-2026-111879",
+            "cves": [
+              "CVE-2026-111879"
+            ],
+            "affected": "<1.656",
+            "fixed": ">=1.656",
+            "matches": false
+          }
+        ],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "74d7fd81c1aa7ddfc39701cfb3482686e48bcc5607a6ef085570ad86d8fb8b0c",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": true
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "74d7fd81c1aa7ddfc39701cfb3482686e48bcc5607a6ef085570ad86d8fb8b0c",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/74d7fd81c1aa7ddfc39701cfb3482686e48bcc5607a6ef085570ad86d8fb8b0c.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "04ba24a99f873a90ddd88f644ec9cd0b4ec2251cd5e42252b87c8ea68fc65a2a",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:08.412Z",
+          "source": "https://fastapi.metacpan.org/v1/release/HMBRAND/DBI-1.656",
+          "preservedRecord": "api/v1/catalogue/observations/04ba24a99f873a90ddd88f644ec9cd0b4ec2251cd5e42252b87c8ea68fc65a2a.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "4f423910d84fffa77acfa23bf4e8990b35fe1bc42152354a351e9744cecc45e7",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:12.247Z",
+          "source": "https://api.github.com/repos/perl5-dbi/dbi",
+          "preservedRecord": "api/v1/catalogue/observations/4f423910d84fffa77acfa23bf4e8990b35fe1bc42152354a351e9744cecc45e7.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "37e5aae100035fc7a7ab6fb8b59954a0b148efbe3bfeb35518955c245653f84c",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:33.627Z",
+          "source": "https://api.cpantesters.org/v3/summary/DBI/1.656?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/37e5aae100035fc7a7ab6fb8b59954a0b148efbe3bfeb35518955c245653f84c.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "fetch-unavailable"
+        }
+      }
+    },
+    {
+      "id": "Try::Tiny",
+      "aliases": [
+        "try except",
+        "rescue exception"
+      ],
+      "distribution": "Try-Tiny",
+      "version": "0.32",
+      "purpose": "errors",
+      "keywords": "exception error handling try catch eval エラー処理 例外 捕捉",
+      "perl": {
+        "minimum": "5.6.0",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/ETHER/Try-Tiny-0.32",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:14.808Z",
+        "declaredRequirement": "5.006"
+      },
+      "release": {
+        "date": "2024-08-16",
+        "source": "https://metacpan.org/release/ETHER/Try-Tiny-0.32",
+        "checkedAt": "2026-12-24T22:22:14.808Z",
+        "observationId": "92d1224063f7fd39a862594fc8873089db5fce5ba08ea81070c270129cf13022"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2024-08-24",
+        "source": "https://github.com/p5sagit/Try-Tiny/commit/1263cb9fb2a9758205917879529f5a2fcda71e9d",
+        "repository": "https://github.com/p5sagit/Try-Tiny",
+        "checkedAt": "2026-12-24T22:22:19.600Z",
+        "observationId": "4a987ff1f08beccfb7b61576a55b905ec00be515e9e344994637e8c44872c0ab"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "0.32",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "4bc93f365b422ea4de7eb550bd62ac32a12eb74d583368f39f342f08c8f8e14c",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "4bc93f365b422ea4de7eb550bd62ac32a12eb74d583368f39f342f08c8f8e14c",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/4bc93f365b422ea4de7eb550bd62ac32a12eb74d583368f39f342f08c8f8e14c.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "92d1224063f7fd39a862594fc8873089db5fce5ba08ea81070c270129cf13022",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:14.808Z",
+          "source": "https://fastapi.metacpan.org/v1/release/ETHER/Try-Tiny-0.32",
+          "preservedRecord": "api/v1/catalogue/observations/92d1224063f7fd39a862594fc8873089db5fce5ba08ea81070c270129cf13022.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "4a987ff1f08beccfb7b61576a55b905ec00be515e9e344994637e8c44872c0ab",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:19.600Z",
+          "source": "https://api.github.com/repos/p5sagit/Try-Tiny",
+          "preservedRecord": "api/v1/catalogue/observations/4a987ff1f08beccfb7b61576a55b905ec00be515e9e344994637e8c44872c0ab.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "903cb11279d4a46d885708bdbaa467fe6b67c3baadff50e1eced97d845c11391",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:36.452Z",
+          "source": "https://api.cpantesters.org/v3/summary/Try-Tiny/0.32?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/903cb11279d4a46d885708bdbaa467fe6b67c3baadff50e1eced97d845c11391.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-503"
+        }
+      }
+    },
+    {
+      "id": "URI",
+      "aliases": [
+        "urllib.parse",
+        "urlparse",
+        "URI.parse"
+      ],
+      "distribution": "URI",
+      "version": "5.40",
+      "purpose": "http",
+      "keywords": "uri url query parameter encoding http link URL URI クエリ パラメータ",
+      "perl": {
+        "minimum": "5.8.1",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/OALDERS/URI-5.40",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:22.420Z",
+        "declaredRequirement": "5.008001"
+      },
+      "release": {
+        "date": "2026-10-19",
+        "source": "https://metacpan.org/release/OALDERS/URI-5.40",
+        "checkedAt": "2026-12-24T22:22:22.420Z",
+        "observationId": "adda9b4b9ea5b634d9b261fc65b1f78cbf16bcfc9ad2ebcac6661f61f45a5ed0"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-10-19",
+        "source": "https://github.com/libwww-perl/URI/commit/6a350b3473b032c2ef61cdbedd6966f74f7e985f",
+        "repository": "https://github.com/libwww-perl/URI",
+        "checkedAt": "2026-12-24T22:22:27.501Z",
+        "observationId": "559c3669a92e010d5d68f31aaad9dab08f7a2f219eff8f68856aff16def4de0d"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "5.40",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [
+          {
+            "id": "CPANSA-URI-2026-19953",
+            "cve": "CVE-2026-19953",
+            "cves": [
+              "CVE-2026-19953"
+            ],
+            "affected": "<5.36",
+            "fixed": ">=5.36",
+            "matches": false
+          }
+        ],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "538483101184178183f391eab16bf8a838eeba3922864d813519c059e16fb84d",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": true
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "538483101184178183f391eab16bf8a838eeba3922864d813519c059e16fb84d",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/538483101184178183f391eab16bf8a838eeba3922864d813519c059e16fb84d.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "adda9b4b9ea5b634d9b261fc65b1f78cbf16bcfc9ad2ebcac6661f61f45a5ed0",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:22.420Z",
+          "source": "https://fastapi.metacpan.org/v1/release/OALDERS/URI-5.40",
+          "preservedRecord": "api/v1/catalogue/observations/adda9b4b9ea5b634d9b261fc65b1f78cbf16bcfc9ad2ebcac6661f61f45a5ed0.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "559c3669a92e010d5d68f31aaad9dab08f7a2f219eff8f68856aff16def4de0d",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:27.501Z",
+          "source": "https://api.github.com/repos/libwww-perl/URI",
+          "preservedRecord": "api/v1/catalogue/observations/559c3669a92e010d5d68f31aaad9dab08f7a2f219eff8f68856aff16def4de0d.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "aaa141fe42779003eda7a327c4d79564b1d84462ef3354d301f7bce41a09db33",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:45.201Z",
+          "source": "https://api.cpantesters.org/v3/summary/URI/5.40?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/aaa141fe42779003eda7a327c4d79564b1d84462ef3354d301f7bce41a09db33.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-503"
+        }
+      }
+    },
+    {
+      "id": "DateTime",
+      "aliases": [
+        "datetime",
+        "datetime.datetime",
+        "DateTime"
+      ],
+      "distribution": "DateTime",
+      "version": "1.68",
+      "purpose": "dates",
+      "keywords": "datetime dates time timezone utc calendar 日付 時刻 タイムゾーン カレンダー",
+      "perl": {
+        "minimum": "5.8.4",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/DROLSKY/DateTime-1.68",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:30.128Z",
+        "declaredRequirement": "5.008004"
+      },
+      "release": {
+        "date": "2026-10-30",
+        "source": "https://metacpan.org/release/DROLSKY/DateTime-1.68",
+        "checkedAt": "2026-12-24T22:22:30.128Z",
+        "observationId": "05f81ba9ecd993bc26fb39b2dffb60d0236dbbe16577dd4bbe29840e929e6e3c"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-10-30",
+        "source": "https://github.com/houseabsolute/DateTime.pm/commit/a862b5e48ca200dab89ac10f3cb4854f05bae2ee",
+        "repository": "https://github.com/houseabsolute/DateTime.pm",
+        "checkedAt": "2026-12-24T22:22:33.600Z",
+        "observationId": "20e5eec0676695f3ad3dd0a3f057ce38c73df86a2bdd53e4e35a91b73fd60593"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "1.68",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "bd70226cdfe5b02d9cd2e0cb6745892f6fd8c1266db479f4fa3e344ce97b5b35",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "bd70226cdfe5b02d9cd2e0cb6745892f6fd8c1266db479f4fa3e344ce97b5b35",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/bd70226cdfe5b02d9cd2e0cb6745892f6fd8c1266db479f4fa3e344ce97b5b35.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "05f81ba9ecd993bc26fb39b2dffb60d0236dbbe16577dd4bbe29840e929e6e3c",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:30.128Z",
+          "source": "https://fastapi.metacpan.org/v1/release/DROLSKY/DateTime-1.68",
+          "preservedRecord": "api/v1/catalogue/observations/05f81ba9ecd993bc26fb39b2dffb60d0236dbbe16577dd4bbe29840e929e6e3c.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "20e5eec0676695f3ad3dd0a3f057ce38c73df86a2bdd53e4e35a91b73fd60593",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:33.600Z",
+          "source": "https://api.github.com/repos/houseabsolute/DateTime.pm",
+          "preservedRecord": "api/v1/catalogue/observations/20e5eec0676695f3ad3dd0a3f057ce38c73df86a2bdd53e4e35a91b73fd60593.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "4bdd756ea76e88c9251058894bcd77978240da91db164b17ba0bf7c96540c598",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:51.815Z",
+          "source": "https://api.cpantesters.org/v3/summary/DateTime/1.68?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/4bdd756ea76e88c9251058894bcd77978240da91db164b17ba0bf7c96540c598.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-503"
+        }
+      }
+    },
+    {
+      "id": "Text::Diff",
+      "aliases": [
+        "difflib",
+        "difflib.unified_diff"
+      ],
+      "distribution": "Text-Diff",
+      "version": "1.46",
+      "purpose": "data",
+      "keywords": "diff compare text differences patch テキスト 差分 比較",
+      "perl": {
+        "minimum": "5.6.0",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/NEILB/Text-Diff-1.46",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:36.345Z",
+        "declaredRequirement": "5.006"
+      },
+      "release": {
+        "date": "2026-09-13",
+        "source": "https://metacpan.org/release/NEILB/Text-Diff-1.46",
+        "checkedAt": "2026-12-24T22:22:36.345Z",
+        "observationId": "2ea619fdd45304a84744aeac291861cc0776ef328c6effd5d8aff999dbeacbac"
+      },
+      "maintenance": {
+        "archived": null,
+        "commitDate": null,
+        "source": "https://github.com/neilbowers/Text-Diff",
+        "repository": "https://github.com/neilbowers/Text-Diff"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "1.46",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "c0e60787ae18371c385c3ff1c168e8d5fee508274240fb38d36c00240879479c",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "c0e60787ae18371c385c3ff1c168e8d5fee508274240fb38d36c00240879479c",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/c0e60787ae18371c385c3ff1c168e8d5fee508274240fb38d36c00240879479c.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "2ea619fdd45304a84744aeac291861cc0776ef328c6effd5d8aff999dbeacbac",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:36.345Z",
+          "source": "https://fastapi.metacpan.org/v1/release/NEILB/Text-Diff-1.46",
+          "preservedRecord": "api/v1/catalogue/observations/2ea619fdd45304a84744aeac291861cc0776ef328c6effd5d8aff999dbeacbac.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "9103fa1fc3d7ea716f57039822cfd647ab719c7574dbfac68164fe144c9d7c58",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:40.771Z",
+          "source": "https://api.github.com/repos/neilbowers/Text-Diff",
+          "preservedRecord": "api/v1/catalogue/observations/9103fa1fc3d7ea716f57039822cfd647ab719c7574dbfac68164fe144c9d7c58.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-301"
+        },
+        "tests": {
+          "id": "4cdd95f354e8815d31ecae492ed3a9c4c62f482bde3853cb10bffec19b842e95",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:22:53.505Z",
+          "source": "https://api.cpantesters.org/v3/summary/Text-Diff/1.46?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/4cdd95f354e8815d31ecae492ed3a9c4c62f482bde3853cb10bffec19b842e95.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-503"
+        }
+      }
+    },
+    {
+      "id": "Getopt::Long",
+      "aliases": [
+        "argparse",
+        "OptionParser"
+      ],
+      "distribution": "Getopt-Long",
+      "version": "2.58",
+      "purpose": "cli",
+      "keywords": "command line arguments options getopt cli argparse コマンドライン 引数 オプション",
+      "perl": {
+        "minimum": null,
+        "basis": "unknown",
+        "source": null,
+        "tested": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "release": {
+        "date": "2024-06-11",
+        "source": "https://metacpan.org/release/JV/Getopt-Long-2.58",
+        "checkedAt": "2026-12-24T22:22:42.945Z",
+        "observationId": "54c943a9050faba0d04df01bfc5b9db42ed83aecd3e7075b2407d6e346bc2c53"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-08-20",
+        "source": "https://github.com/sciurius/perl-Getopt-Long/commit/7dd2993de2f5d1334434a9d3a4b42a733955a502",
+        "repository": "https://github.com/sciurius/perl-Getopt-Long",
+        "checkedAt": "2026-12-24T22:22:48.466Z",
+        "observationId": "41d47c88c9a0f34bf515105aa27e7dd2ffd840e6d3a9d97101b49e2e56b50b8e"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "2.58",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "b64243e45ad9dd324c0075b58d8c503d332319d74953fa44ce098543ce17e783",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": {
+          "perl": "5.40.1",
+          "version": "2.57",
+          "source": "https://perldoc.perl.org/5.40.1/Getopt::Long"
+        },
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "b64243e45ad9dd324c0075b58d8c503d332319d74953fa44ce098543ce17e783",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/b64243e45ad9dd324c0075b58d8c503d332319d74953fa44ce098543ce17e783.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "54c943a9050faba0d04df01bfc5b9db42ed83aecd3e7075b2407d6e346bc2c53",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:42.945Z",
+          "source": "https://fastapi.metacpan.org/v1/release/JV/Getopt-Long-2.58",
+          "preservedRecord": "api/v1/catalogue/observations/54c943a9050faba0d04df01bfc5b9db42ed83aecd3e7075b2407d6e346bc2c53.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "41d47c88c9a0f34bf515105aa27e7dd2ffd840e6d3a9d97101b49e2e56b50b8e",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:48.466Z",
+          "source": "https://api.github.com/repos/sciurius/perl-Getopt-Long",
+          "preservedRecord": "api/v1/catalogue/observations/41d47c88c9a0f34bf515105aa27e7dd2ffd840e6d3a9d97101b49e2e56b50b8e.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "086a169d37b540153ba82f1aeaf2b563e8473cbe8600883eef771dc98f474584",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:23:10.210Z",
+          "source": "https://api.cpantesters.org/v3/summary/Getopt-Long/2.58?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/086a169d37b540153ba82f1aeaf2b563e8473cbe8600883eef771dc98f474584.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "fetch-unavailable"
+        }
+      }
+    },
+    {
+      "id": "List::Util",
+      "aliases": [
+        "sum",
+        "min",
+        "max",
+        "Enumerable.sum"
+      ],
+      "distribution": "Scalar-List-Utils",
+      "version": "1.71",
+      "purpose": "data",
+      "keywords": "list aggregation sum min max statistics array 集計 合計 最小 最大 配列",
+      "perl": {
+        "minimum": "5.6.0",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/PEVANS/Scalar-List-Utils-1.71",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:51.956Z",
+        "declaredRequirement": "5.006"
+      },
+      "release": {
+        "date": "2026-12-04",
+        "source": "https://metacpan.org/release/PEVANS/Scalar-List-Utils-1.71",
+        "checkedAt": "2026-12-24T22:22:51.956Z",
+        "observationId": "a7f754b8b54407d59213ef568e28b8a70bc2f784b3b9fc49f0e2a5049707bd90"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-12-14",
+        "source": "https://github.com/Dual-Life/Scalar-List-Utils/commit/82831550966c5c6d69bee77a3149e90115004116",
+        "repository": "https://github.com/Dual-Life/Scalar-List-Utils",
+        "checkedAt": "2026-12-24T22:22:57.559Z",
+        "observationId": "dfe5534fbc02c5640c36e7deebfcea165b4bdc09099c0417d2c3f7d3a268e8d9"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "1.71",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "a1fd5304c1045d69c3368851ffca1079c42ec791414a61d997d97a0418583125",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": {
+          "perl": "5.40.1",
+          "version": "1.63",
+          "source": "https://perldoc.perl.org/5.40.1/List::Util"
+        },
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "a1fd5304c1045d69c3368851ffca1079c42ec791414a61d997d97a0418583125",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/a1fd5304c1045d69c3368851ffca1079c42ec791414a61d997d97a0418583125.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "a7f754b8b54407d59213ef568e28b8a70bc2f784b3b9fc49f0e2a5049707bd90",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:51.956Z",
+          "source": "https://fastapi.metacpan.org/v1/release/PEVANS/Scalar-List-Utils-1.71",
+          "preservedRecord": "api/v1/catalogue/observations/a7f754b8b54407d59213ef568e28b8a70bc2f784b3b9fc49f0e2a5049707bd90.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "dfe5534fbc02c5640c36e7deebfcea165b4bdc09099c0417d2c3f7d3a268e8d9",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:57.559Z",
+          "source": "https://api.github.com/repos/Dual-Life/Scalar-List-Utils",
+          "preservedRecord": "api/v1/catalogue/observations/dfe5534fbc02c5640c36e7deebfcea165b4bdc09099c0417d2c3f7d3a268e8d9.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "ab7e07c5401c754f432cdc35d8878678b235e003f738c38a311e3a61a15371d9",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:23:16.966Z",
+          "source": "https://api.cpantesters.org/v3/summary/Scalar-List-Utils/1.71?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/ab7e07c5401c754f432cdc35d8878678b235e003f738c38a311e3a61a15371d9.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "fetch-unavailable"
+        }
+      }
+    },
+    {
+      "id": "MIME::Base64",
+      "aliases": [
+        "base64.b64encode",
+        "base64.b64decode",
+        "Base64.strict_encode64"
+      ],
+      "distribution": "MIME-Base64",
+      "version": "3.16",
+      "purpose": "data",
+      "keywords": "base64 encode decode bytes binary encoding Base64 バイナリ エンコード デコード",
+      "perl": {
+        "minimum": "5.6.0",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/CAPOEIRAB/MIME-Base64-3.16",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:22:56.955Z",
+        "declaredRequirement": "5.006"
+      },
+      "release": {
+        "date": "2020-09-27",
+        "source": "https://metacpan.org/release/CAPOEIRAB/MIME-Base64-3.16",
+        "checkedAt": "2026-12-24T22:22:56.955Z",
+        "observationId": "893e8c92441c9d6d8ea972642db7315c9b3e24e35696dcc264b73839cc421e39"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-11-11",
+        "source": "https://github.com/Dual-Life/mime-base64/commit/3c57e5916d30e1c251a27f0f9658598363d0ef73",
+        "repository": "https://github.com/Dual-Life/mime-base64",
+        "checkedAt": "2026-12-24T22:23:03.926Z",
+        "observationId": "c5779df842f1b255f36d8b9fad99809600033634c471c5ef8bf15b301dc0430a"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "3.16",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "06fdad565cef7b748ee1cf32bca339c5c5e8018cc3a9955a5867bfab18521238",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": {
+          "perl": "5.40.1",
+          "version": "3.16_01",
+          "source": "https://perldoc.perl.org/5.40.1/MIME::Base64"
+        },
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "06fdad565cef7b748ee1cf32bca339c5c5e8018cc3a9955a5867bfab18521238",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/06fdad565cef7b748ee1cf32bca339c5c5e8018cc3a9955a5867bfab18521238.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "893e8c92441c9d6d8ea972642db7315c9b3e24e35696dcc264b73839cc421e39",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:56.955Z",
+          "source": "https://fastapi.metacpan.org/v1/release/CAPOEIRAB/MIME-Base64-3.16",
+          "preservedRecord": "api/v1/catalogue/observations/893e8c92441c9d6d8ea972642db7315c9b3e24e35696dcc264b73839cc421e39.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "c5779df842f1b255f36d8b9fad99809600033634c471c5ef8bf15b301dc0430a",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:23:03.926Z",
+          "source": "https://api.github.com/repos/Dual-Life/mime-base64",
+          "preservedRecord": "api/v1/catalogue/observations/c5779df842f1b255f36d8b9fad99809600033634c471c5ef8bf15b301dc0430a.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "a3dccf41e29ca0bea99192be99d18330afb8401f76f4dfad0cb13d89419ddeab",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:23:22.572Z",
+          "source": "https://api.cpantesters.org/v3/summary/MIME-Base64/3.16?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/a3dccf41e29ca0bea99192be99d18330afb8401f76f4dfad0cb13d89419ddeab.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "fetch-unavailable"
+        }
+      }
+    },
+    {
+      "id": "Archive::Tar",
+      "aliases": [
+        "tarfile",
+        "Gem::Package::TarReader"
+      ],
+      "distribution": "Archive-Tar",
+      "version": "3.14",
+      "purpose": "filesystem",
+      "keywords": "tar archive file list packaging compression アーカイブ tar ファイル一覧",
+      "perl": {
+        "minimum": "5.5.30",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/BINGOS/Archive-Tar-3.14",
+        "tested": [],
+        "checkedAt": "2026-12-24T22:23:06.344Z",
+        "declaredRequirement": "5.005030"
+      },
+      "release": {
+        "date": "2026-10-01",
+        "source": "https://metacpan.org/release/BINGOS/Archive-Tar-3.14",
+        "checkedAt": "2026-12-24T22:23:06.344Z",
+        "observationId": "22a80a90e5cb8c483f090073581d5c7f6463e408aca5c9520f6261c00f0e6ea7"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-10-01",
+        "source": "https://github.com/jib/archive-tar-new/commit/94baa39ff8cc62b18664cf98e3008872b3ab1046",
+        "repository": "https://github.com/jib/archive-tar-new",
+        "checkedAt": "2026-12-24T22:23:14.196Z",
+        "observationId": "148fdf9eb2b64decfd379d8bf42d445fdac39f2e577fcc72983ad9ea63047fee"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "3.14",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [
+          {
+            "id": "CPANSA-Archive-Tar-2018-01",
+            "cve": "CVE-2018-12015",
+            "cves": [
+              "CVE-2018-12015"
+            ],
+            "affected": "<2.28",
+            "fixed": ">=2.28",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-Archive-Tar-2007-4829",
+            "cve": "CVE-2007-4829",
+            "cves": [
+              "CVE-2007-4829"
+            ],
+            "affected": "<=1.36",
+            "fixed": ">1.36",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-Archive-Tar-2016-1238",
+            "cve": "CVE-2016-1238",
+            "cves": [
+              "CVE-2016-1238"
+            ],
+            "affected": "<2.10",
+            "fixed": ">=2.10",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-Archive-Tar-2026-9538",
+            "cve": "CVE-2026-9538",
+            "cves": [
+              "CVE-2026-9538"
+            ],
+            "affected": "<3.10",
+            "fixed": ">=3.10",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-Archive-Tar-2026-42496",
+            "cve": "CVE-2026-42496",
+            "cves": [
+              "CVE-2026-42496"
+            ],
+            "affected": "<3.08",
+            "fixed": ">=3.08",
+            "matches": false
+          },
+          {
+            "id": "CPANSA-Archive-Tar-2026-42497",
+            "cve": "CVE-2026-42497",
+            "cves": [
+              "CVE-2026-42497"
+            ],
+            "affected": "<3.08",
+            "fixed": ">=3.08",
+            "matches": false
+          }
+        ],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "cde02025d1e109aff5c68fc25e382679bedfd16365acfa4885fe1846fcdd1c20",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": true
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": {
+          "perl": "5.40.1",
+          "version": "3.02_001",
+          "source": "https://perldoc.perl.org/5.40.1/Archive::Tar"
+        },
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "cde02025d1e109aff5c68fc25e382679bedfd16365acfa4885fe1846fcdd1c20",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/cde02025d1e109aff5c68fc25e382679bedfd16365acfa4885fe1846fcdd1c20.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "22a80a90e5cb8c483f090073581d5c7f6463e408aca5c9520f6261c00f0e6ea7",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:23:06.344Z",
+          "source": "https://fastapi.metacpan.org/v1/release/BINGOS/Archive-Tar-3.14",
+          "preservedRecord": "api/v1/catalogue/observations/22a80a90e5cb8c483f090073581d5c7f6463e408aca5c9520f6261c00f0e6ea7.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "148fdf9eb2b64decfd379d8bf42d445fdac39f2e577fcc72983ad9ea63047fee",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:23:14.196Z",
+          "source": "https://api.github.com/repos/jib/archive-tar-new",
+          "preservedRecord": "api/v1/catalogue/observations/148fdf9eb2b64decfd379d8bf42d445fdac39f2e577fcc72983ad9ea63047fee.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "97acdcec4e8a82c9f1ef7969c7066875a93aa52a3edd1c74784e54e00d4506bd",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:23:35.224Z",
+          "source": "https://api.cpantesters.org/v3/summary/Archive-Tar/3.14?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/97acdcec4e8a82c9f1ef7969c7066875a93aa52a3edd1c74784e54e00d4506bd.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "fetch-unavailable"
+        }
+      }
+    },
+    {
+      "id": "Time::Piece",
+      "aliases": [
+        "time.strptime",
+        "datetime.strptime",
+        "Time.strptime"
+      ],
+      "distribution": "Time-Piece",
+      "version": "1.41",
+      "purpose": "dates",
+      "keywords": "time date parse format strptime strftime 日付 解析 フォーマット",
+      "perl": {
+        "minimum": null,
+        "basis": "unknown",
+        "source": null,
+        "tested": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "release": {
+        "date": "2025-11-12",
+        "source": "https://metacpan.org/release/ESAYM/Time-Piece-1.41",
+        "checkedAt": "2026-12-24T22:23:20.745Z",
+        "observationId": "43a20999bcb1985d441e73aa23cf0d31ea517b3c7fdce2e88da331a00dbf7d4e"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2025-11-12",
+        "source": "https://github.com/Dual-Life/Time-Piece/commit/6d7c3324b77dc3553c55e05d6ead1ad2ece090d3",
+        "repository": "https://github.com/Dual-Life/Time-Piece",
+        "checkedAt": "2026-12-24T22:23:23.627Z",
+        "observationId": "4efb899a6ab64452b235f6d2d6177cbdc7635edd51d695c19fd49d37e7972f60"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "1.41",
+        "checkedAt": "2026-12-24T22:22:01.503Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+        "observationId": "e901f5c7cef3107f2b1bf5c20067bf5726a7298eacff872b724c9f51c21a7325",
+        "database": {
+          "commit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "generatedFromCommit": "195a58f06d1b8234127722a5fa8abbc32cb28837",
+          "updatedAt": "2026-12-20T09:42:39.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": {
+          "perl": "5.40.1",
+          "version": "1.3401_01",
+          "source": "https://perldoc.perl.org/5.40.1/Time::Piece"
+        },
+        "caseStudies": [],
+        "checkedAt": "2026-12-24T22:24:11.747Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "e901f5c7cef3107f2b1bf5c20067bf5726a7298eacff872b724c9f51c21a7325",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:22:01.503Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/90fdf3eb46910a3a21f963ad954c50c3fc88d4ca/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/e901f5c7cef3107f2b1bf5c20067bf5726a7298eacff872b724c9f51c21a7325.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "43a20999bcb1985d441e73aa23cf0d31ea517b3c7fdce2e88da331a00dbf7d4e",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:23:20.745Z",
+          "source": "https://fastapi.metacpan.org/v1/release/ESAYM/Time-Piece-1.41",
+          "preservedRecord": "api/v1/catalogue/observations/43a20999bcb1985d441e73aa23cf0d31ea517b3c7fdce2e88da331a00dbf7d4e.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "4efb899a6ab64452b235f6d2d6177cbdc7635edd51d695c19fd49d37e7972f60",
+          "status": "observed",
+          "retrievedAt": "2026-12-24T22:23:23.627Z",
+          "source": "https://api.github.com/repos/Dual-Life/Time-Piece",
+          "preservedRecord": "api/v1/catalogue/observations/4efb899a6ab64452b235f6d2d6177cbdc7635edd51d695c19fd49d37e7972f60.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "c407d5e59d6ce95f76c90f93f651235ef623bd7d94b3ca096694d87e3d63e442",
+          "status": "unavailable",
+          "retrievedAt": "2026-12-24T22:23:37.370Z",
+          "source": "https://api.cpantesters.org/v3/summary/Time-Piece/1.41?since=2026-09-25T22%3A22%3A01.529Z",
+          "preservedRecord": "api/v1/catalogue/observations/c407d5e59d6ce95f76c90f93f651235ef623bd7d94b3ca096694d87e3d63e442.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": "http-503"
         }
       }
     }
