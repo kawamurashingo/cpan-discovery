@@ -18,11 +18,13 @@ Open `index.html` in a browser. No dependencies or build step. English is the de
 
 [Discovery within CPAN Rescue](https://cpan-rescue.com/discovery/)
 
+This is the active publication target. Since 2026-12-25 (JST), Discovery is served under `/discovery/` on the same CPAN Rescue domain. Continue to update the catalogue in this repository; the Rescue Site hosts the generated copy. The former standalone Site remains accessible for existing links but is not the target for routine updates.
+
 ### Original standalone publication (historical)
 
 [CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
 
-Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. CPAN Rescue remains a separate site. The 0.8 catalogue source checks, public JSON and reported-PASS filtering were published and checked in English and Japanese at the public URL on 2026-12-06 (JST).
+Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. At that time CPAN Rescue was a separate site. The 0.8 catalogue source checks, public JSON and reported-PASS filtering were published and checked in English and Japanese at the public URL on 2026-12-06 (JST).
 
 - Website source commit: [`68834722141ddc2505bacd10e9dc9d5c458b3329`](https://github.com/kawamurashingo/cpan-discovery/commit/68834722141ddc2505bacd10e9dc9d5c458b3329)
 - Sites project ID: `appgprj_6b149139cfa4819180d6681904dda0a7`
@@ -32,9 +34,21 @@ Publication verification: 38 local tests passed; all three Linux Perl matrix job
 
 ## Publish with ChatGPT Sites
 
-GitHub is the canonical source and revision history. The requested public host is ChatGPT Sites, not GitHub Pages. Deploy the HTML, CSS and JavaScript from the same Git commit to a separate CPAN Discovery Site, verify the bilingual content and search, and record the public URL and deployed commit once verified. Do not modify the CPAN Rescue site or configure a custom domain without a domain decision. The public URL and deployed website source commit are recorded above. Documentation-only commits may follow that source commit without changing the deployed page.
+GitHub is the canonical source and revision history. ChatGPT Sites hosts the public site, not GitHub Pages. Publish Discovery to the existing **CPAN Rescue** Site at `https://cpan-rescue.com/discovery/`; do not deploy routine updates to the historical standalone project. Verify that the selected Rescue Site owns the live domain before making changes.
 
-For a self-contained HTML export, run `python3 tools/export_site.py` from the repository root. The output includes `dist/index.html`, `/api/v1/` JSON records and matching `/downloads/` script files. Exporting requires Node 22+ and Python 3; visitors need no build tools. Deploy the generated `dist/index.html` through the supported Sites publishing workflow; the script does not publish anything. Set `.openai/hosting.json` in the deployment checkout to the existing Sites project ID above and `static.directory` to `dist`. Keep GitHub as the canonical source; Sites stores a deployment copy. Verify the resulting site in the browser before recording a new deployment.
+1. Check out the reviewed Discovery commit. Run the pinned recipe and registry checks below, then run `python3 tools/export_site.py` from the repository root (Node 22+ and Python 3). The export creates self-contained `dist/index.html`, API records under `dist/api/v1/`, matching scripts under `dist/downloads/`, module HTML/JSON evidence pages, `sitemap.xml` and `llms.txt`. Exporting does not publish.
+2. In the deployment checkout of the existing Rescue Site, use its `scripts/embed-discovery.py` with that verified Discovery source checkout and full Git commit SHA. It generates the Discovery tree under `dist/discovery/`, including navigation/back links and shared analytics. Preserve the remainder of Rescue's `dist/` (including business, existing release/download routes and root crawl assets); do not replace the whole Site with Discovery's standalone export. Coordinate with any concurrently scheduled Rescue publication.
+3. Preview and publish the Rescue Site through the supported Sites publishing workflow. Confirm the published URL and source revision before recording a new deployment.
+
+After publication, verify the following on the live domain rather than only the local export:
+
+- `/discovery/`: English default, Japanese switch, representative searches and expected searchable module count.
+- `/discovery/api/v1/registry.json`: `sourceRevision`, catalogue count and recipe records match the reviewed commit.
+- `/discovery/downloads/read_csv.pl`, `/discovery/modules/HTTP-Tiny/`, and `/discovery/modules/HTTP-Tiny/evidence.json`: successful retrieval and matching reviewed content.
+- `/discovery/sitemap.xml` and `/discovery/llms.txt`: current module URLs under `/discovery/`.
+- Rescue landing/navigation, existing business and release download routes remain intact; check the filename-safe release download page and verify the underlying release archive's SHA-256. Confirm shared analytics configuration is preserved without sending synthetic analytics events.
+
+Record the verified Discovery source SHA and live URL; documentation-only commits may follow without changing the deployed page. Do not change CPAN publication, permissions, custom domain or the historical standalone Site as a side effect.
 
 ## Refresh catalogue evidence
 
