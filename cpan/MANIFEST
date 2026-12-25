@@ -1,0 +1,7 @@
+Changes
+Makefile.PL
+MANIFEST
+README
+bin/cpan-discovery
+lib/CPAN/Discovery.pm
+t/01-offline.t

@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased — search evidence download
+
+- Refocused the English and Japanese introduction and roadmap on evidence for module selection.
+- Added a local JSON download of matching releases, source dates, evidence gaps and advisory status. The registry API and catalogue data are unchanged.
+
+## Catalogue expansion — 2026-12-25
+
+- Expanded the bilingual searchable catalogue from 3 to 15 candidates: JSON::PP, Path::Tiny, DBI, Try::Tiny, URI, DateTime, Text::Diff, Getopt::Long, List::Util, MIME::Base64, Archive::Tar and Time::Piece.
+- Added task filters for JSON, files/archives, databases, exceptions, dates, data/encoding and CLI tools. The existing three runnable recipes and their evidence remain unchanged.
+- Reviewed each listed CPAN distribution's published documentation and exact release records. Examples are documentation-reviewed, not execution-tested; unavailable CPAN Testers or repository observations remain unknown. CPANSA scope and generation timestamps are retained per distribution. Core-inclusion facts refer specifically to Perl 5.40.1; no unsupported dependency counts or production adoption claims.
+- 日英の候補を3件から15件へ拡大。既存レシピの根拠を保持し、用途別検索を追加。未取得・未検証情報は未確認として表示する。
+
 ## 0.8.0-preview — 2026-12-06
 
 - Added a bounded read-only collector and review-only importer for exact release metadata, repository activity, pinned CPANSA and exact-version CPAN Testers summaries.

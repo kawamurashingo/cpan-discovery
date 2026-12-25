@@ -67,6 +67,24 @@ test('fresh retrieval cannot renew an old database and partial refresh cannot re
   assert.equal(search.securityStatus(http(next), next.catalog, now + 31 * 86400000), 'stale');
 });
 
+test('a later retrieval of an older advisory generation cannot replace a newer finding', () => {
+  for (const [newRange, oldRange, expected] of [
+    ['<0.100', '<0.095', 'affected'],
+    ['<0.095', '<0.100', 'no-listed'],
+  ]) {
+    const first = run([item('security', database(newRange))]);
+    const old = item('security', database(oldRange, '2026-11-20T00:00:00Z'), '2026-12-03T00:00:00Z');
+    const result = run([old], first.evidence, first.catalog);
+    assert.equal(search.securityStatus(http(result), result.catalog, now), expected);
+    assert.deepEqual(http(result).security, http(first).security);
+    assert.deepEqual(http(result).provenance.security, http(first).provenance.security);
+    const archived = result.evidence.observations[1];
+    assert.equal(archived.retrievedAt, '2026-12-03T00:00:00Z');
+    assert.equal(archived.data.generatedAt, '2026-11-20T00:00:00.000Z');
+    assert.deepEqual(engine.validateCatalogue(result.catalog, result.evidence), []);
+  }
+});
+
 test('failed refreshes preserve history and positive findings without becoming negative results', () => {
   for (const [range, expected] of [['<0.100', 'affected'], ['<0.095', 'unknown']]) {
     const first = run([item('security', database(range))]);
@@ -135,6 +153,29 @@ test('published facts and exported observations agree and tampered claims are re
   registry.catalogue.modules = structuredClone(registry.catalogue.modules);
   registry.catalogue.modules[0].provenance.tests.status = 'invented';
   assert.match(validateRegistry(registry).join(), /catalogue/);
+});
+
+test('import rejects corrupted existing history or drifted catalogue', () => {
+  const baseline = run([item('security', database())]);
+  const incoming = { schemaVersion: '1.0.0', items: [item('tests', [report()])] };
+
+  const damagedHistory = structuredClone(baseline.evidence);
+  damagedHistory.observations[0].data.version = '0.000';
+  assert.throws(
+    () => engine.importBundle(incoming, baseline.catalog, damagedHistory, now),
+    /existing catalogue evidence invalid:.*hash mismatch/
+  );
+
+  const driftedCatalogue = structuredClone(baseline.catalog);
+  driftedCatalogue.modules.find(e => e.id === 'HTTP::Tiny').security.affected = ['invented'];
+  assert.throws(
+    () => engine.importBundle(incoming, driftedCatalogue, baseline.evidence, now),
+    /existing catalogue evidence invalid:.*do not match/
+  );
+
+  const result = engine.importBundle(incoming, baseline.catalog, baseline.evidence, now);
+  assert.equal(result.evidence.observations.length, 2);
+  assert.deepEqual(result.evidence.observations[0], baseline.evidence.observations[0]);
 });
 
 test('import command is review-only by default and a bad hash leaves files unchanged', () => {

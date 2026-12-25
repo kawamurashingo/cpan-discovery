@@ -52,3 +52,37 @@ At this initial manual snapshot, no independently verified Perl-series/OS test r
 3. Refresh MetaCPAN's distribution-level dependent counts. Add a core-inclusion or production case-study record only with its own primary source and exact scope.
 4. Add test records only after reviewing a specific report or running a reproducible test; record `version`, `source`, and available OS/architecture details. Tests on one series do not prove all versions or platforms.
 5. Refresh the complete snapshot before advancing its common `checkedAt` and `displayDate`; preserve a dated changelog entry. Run `node --test tests/search.test.cjs`, export with `python3 tools/export_site.py`, and verify both languages and shared URLs before publication.
+
+## Catalogue expansion — 2026-12-25 JST
+
+The 12 additional candidates were selected for everyday tasks (JSON, filesystem,
+database, errors, HTTP/URI, dates, data transformations and CLI). The exact public
+CPAN release archive hashes below matched MetaCPAN release metadata; the relevant
+module documentation was inspected. Card examples are **documentation-reviewed,
+not execution-tested against these exact releases**. Existing three recipe checks
+are unchanged. The CPAN Testers provider was unavailable during this capture
+(HTTP 503 or timeout); do not infer compatibility or a failure from missing reports.
+Text::Diff's repository metadata returned a redirect, so repository status is
+unconfirmed. Security lookup used pinned CPANSA
+`90fdf3eb46910a3a21f963ad954c50c3fc88d4ca`; observations preserve exact affected
+ranges and generation time. No matching advisory is not a security guarantee.
+Core inclusion was checked via Module::CoreList and Perl 5.40.1 documentation,
+not the latest CPAN-version equivalence. Reverse dependency counts and production
+adoption for the new candidates were not verified.
+
+追加候補12件の配布物・文書を確認し、検索対象を15件に拡大。実行未検証の例や取得できなかった根拠を、検証済みとは表示しません。
+
+| Module | Release | Primary source | Archive SHA-256 |
+|---|---|---|---|
+| JSON::PP | 4.19 | [JSON-PP](https://metacpan.org/release/ISHIGAKI/JSON-PP-4.19) | `d5340068c3f64393798fbb77cb792145b8ddbefda6fd389bb5cc7642bf213eff` |
+| Path::Tiny | 0.150 | [Path-Tiny](https://metacpan.org/release/DAGOLDEN/Path-Tiny-0.150) | `ff20713d1a14d257af9c78209001f40dc177e4b9d1496115cbd8726d577946c7` |
+| DBI | 1.656 | [DBI](https://metacpan.org/release/HMBRAND/DBI-1.656) | `ab5f2b9aef00951ed4598723d6131a00b03e68193478dd5e5f211015520a6ef0` |
+| Try::Tiny | 0.32 | [Try-Tiny](https://metacpan.org/release/ETHER/Try-Tiny-0.32) | `ef2d6cab0bad18e3ab1c4e6125cc5f695c7e459899f512451c8fa3ef83fa7fc0` |
+| URI | 5.40 | [URI](https://metacpan.org/release/OALDERS/URI-5.40) | `ef5d2ef099a1a24a6e83ffe543de73337805d3d39c00b84fa205d725ad1a1b63` |
+| DateTime | 1.68 | [DateTime](https://metacpan.org/release/DROLSKY/DateTime-1.68) | `dddaf4a0def18dce6b301079881a17b4a8c91184ae3fa3dc58723a3005eab9d3` |
+| Text::Diff | 1.46 | [Text-Diff](https://metacpan.org/release/NEILB/Text-Diff-1.46) | `3fc983e3140fa2580250bbcf2b52e2acbdbc5abda4374c3be78235905d8ca8eb` |
+| Getopt::Long | 2.58 | [Getopt-Long](https://metacpan.org/release/JV/Getopt-Long-2.58) | `1305ed46ea21f794304e97aa3dcd3a38519059785e9db7415daf2c218506c569` |
+| List::Util | 1.71 | [Scalar-List-Utils](https://metacpan.org/release/PEVANS/Scalar-List-Utils-1.71) | `62e4fb2e1d9d34de013a024804273c22a0dcc95bb47f8e0a7109a4027ea6eda6` |
+| MIME::Base64 | 3.16 | [MIME-Base64](https://metacpan.org/release/CAPOEIRAB/MIME-Base64-3.16) | `77f73d6f7aeb8d33be08b0d8c2617f9b6c77fb7fc45422d507ca8bafe4246017` |
+| Archive::Tar | 3.14 | [Archive-Tar](https://metacpan.org/release/BINGOS/Archive-Tar-3.14) | `177ce0506124afbe3ef95836761fb0799c941b87b79bac489bddc6cda860d904` |
+| Time::Piece | 1.41 | [Time-Piece](https://metacpan.org/release/ESAYM/Time-Piece-1.41) | `606824c0a440c050232e25dc856517db884ce3f47f60b159219ffc666a17ba11` |
