@@ -2,7 +2,7 @@
 
 - Select by usefulness, documentation, portability, testing, maintenance and adoption as separate dimensions, not a universal quality score.
 - Categories: Hidden Gems, Rising Stars, Lightweight, Reliable Classics, Alternatives.
-- Review 5–10 candidates each Wednesday and Sunday at 06:00 JST. Aim to publish five sourced discoveries with examples per review, ten per week. Follow the [weekly measures](ROADMAP.md) and #33. Never publish weak candidates to fill a quota.
+- Review 5–10 candidates daily at 06:00 JST. Aim to publish five sourced discoveries with examples per review, 35 per week. Follow the [weekly measures](ROADMAP.md) and #33. Never publish weak candidates to fill a quota.
 - Each entry: distribution and module, use case, release/version and evidence date, practical example, caveats, primary source links, evidence status, conflicts of interest.
 - Distinguish documentation review, CPAN Testers reports and locally executed tests. Never claim that a code sample ran unless it was executed.
 - Age, low popularity and unavailable metrics are not defects on their own. Avoid unsupported negative judgments.
