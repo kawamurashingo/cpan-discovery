@@ -26,6 +26,16 @@ Use AI to help people remain independent of it. A developer should be able to ve
 
 Starting 29 December 2026, reviews begin every six hours at 00:00, 06:00, 12:00 and 18:00 JST. At five additions per review, the interim checkpoints are 50 modules by 30 December 2026 and 100 by 2 January 2027; the catalogue target is 1,000 unique modules. At 20 net additions per day, moving from 20 to 1,000 takes about 49 days, subject to verification and publication. Each time, refresh missing evidence, review advisories and corrections, and select useful discoveries. Publish denominators, dates, gaps, changes since the previous review and the next action. Keep prior observations when a release changes (#17). Missing evidence is not a failure. These are coverage goals, not quality scores or security guarantees.
 
+## Software Longevity — 発見・分析・長期利用の判断 / Discovery, analysis and long-term use
+
+Ruby Toolbox の用途別発見性、deps.dev の版別依存分析を参考にし、Perl特有の長期互換性の根拠を集約する。人気度のみのランキングではなく、同じ用途の候補を比較し、古い環境での実測、現在の維持状況、将来の移行判断に必要な証拠を提示する。掲載目標は1,000件のまま。[実装課題 #36](https://github.com/kawamurashingo/cpan-discovery/issues/36)。
+
+- **発見 / Discovery:** 用途・検索条件から掲載候補を比較し、新着や知られていない有用なものも公平に発見できるようにする。
+- **分析 / Analysis:** 配布版の最低Perl、実測、OS、保守、CPANSA、依存元数、標準同梱と出典を比較する。次段階では正確な版の実行時直接依存と推移的依存、版制約、core/非core、XSの根拠を収集し、同じデータをAPIに追加する。
+- **長期利用 / Longevity:** 過去と現在の証拠を版・環境別に保存し、長期的な移植・保守判断に使えるようにする。宣言最低要件は動作保証ではない。古さは低品質とは限らず、既知の脆弱性、未確認、期限切れは区別する。将来の安全・保守を保証しない。
+
+Compare alternatives for the same task using verifiable release-specific evidence, not popularity alone. Preserve historical and current observations by exact version and environment, and progressively add resolved runtime dependencies and advisory coverage with explicit unknowns. Integrate maintenance candidates with Open Steward according to the existing evidence rules. The first comparison UI uses existing catalogue evidence; forward and transitive runtime dependencies remain a separate collection milestone.
+
 ## Development priorities
 
 1. **P0 — Share evidence.** Keep the same version, sources, observation dates and gaps in the bilingual UI and downloadable search results. Check that no private query text is exported.
