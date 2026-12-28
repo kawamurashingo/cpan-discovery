@@ -718,12 +718,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.002001",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "d693c42f9b71905bea987120b4ba2bcf946bef7ca117ddbae6e2607e2355ccac",
+        "observationId": "332ed3dbb6bdb460801cf1feb058b15b15549abdc62b9f21f8edea773e96f101",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -742,11 +742,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "d693c42f9b71905bea987120b4ba2bcf946bef7ca117ddbae6e2607e2355ccac",
+          "id": "332ed3dbb6bdb460801cf1feb058b15b15549abdc62b9f21f8edea773e96f101",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/d693c42f9b71905bea987120b4ba2bcf946bef7ca117ddbae6e2607e2355ccac.json",
+          "preservedRecord": "api/v1/catalogue/observations/332ed3dbb6bdb460801cf1feb058b15b15549abdc62b9f21f8edea773e96f101.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -1487,12 +1487,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "2.06",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "daadb0cc56082ca971f18969f54f1100a4806ff067eb5167ae6008462a184486",
+        "observationId": "3ac787e898d947e48bce5ff8c5226216a1aed9dcfa6a0bc3afde37747be2c52c",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -1511,11 +1511,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "daadb0cc56082ca971f18969f54f1100a4806ff067eb5167ae6008462a184486",
+          "id": "3ac787e898d947e48bce5ff8c5226216a1aed9dcfa6a0bc3afde37747be2c52c",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/daadb0cc56082ca971f18969f54f1100a4806ff067eb5167ae6008462a184486.json",
+          "preservedRecord": "api/v1/catalogue/observations/3ac787e898d947e48bce5ff8c5226216a1aed9dcfa6a0bc3afde37747be2c52c.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -2256,7 +2256,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "0.096",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -2310,7 +2310,7 @@ const DISCOVERY_CATALOG = {
         ],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "08d02d898c670513ea79d51cdacb9a4cc89418bc84cd2e1a6eb1c3997b2b4304",
+        "observationId": "5c2992f754f91942f8bab856beae71340d937ba0720a4e0cf16d27a6f031f6f4",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -2333,11 +2333,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "08d02d898c670513ea79d51cdacb9a4cc89418bc84cd2e1a6eb1c3997b2b4304",
+          "id": "5c2992f754f91942f8bab856beae71340d937ba0720a4e0cf16d27a6f031f6f4",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/08d02d898c670513ea79d51cdacb9a4cc89418bc84cd2e1a6eb1c3997b2b4304.json",
+          "preservedRecord": "api/v1/catalogue/observations/5c2992f754f91942f8bab856beae71340d937ba0720a4e0cf16d27a6f031f6f4.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -2405,12 +2405,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "4.19",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "0274f1e835a9447eef5ba139704241d6caf6267c6311be96aeca3b81d6101ffe",
+        "observationId": "b0cd87f6075ea7379da958aaa2112b70dce42ed60fa1af1bae5a5b369f9c9e49",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -2433,11 +2433,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "0274f1e835a9447eef5ba139704241d6caf6267c6311be96aeca3b81d6101ffe",
+          "id": "b0cd87f6075ea7379da958aaa2112b70dce42ed60fa1af1bae5a5b369f9c9e49",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/0274f1e835a9447eef5ba139704241d6caf6267c6311be96aeca3b81d6101ffe.json",
+          "preservedRecord": "api/v1/catalogue/observations/b0cd87f6075ea7379da958aaa2112b70dce42ed60fa1af1bae5a5b369f9c9e49.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -3178,12 +3178,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "0.150",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "222839b7e013b1cc56def8350ccc1cc55bbaf2779aff4859b8c33a70da897ef3",
+        "observationId": "4d9e0e4ac62f7a34ddf6e49ac1c8940f4a06e041e1261b3bb5ebb1f053f3f78a",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -3202,11 +3202,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "222839b7e013b1cc56def8350ccc1cc55bbaf2779aff4859b8c33a70da897ef3",
+          "id": "4d9e0e4ac62f7a34ddf6e49ac1c8940f4a06e041e1261b3bb5ebb1f053f3f78a",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/222839b7e013b1cc56def8350ccc1cc55bbaf2779aff4859b8c33a70da897ef3.json",
+          "preservedRecord": "api/v1/catalogue/observations/4d9e0e4ac62f7a34ddf6e49ac1c8940f4a06e041e1261b3bb5ebb1f053f3f78a.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -3948,7 +3948,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.656",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -4202,7 +4202,7 @@ const DISCOVERY_CATALOG = {
         ],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "296ddcd0e024ce67053c14275d0c980797a01f0d7a03e6ab76048a1f8de9163c",
+        "observationId": "83de1b96241bb43f19ae8a8528bbbb6b629d56e04bf944687df26653495eac60",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -4221,11 +4221,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "296ddcd0e024ce67053c14275d0c980797a01f0d7a03e6ab76048a1f8de9163c",
+          "id": "83de1b96241bb43f19ae8a8528bbbb6b629d56e04bf944687df26653495eac60",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/296ddcd0e024ce67053c14275d0c980797a01f0d7a03e6ab76048a1f8de9163c.json",
+          "preservedRecord": "api/v1/catalogue/observations/83de1b96241bb43f19ae8a8528bbbb6b629d56e04bf944687df26653495eac60.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -4965,12 +4965,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "0.32",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "7479ded89402bc8580f517ae79c9fddb24bab590a142d73ab8df5d5caf0afd73",
+        "observationId": "dd25c82ac4b517c8e07d8071caecb24be6d1b2787569f420b2fee8046b42b263",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -4989,11 +4989,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "7479ded89402bc8580f517ae79c9fddb24bab590a142d73ab8df5d5caf0afd73",
+          "id": "dd25c82ac4b517c8e07d8071caecb24be6d1b2787569f420b2fee8046b42b263",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/7479ded89402bc8580f517ae79c9fddb24bab590a142d73ab8df5d5caf0afd73.json",
+          "preservedRecord": "api/v1/catalogue/observations/dd25c82ac4b517c8e07d8071caecb24be6d1b2787569f420b2fee8046b42b263.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -5734,7 +5734,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "5.40",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -5750,7 +5750,7 @@ const DISCOVERY_CATALOG = {
         ],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "1053a6193a1a8325125dda637d1ee84e686e53d0035743043e3e63b8384c59f5",
+        "observationId": "3dc2775dd785ff0d117c69664c8da1dd5327f4ae21b723a1a81e015bb97a4d3a",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -5769,11 +5769,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "1053a6193a1a8325125dda637d1ee84e686e53d0035743043e3e63b8384c59f5",
+          "id": "3dc2775dd785ff0d117c69664c8da1dd5327f4ae21b723a1a81e015bb97a4d3a",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/1053a6193a1a8325125dda637d1ee84e686e53d0035743043e3e63b8384c59f5.json",
+          "preservedRecord": "api/v1/catalogue/observations/3dc2775dd785ff0d117c69664c8da1dd5327f4ae21b723a1a81e015bb97a4d3a.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -6514,12 +6514,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.68",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "f29ff027abc6a64292a8f54c62bc92e91999b4129024dc7a8286f51ed0de95e3",
+        "observationId": "21eded11274b7663c83b897bfcd6b4a40f484405a08732cd4de9a1429bf3dd3f",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -6538,11 +6538,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "f29ff027abc6a64292a8f54c62bc92e91999b4129024dc7a8286f51ed0de95e3",
+          "id": "21eded11274b7663c83b897bfcd6b4a40f484405a08732cd4de9a1429bf3dd3f",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/f29ff027abc6a64292a8f54c62bc92e91999b4129024dc7a8286f51ed0de95e3.json",
+          "preservedRecord": "api/v1/catalogue/observations/21eded11274b7663c83b897bfcd6b4a40f484405a08732cd4de9a1429bf3dd3f.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -6608,12 +6608,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.46",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "6ba0c46bf73162d982a103ebee72d64129ffada64be924077268c4a871b10c85",
+        "observationId": "dbd5522fdf3d48e1e9e2d235700d8c495eb45ce2a329fd7a36c5cf2c3acfdac8",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -6632,11 +6632,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "6ba0c46bf73162d982a103ebee72d64129ffada64be924077268c4a871b10c85",
+          "id": "dbd5522fdf3d48e1e9e2d235700d8c495eb45ce2a329fd7a36c5cf2c3acfdac8",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/6ba0c46bf73162d982a103ebee72d64129ffada64be924077268c4a871b10c85.json",
+          "preservedRecord": "api/v1/catalogue/observations/dbd5522fdf3d48e1e9e2d235700d8c495eb45ce2a329fd7a36c5cf2c3acfdac8.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -7375,12 +7375,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "2.58",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "350b5de60329f4e62ec672b4b89b2cb678e44d70ff42ecf589f704363a6fcab6",
+        "observationId": "036326123ecb275a2dcad2db30c1bd25ec7b83cf09a04751fd6210d462b79fa5",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -7403,11 +7403,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "350b5de60329f4e62ec672b4b89b2cb678e44d70ff42ecf589f704363a6fcab6",
+          "id": "036326123ecb275a2dcad2db30c1bd25ec7b83cf09a04751fd6210d462b79fa5",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/350b5de60329f4e62ec672b4b89b2cb678e44d70ff42ecf589f704363a6fcab6.json",
+          "preservedRecord": "api/v1/catalogue/observations/036326123ecb275a2dcad2db30c1bd25ec7b83cf09a04751fd6210d462b79fa5.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -7477,12 +7477,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.71",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "3d0992cae02fe05e171c817417b3d262fbe585dc7267f75ac685cdc4aa495080",
+        "observationId": "40d186006ac745fc29e0e81db4c932afdaff3b250e488d669161c646e749e83b",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -7505,11 +7505,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "3d0992cae02fe05e171c817417b3d262fbe585dc7267f75ac685cdc4aa495080",
+          "id": "40d186006ac745fc29e0e81db4c932afdaff3b250e488d669161c646e749e83b",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/3d0992cae02fe05e171c817417b3d262fbe585dc7267f75ac685cdc4aa495080.json",
+          "preservedRecord": "api/v1/catalogue/observations/40d186006ac745fc29e0e81db4c932afdaff3b250e488d669161c646e749e83b.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -8250,12 +8250,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "3.16",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "ba3752204ba3a44302cf8555a0fd72adda850ffa70745c420347805451e64807",
+        "observationId": "f10472bc860778e08445ab93a357f59459e9034f5904180937bcb17cfff34e3d",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -8278,11 +8278,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "ba3752204ba3a44302cf8555a0fd72adda850ffa70745c420347805451e64807",
+          "id": "f10472bc860778e08445ab93a357f59459e9034f5904180937bcb17cfff34e3d",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/ba3752204ba3a44302cf8555a0fd72adda850ffa70745c420347805451e64807.json",
+          "preservedRecord": "api/v1/catalogue/observations/f10472bc860778e08445ab93a357f59459e9034f5904180937bcb17cfff34e3d.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -9022,7 +9022,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "3.14",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -9088,7 +9088,7 @@ const DISCOVERY_CATALOG = {
         ],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "aacbdd19fa9afc7a70a705ea0012c7579ae9cfad31692f59b12337fdd96f7321",
+        "observationId": "b5577d2f5892b640a8bb694d1c8a0a013bf561e14eacad412afa93354a1e8a43",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -9111,11 +9111,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "aacbdd19fa9afc7a70a705ea0012c7579ae9cfad31692f59b12337fdd96f7321",
+          "id": "b5577d2f5892b640a8bb694d1c8a0a013bf561e14eacad412afa93354a1e8a43",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/aacbdd19fa9afc7a70a705ea0012c7579ae9cfad31692f59b12337fdd96f7321.json",
+          "preservedRecord": "api/v1/catalogue/observations/b5577d2f5892b640a8bb694d1c8a0a013bf561e14eacad412afa93354a1e8a43.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -9855,12 +9855,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.41",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "c7bb519763d853c21e31e4a4c67286fffad760483c38a1dea97b7bab6a13d6c4",
+        "observationId": "7e2bb4f2ca987614c3a92abf46fb78a0e339bc10270ffa8680280e2a8e518a72",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -9883,11 +9883,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "c7bb519763d853c21e31e4a4c67286fffad760483c38a1dea97b7bab6a13d6c4",
+          "id": "7e2bb4f2ca987614c3a92abf46fb78a0e339bc10270ffa8680280e2a8e518a72",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/c7bb519763d853c21e31e4a4c67286fffad760483c38a1dea97b7bab6a13d6c4.json",
+          "preservedRecord": "api/v1/catalogue/observations/7e2bb4f2ca987614c3a92abf46fb78a0e339bc10270ffa8680280e2a8e518a72.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -10624,12 +10624,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "0.014",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "f79d4734f34b62b854b9a17bc81a7d5e2b2ab4e3ee8202f1a25675f8d542deb4",
+        "observationId": "a232c86a959c0bd4c7c182cdfda87e96c4fd6f39af447347003f7ef7a06b9dcd",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -10648,11 +10648,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "f79d4734f34b62b854b9a17bc81a7d5e2b2ab4e3ee8202f1a25675f8d542deb4",
+          "id": "a232c86a959c0bd4c7c182cdfda87e96c4fd6f39af447347003f7ef7a06b9dcd",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/f79d4734f34b62b854b9a17bc81a7d5e2b2ab4e3ee8202f1a25675f8d542deb4.json",
+          "preservedRecord": "api/v1/catalogue/observations/a232c86a959c0bd4c7c182cdfda87e96c4fd6f39af447347003f7ef7a06b9dcd.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -11389,7 +11389,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "0.2312",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -11407,7 +11407,7 @@ const DISCOVERY_CATALOG = {
           "CPANSA-File-Temp-2011-4116"
         ],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "0bd1a99cc8ec47198bb73822980aeaf505e0c348bb81d8ffe52975234fe0a749",
+        "observationId": "a061e7caa3558707ceaaaa8f3569f677532226d5711aeda7a76fcd3f760db988",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -11426,11 +11426,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "0bd1a99cc8ec47198bb73822980aeaf505e0c348bb81d8ffe52975234fe0a749",
+          "id": "a061e7caa3558707ceaaaa8f3569f677532226d5711aeda7a76fcd3f760db988",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/0bd1a99cc8ec47198bb73822980aeaf505e0c348bb81d8ffe52975234fe0a749.json",
+          "preservedRecord": "api/v1/catalogue/observations/a061e7caa3558707ceaaaa8f3569f677532226d5711aeda7a76fcd3f760db988.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -12166,7 +12166,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "2.24",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -12272,7 +12272,7 @@ const DISCOVERY_CATALOG = {
         ],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "7276c1a67aae0430c494774f1187f237abff6c9383e2eda906dc8c4cf15a03da",
+        "observationId": "4268312b8f96716975d1ae8537b82721fb97da8d554452794547186d2e9cbbb3",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -12291,11 +12291,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "7276c1a67aae0430c494774f1187f237abff6c9383e2eda906dc8c4cf15a03da",
+          "id": "4268312b8f96716975d1ae8537b82721fb97da8d554452794547186d2e9cbbb3",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/7276c1a67aae0430c494774f1187f237abff6c9383e2eda906dc8c4cf15a03da.json",
+          "preservedRecord": "api/v1/catalogue/observations/4268312b8f96716975d1ae8537b82721fb97da8d554452794547186d2e9cbbb3.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -13031,7 +13031,7 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "3.25",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [
           {
@@ -13067,7 +13067,7 @@ const DISCOVERY_CATALOG = {
         ],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "ad32da72d7570c4c99ff989328a4eb5f47b336cef5759d000726f853a5189a4a",
+        "observationId": "9826b8c1f9fb7dbbe3d125243ec21c0f86a8db90009cfae4cb6246e4a18bf7cc",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -13086,11 +13086,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "ad32da72d7570c4c99ff989328a4eb5f47b336cef5759d000726f853a5189a4a",
+          "id": "9826b8c1f9fb7dbbe3d125243ec21c0f86a8db90009cfae4cb6246e4a18bf7cc",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/ad32da72d7570c4c99ff989328a4eb5f47b336cef5759d000726f853a5189a4a.json",
+          "preservedRecord": "api/v1/catalogue/observations/9826b8c1f9fb7dbbe3d125243ec21c0f86a8db90009cfae4cb6246e4a18bf7cc.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -13826,12 +13826,12 @@ const DISCOVERY_CATALOG = {
       "security": {
         "status": "reviewed",
         "version": "1.26",
-        "checkedAt": "2026-12-28T21:33:49.320Z",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
         "refreshStatus": "observed",
         "known": [],
         "affected": [],
         "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-        "observationId": "977946e008a7b254194309afe59937d6f417b8253186b6d8ae12960b2b051878",
+        "observationId": "d15a3d62cded614aae901c2320612a919aea3849bba7e30981ea092ca4a0702a",
         "database": {
           "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
           "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
@@ -13850,11 +13850,11 @@ const DISCOVERY_CATALOG = {
       },
       "provenance": {
         "security": {
-          "id": "977946e008a7b254194309afe59937d6f417b8253186b6d8ae12960b2b051878",
+          "id": "d15a3d62cded614aae901c2320612a919aea3849bba7e30981ea092ca4a0702a",
           "status": "observed",
-          "retrievedAt": "2026-12-28T21:33:49.320Z",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
           "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
-          "preservedRecord": "api/v1/catalogue/observations/977946e008a7b254194309afe59937d6f417b8253186b6d8ae12960b2b051878.json",
+          "preservedRecord": "api/v1/catalogue/observations/d15a3d62cded614aae901c2320612a919aea3849bba7e30981ea092ca4a0702a.json",
           "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
           "error": null
         },
@@ -13886,6 +13886,1549 @@ const DISCOVERY_CATALOG = {
           "error": "http-301"
         }
       }
+    },
+    {
+      "id": "JQ::Lite",
+      "aliases": [],
+      "distribution": "JQ-Lite",
+      "version": "3.03",
+      "purpose": "json",
+      "keywords": "jq JSON query filter transform pure Perl JSON クエリ 抽出 変換 jq-lite",
+      "perl": {
+        "minimum": "5.14.0",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/SHINGO/JQ-Lite-3.03",
+        "tested": [
+          {
+            "version": "5.45.7",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "dragonfly",
+            "architecture": "x86_64-dragonfly",
+            "reportedAt": "2026-12-27T19:10:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/3ae3bd28-0229-11f2-9a59-bf65d7ed2800",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.22.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-27T02:16:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/78ba70da-019b-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.2",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T21:04:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/e89eae38-016f-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.18.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-64",
+            "reportedAt": "2026-12-26T19:09:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/e3a29dfa-015f-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.45.7",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T07:52:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/5120ba56-0101-11f2-b178-b9069de02767",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.22.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T05:01:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/77e3d320-00e9-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-quadmath",
+            "reportedAt": "2026-12-26T00:42:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/2fd78794-00c5-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.18.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-thread-multi-64",
+            "reportedAt": "2026-12-25T16:46:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/bc8945ee-0082-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-25T10:15:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/1b412908-004c-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-quadmath",
+            "reportedAt": "2026-12-25T05:37:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/50600888-0025-11f2-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.18.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-64",
+            "reportedAt": "2026-12-24T19:37:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/6cd05148-ffd1-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-24T17:17:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/f2c9a4f2-ffbd-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-ld",
+            "reportedAt": "2026-12-24T13:36:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/087e3e94-ff9f-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-24T04:28:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/804e272e-ff52-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.20.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-thread-multi-64",
+            "reportedAt": "2026-12-24T02:25:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/52c5bc06-ff41-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-ld",
+            "reportedAt": "2026-12-23T23:27:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/799ee190-ff28-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-23T17:04:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/e10c5fc8-fef2-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.45.7",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-23T16:57:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/eb8f1b62-fef1-11f1-9ff0-f599a8444d9e",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-23T10:00:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/afe18d96-feb7-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.2",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-23T05:04:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/62c4dec4-fe8e-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.20.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-64",
+            "reportedAt": "2026-12-23T04:51:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/966a3e56-fe8c-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-22T21:00:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/b7ee47d0-fe4a-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.2",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-22T18:23:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/d6cc429e-fe34-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.20.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-thread-multi-64",
+            "reportedAt": "2026-12-22T09:37:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/5118dc3c-fdeb-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-quadmath",
+            "reportedAt": "2026-12-22T08:24:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/27ad13c2-fde1-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-22T07:32:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/e3516572-fdd9-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-quadmath",
+            "reportedAt": "2026-12-21T20:56:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/f033a6b4-fd80-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.45.7",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd",
+            "reportedAt": "2026-12-21T20:54:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/c4466dd4-fd80-11f1-8a3b-9844f308ecb9",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-21T20:33:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/d0b1f988-fd7d-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.45.6",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-21T01:19:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/8d0b81c8-fcdc-11f1-9e91-47216e8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-ld",
+            "reportedAt": "2026-12-20T21:29:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/7549bafc-fcbc-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-20T21:00:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/663ee612-fcb8-11f1-a3bc-a055f9c4ba34",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.38.2",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux-gnu-thread-multi",
+            "reportedAt": "2026-12-20T17:42:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/c4369af6-fc9c-11f1-84ef-bd446e8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.42.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T17:42:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/cbf3785e-fc9c-11f1-84ef-bd446e8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.36.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux",
+            "reportedAt": "2026-12-20T14:52:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/fd92e8d0-fc84-11f1-8489-b4de6d8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux",
+            "reportedAt": "2026-12-20T12:57:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/f415b284-fc74-11f1-a30e-ab1e6e8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.40.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-ld",
+            "reportedAt": "2026-12-20T12:16:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/3f52eca4-fc6f-11f1-940e-5cee6d8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.40.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux",
+            "reportedAt": "2026-12-20T09:42:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/ad041cf2-fc59-11f1-8875-f20c6e8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.38.5",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-ld",
+            "reportedAt": "2026-12-20T08:21:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/5163aca6-fc4e-11f1-a754-4b146e8775ea",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.42.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-20T03:26:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/2e4f2c28-fc25-11f1-ad51-fb285924c608",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.38.5",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-20T02:59:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/596241ba-fc21-11f1-b7db-d7f7be34688d",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.38.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-20T02:54:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/b8c0b2f0-fc20-11f1-8b69-e6f3d34af421",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.45.6",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd",
+            "reportedAt": "2026-12-20T02:14:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/108d68ee-fc1b-11f1-a4be-c38fe7565522",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.28.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-20T01:48:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/77745738-fc17-11f1-93b9-f40fbeb97a69",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.42.2",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T01:28:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/a2a2567e-fc14-11f1-af55-83c12d1152bd",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.42.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T01:28:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/a8291b78-fc14-11f1-820c-8a4269d926a3",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-64int-ld",
+            "reportedAt": "2026-12-20T01:27:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/8142f1fa-fc14-11f1-81ac-adfce5ec4e68",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux",
+            "reportedAt": "2026-12-20T01:27:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/8d992546-fc14-11f1-a5ca-c83d28ee7ac7",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.40.5",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T01:26:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/5417b1b6-fc14-11f1-ac57-e150846bcf97",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.44.0",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T01:26:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/59474a84-fc14-11f1-9d59-9a97a8063565",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-64int",
+            "reportedAt": "2026-12-20T01:19:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/78bdab48-fc13-11f1-927a-e111e8c13978",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.20.2",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T01:07:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/b9247808-fc11-11f1-807a-80ecffa53748",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-64int-quadmath",
+            "reportedAt": "2026-12-20T01:06:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/8ca6125a-fc11-11f1-91a4-c8c5e6deb678",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-ld",
+            "reportedAt": "2026-12-20T01:06:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/980ea1de-fc11-11f1-a9bb-d738e1c716b2",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.36.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-20T01:05:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/6d05cd8c-fc11-11f1-a5e9-fdbe6e581cb7",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-quadmath",
+            "reportedAt": "2026-12-20T01:04:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/59867bbc-fc11-11f1-aa43-bffe443ada78",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.24.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-20T01:02:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/018a477c-fc11-11f1-84e5-2a13d24af421",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.34.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-thread-multi-64",
+            "reportedAt": "2026-12-20T01:02:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/047482ae-fc11-11f1-a9fb-e675e7dfe393",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.42.3",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "netbsd",
+            "architecture": "amd64-netbsd-thread-multi",
+            "reportedAt": "2026-12-20T01:02:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/1388a356-fc11-11f1-9d44-c06e2a93a44f",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          },
+          {
+            "version": "5.22.4",
+            "distributionVersion": "3.03",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-20T00:59:00Z",
+            "checkedAt": "2026-12-28T23:14:34.874Z",
+            "source": "https://www.cpantesters.org/cpan/report/9ae13882-fc10-11f1-8376-6adfd14af421",
+            "observationId": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0"
+          }
+        ],
+        "checkedAt": "2026-12-28T23:14:18.998Z",
+        "declaredRequirement": "5.014",
+        "testSummary": {
+          "total": 145,
+          "counts": {
+            "pass": 144,
+            "fail": 0,
+            "na": 1,
+            "unknown": 0
+          },
+          "since": "2026-09-29T23:14:11.827Z",
+          "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests"
+        }
+      },
+      "release": {
+        "date": "2026-12-19",
+        "source": "https://metacpan.org/release/SHINGO/JQ-Lite-3.03",
+        "checkedAt": "2026-12-28T23:14:18.998Z",
+        "observationId": "0e3a25a563d2f9ac5bdcfda0a6e7faaddd93122fda9c3fab8b9a8044a05e3e76"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-12-28",
+        "source": "https://github.com/kawamurashingo/JQ-Lite/commit/7e9b663a468c2f5c8af5c5586c324bb761085c87",
+        "repository": "https://github.com/kawamurashingo/JQ-Lite",
+        "checkedAt": "2026-12-28T23:14:28.842Z",
+        "observationId": "12a80038ed94bc4fe5a87444e7b519353d8c9d42656fb7ff5da85d6feca06372"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "3.03",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
+        "refreshStatus": "observed",
+        "known": [
+          {
+            "id": "CPANSA-JQ-Lite-2026-78497",
+            "cve": "CVE-2026-78497",
+            "cves": [
+              "CVE-2026-78497"
+            ],
+            "affected": "\u003c2.51",
+            "fixed": ">=2.51",
+            "matches": false
+          }
+        ],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
+        "observationId": "5b498184f56b44c16bdc765f9e54e9e3a0912f8d4e4372aa93a4ad2eec21f3b6",
+        "database": {
+          "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
+          "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "updatedAt": "2026-12-27T10:41:59.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json"
+        },
+        "recordPresent": true
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-05T22:45:36Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "5b498184f56b44c16bdc765f9e54e9e3a0912f8d4e4372aa93a4ad2eec21f3b6",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/5b498184f56b44c16bdc765f9e54e9e3a0912f8d4e4372aa93a4ad2eec21f3b6.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "0e3a25a563d2f9ac5bdcfda0a6e7faaddd93122fda9c3fab8b9a8044a05e3e76",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:18.998Z",
+          "source": "https://fastapi.metacpan.org/v1/release/SHINGO/JQ-Lite-3.03",
+          "preservedRecord": "api/v1/catalogue/observations/0e3a25a563d2f9ac5bdcfda0a6e7faaddd93122fda9c3fab8b9a8044a05e3e76.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "12a80038ed94bc4fe5a87444e7b519353d8c9d42656fb7ff5da85d6feca06372",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:28.842Z",
+          "source": "https://api.github.com/repos/kawamurashingo/JQ-Lite",
+          "preservedRecord": "api/v1/catalogue/observations/12a80038ed94bc4fe5a87444e7b519353d8c9d42656fb7ff5da85d6feca06372.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:34.874Z",
+          "source": "https://api.cpantesters.org/v3/summary/JQ-Lite/3.03?since=2026-09-29T23%3A14%3A11.827Z",
+          "preservedRecord": "api/v1/catalogue/observations/52c940a4484c64b802591b8c57f0d651ab72313dacfe71b8bec109d6347f1eb0.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        }
+      },
+      "editorialConflict": "CPAN Discovery project owner is also the module author (PAUSE SHINGO)."
+    },
+    {
+      "id": "HTTP::API::Core",
+      "aliases": [],
+      "distribution": "HTTP-API-Core",
+      "version": "1.20",
+      "purpose": "http",
+      "keywords": "REST API client JSON HTTP pagination retry rate limit authentication Web API ページネーション 再試行 認証",
+      "perl": {
+        "minimum": "5.8.8",
+        "basis": "metadata",
+        "source": "https://fastapi.metacpan.org/v1/release/SHINGO/HTTP-API-Core-1.20",
+        "tested": [
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-64int",
+            "reportedAt": "2026-12-28T21:42:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/9aa558b4-0307-11f2-9b51-c11ddec4155a",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux",
+            "reportedAt": "2026-12-28T21:40:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/43aab7fc-0307-11f2-a1ff-db821f7279e0",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.18.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-64",
+            "reportedAt": "2026-12-28T20:54:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/d6b276fe-0300-11f2-a3bc-a055f9c4ba34",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.10.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-28T20:20:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/0f8dc078-02fc-11f2-9b6f-f7f2e7cd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.12.5",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-28T20:20:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/1305b792-02fc-11f2-9797-03f4e7cd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-ld",
+            "reportedAt": "2026-12-28T14:29:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/21cbd06c-02cb-11f2-a3bc-a055f9c4ba34",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.22.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-28T11:48:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/8ab95048-02b4-11f2-a3bc-a055f9c4ba34",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.42.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "netbsd",
+            "architecture": "amd64-netbsd-thread-multi",
+            "reportedAt": "2026-12-28T07:01:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/89598d9e-028c-11f2-9ce0-8522cfadcf2a",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.42.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-28T04:59:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/6cae0eb0-027b-11f2-9197-ffcd34faefb9",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.36.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "amd64-openbsd",
+            "reportedAt": "2026-12-28T04:11:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/caab0f88-0274-11f2-9500-cc5a020499f4",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.14.4",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd",
+            "reportedAt": "2026-12-28T01:19:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/abb65d5c-025c-11f2-976f-e86591b13c53",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.38.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-28T01:07:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/0e648156-025b-11f2-be8a-3f55e6cd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.5",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-28T00:41:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/6bc3bec4-0257-11f2-9a25-a7660965adf0",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.42.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-28T00:39:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/29d1590e-0257-11f2-a5ee-b672b028198c",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-ld",
+            "reportedAt": "2026-12-28T00:36:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/c53c95bc-0256-11f2-ad10-9a68e4cd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.28.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-28T00:28:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/9840e17c-0255-11f2-b6e4-b98c346b3201",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.42.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-28T00:21:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/9c0e397c-0254-11f2-938f-8b172a0082d6",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.38.5",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "openbsd",
+            "architecture": "OpenBSD.amd64-openbsd",
+            "reportedAt": "2026-12-28T00:19:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/5e23c3f2-0254-11f2-b504-a550bd9d0bea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.26.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-28T00:15:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/d86447f0-0253-11f2-8b63-c4aa75d49e13",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-64int-quadmath",
+            "reportedAt": "2026-12-27T23:36:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/4d9fc81a-024e-11f2-b2dd-ecbf45a13f95",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-quadmath",
+            "reportedAt": "2026-12-27T23:35:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/2ff6f6c6-024e-11f2-b0f3-e3a7d770c690",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-quadmath",
+            "reportedAt": "2026-12-27T23:29:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/691fe8c8-024d-11f2-b417-adc8dfcd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.24.4",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-27T23:22:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/7477b4d6-024c-11f2-ac3e-9cd6decd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.34.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-thread-multi-64",
+            "reportedAt": "2026-12-27T23:18:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/ce42b2fa-024b-11f2-b9d9-c5ad6f5236bd",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.16.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd",
+            "reportedAt": "2026-12-27T22:17:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/56c47068-0243-11f2-a710-b9b2e37b70e0",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.36.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-27T22:15:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/f7fdb134-0242-11f2-9852-a056e58474ff",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.18.4",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-27T21:59:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/d9e0cdb4-0240-11f2-9816-0819d7cd162d",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-ld",
+            "reportedAt": "2026-12-27T21:42:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/7c257366-023e-11f2-86cd-d48a88e5bc0c",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.22.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-27T21:25:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/0ae17b3e-023c-11f2-a3bc-a055f9c4ba34",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.18.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "solaris",
+            "architecture": "i86pc-solaris-thread-multi-64",
+            "reportedAt": "2026-12-27T21:06:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/5b59ae4a-0239-11f2-a3bc-a055f9c4ba34",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "i686-linux-64int-ld",
+            "reportedAt": "2026-12-27T20:40:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/c019ea42-0235-11f2-9929-af3eb80f1962",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.45.7",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd",
+            "reportedAt": "2026-12-27T20:28:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/105e634a-0234-11f2-b076-eca4fea9802f",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-27T18:08:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/8fc58cda-0220-11f2-a3bc-a055f9c4ba34",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.42.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-thread-multi",
+            "reportedAt": "2026-12-27T02:40:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/e9889f32-019e-11f2-8c2f-9a4f6e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.20.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T23:17:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/7fba38ac-0182-11f2-a333-a896566fdb54",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.24.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-26T23:16:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/665e01f4-0182-11f2-b9c5-8bf653c53094",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.28.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T23:15:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/3e3fc284-0182-11f2-9f45-c04156329e24",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-ld",
+            "reportedAt": "2026-12-26T23:14:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/1bf38cd8-0182-11f2-a935-af4f8835324f",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-ld",
+            "reportedAt": "2026-12-26T23:13:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/081e66f6-0182-11f2-8625-f615c983319f",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-ld",
+            "reportedAt": "2026-12-26T23:13:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/ec71d42e-0181-11f2-9ca1-c26f2de0e3fe",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.34.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi-ld",
+            "reportedAt": "2026-12-26T23:12:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/c36afeca-0181-11f2-ac60-afdfc3b5948e",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.36.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-thread-multi",
+            "reportedAt": "2026-12-26T23:12:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/d5af9050-0181-11f2-8bb5-daffd77931c2",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-ld",
+            "reportedAt": "2026-12-26T23:11:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/a25d09ee-0181-11f2-a565-9d11e5610f71",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-multi-ld",
+            "reportedAt": "2026-12-26T23:10:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/93a278da-0181-11f2-bec9-df97d2ab8cfe",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.44.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T23:09:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/5817d6c0-0181-11f2-a66d-d7aafb3c030e",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-ld",
+            "reportedAt": "2026-12-26T23:09:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/6d4f6a44-0181-11f2-a2eb-c5dc57c95527",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.4",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-ld",
+            "reportedAt": "2026-12-26T20:22:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/0f17575a-016a-11f2-b26b-c13e6e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.38.5",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-ld",
+            "reportedAt": "2026-12-26T19:55:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/4c6be43a-0166-11f2-a52f-3d0d6e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.32.1",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T19:16:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/e993dd7c-0160-11f2-9502-92a98ba8f8d1",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.30.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-ld",
+            "reportedAt": "2026-12-26T18:32:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/a9e6e030-015a-11f2-8a4c-70216e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.44.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "freebsd",
+            "architecture": "amd64-freebsd-ld",
+            "reportedAt": "2026-12-26T18:06:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/23de136c-0157-11f2-9b78-e5f86d8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.24.4",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux",
+            "reportedAt": "2026-12-26T14:46:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/117ed010-013b-11f2-81f3-00dc6d8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.42.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "MSWin32",
+            "architecture": "MSWin32-x64-multi-thread",
+            "reportedAt": "2026-12-26T13:04:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/5a952719-8ce7-1014-b67c-af7adaf8771c",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.36.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux",
+            "reportedAt": "2026-12-26T11:28:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/6bc48d6a-011f-11f2-8515-07f26d8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux",
+            "reportedAt": "2026-12-26T09:31:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/323546f8-010f-11f2-b338-1d2f6e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.38.2",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "aarch64-linux-gnu-thread-multi",
+            "reportedAt": "2026-12-26T08:38:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/ad5b208a-0107-11f2-90c3-1df76d8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.34.0",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux-gnu-thread-multi",
+            "reportedAt": "2026-12-26T07:10:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/6dbb35de-00fb-11f2-9a12-33176e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.20.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T06:33:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/4819e60e-00f6-11f2-afca-15026e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.40.3",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T06:26:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/4b9c859e-00f5-11f2-9e51-77206e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          },
+          {
+            "version": "5.38.5",
+            "distributionVersion": "1.20",
+            "grade": "pass",
+            "os": "linux",
+            "architecture": "x86_64-linux",
+            "reportedAt": "2026-12-26T06:20:00Z",
+            "checkedAt": "2026-12-28T23:14:49.066Z",
+            "source": "https://www.cpantesters.org/cpan/report/8379485e-00f4-11f2-934b-3a506e8775ea",
+            "observationId": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+          }
+        ],
+        "checkedAt": "2026-12-28T23:14:37.357Z",
+        "declaredRequirement": "5.008008",
+        "testSummary": {
+          "total": 115,
+          "counts": {
+            "pass": 115,
+            "fail": 0,
+            "na": 0,
+            "unknown": 0
+          },
+          "since": "2026-09-29T23:14:11.827Z",
+          "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests"
+        }
+      },
+      "release": {
+        "date": "2026-12-26",
+        "source": "https://metacpan.org/release/SHINGO/HTTP-API-Core-1.20",
+        "checkedAt": "2026-12-28T23:14:37.357Z",
+        "observationId": "bb3df4210ca4d189dd5bd98bb5fbf2a59a046cb26b460bce7a4373f5b2c6aff3"
+      },
+      "maintenance": {
+        "archived": false,
+        "commitDate": "2026-12-26",
+        "source": "https://github.com/kawamurashingo/HTTP-API-Core/commit/1389cc36a94f83d70d23192e98fdde1164e238f5",
+        "repository": "https://github.com/kawamurashingo/HTTP-API-Core",
+        "checkedAt": "2026-12-28T23:14:44.778Z",
+        "observationId": "6d8f6c2f67fb5a9c7f377cd6416e55019f1cef951d6569d847d8612706e8a8f5"
+      },
+      "security": {
+        "status": "reviewed",
+        "version": "1.20",
+        "checkedAt": "2026-12-28T23:14:16.201Z",
+        "refreshStatus": "observed",
+        "known": [],
+        "affected": [],
+        "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
+        "observationId": "bb2ef72712625731958fc4770373851a59fd0a2115b1804a3e9d8ced852e365f",
+        "database": {
+          "commit": "f2add28bb91079ab9ada0e2ab52bf4e2cea0279a",
+          "generatedFromCommit": "90fdf3eb46910a3a21f963ad954c50c3fc88d4ca",
+          "updatedAt": "2026-12-27T10:41:59.000Z",
+          "url": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json"
+        },
+        "recordPresent": false
+      },
+      "adoption": {
+        "dependents": null,
+        "source": null,
+        "scope": "distribution",
+        "core": null,
+        "caseStudies": [],
+        "checkedAt": "2026-12-05T22:45:36Z"
+      },
+      "provenance": {
+        "security": {
+          "id": "bb2ef72712625731958fc4770373851a59fd0a2115b1804a3e9d8ced852e365f",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:16.201Z",
+          "source": "https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/f2add28bb91079ab9ada0e2ab52bf4e2cea0279a/cpan-security-advisory.json",
+          "preservedRecord": "api/v1/catalogue/observations/bb2ef72712625731958fc4770373851a59fd0a2115b1804a3e9d8ced852e365f.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "release": {
+          "id": "bb3df4210ca4d189dd5bd98bb5fbf2a59a046cb26b460bce7a4373f5b2c6aff3",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:37.357Z",
+          "source": "https://fastapi.metacpan.org/v1/release/SHINGO/HTTP-API-Core-1.20",
+          "preservedRecord": "api/v1/catalogue/observations/bb3df4210ca4d189dd5bd98bb5fbf2a59a046cb26b460bce7a4373f5b2c6aff3.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "repository": {
+          "id": "6d8f6c2f67fb5a9c7f377cd6416e55019f1cef951d6569d847d8612706e8a8f5",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:44.778Z",
+          "source": "https://api.github.com/repos/kawamurashingo/HTTP-API-Core",
+          "preservedRecord": "api/v1/catalogue/observations/6d8f6c2f67fb5a9c7f377cd6416e55019f1cef951d6569d847d8612706e8a8f5.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        },
+        "tests": {
+          "id": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1",
+          "status": "observed",
+          "retrievedAt": "2026-12-28T23:14:49.066Z",
+          "source": "https://api.cpantesters.org/v3/summary/HTTP-API-Core/1.20?since=2026-09-29T23%3A14%3A11.827Z",
+          "preservedRecord": "api/v1/catalogue/observations/f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1.json",
+          "scope": "selected factual records; original response SHA-256 retained for re-fetch verification",
+          "error": null
+        }
+      },
+      "editorialConflict": "CPAN Discovery project owner is also the module author (PAUSE SHINGO)."
     }
   ]
 };

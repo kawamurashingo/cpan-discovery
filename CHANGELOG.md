@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — Add owner-authored modules with disclosure
+
+- Add JQ::Lite 3.03 and HTTP::API::Core 1.20, bilingual, 20 → 22. Both are maintained by project owner SHINGO; ordinary assessment criteria apply without preferential treatment.
+- Pin CPANSA and check all 22 listed releases. JQ::Lite historical CVE-2026-78497 is fixed from 2.51; listed 3.03 is outside the recorded affected range. No matching advisory for HTTP-API-Core 1.20.
+- Exact-release test reports: JQ-Lite 144 PASS, 0 FAIL, 1 NA; HTTP-API-Core 115 PASS, 0 FAIL. Examples executed on Linux Perl 5.40.1 against the exact CPAN archive versions; HTTP example used an in-process mock transport.
+- 日英2件を追加。自己プロジェクトであることを明示し、評価基準やOpen Stewardの対象除外は変更しない。
+
 ## 2026-12-29 — Five file and Unicode candidates; refreshed evidence (#30, #33)
 
 - Add bilingual File::Slurper, File::Temp, File::Path, Encode and Unicode::Normalize cards (15 → 20). File::Find and File::Copy are deferred because MetaCPAN identifies their distribution as Perl itself.
