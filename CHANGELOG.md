@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-28 — Selection evidence and weekly goals (#33)
+
+- Defined seven measures in ROADMAP.md and aligned the weekly discovery target in EDITORIAL.md.
+- Published [bilingual progress](https://cpan-rescue.com/discovery/?lang=en#goals-en) and [card execution records](https://cpan-rescue.com/discovery/api/v1/discovery-checks.json) in the integrated Sites wrapper. Six examples matched expected output on Linux with Perl 5.40.1. All six used module versions different from the catalogue.
+- 公開サイトで7指標と実行記録の追跡を開始。掲載版との一致と、別の版での実行を区別します。
+
 ## Unreleased — search evidence download
 
 - Refocused the English and Japanese introduction and roadmap on evidence for module selection.
