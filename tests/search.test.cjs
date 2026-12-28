@@ -2,10 +2,11 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const engine = require('../app.js');
 const catalog = require('../catalog.js');
-const now = Date.parse('2026-12-06T23:59:59Z');
-// Preserve the historical three-candidate regression fixture at its original observation date.
+// Evaluate the original entry set after its latest preserved evidence capture.
+// A future observation must not be considered valid at an earlier fixture date.
 const originalIds = ['Data::Printer', 'Text::CSV_PP', 'HTTP::Tiny'];
 const original = catalog.modules.filter(entry => originalIds.includes(entry.id));
+const now = Math.max(...original.flatMap(entry => Object.values(entry.provenance).map(p => Date.parse(p.retrievedAt))));
 const find = patch => engine.search(original, patch, catalog, now).map(entry => entry.id);
 
 test('module spelling, Japanese use cases and CVE identifiers are searchable', () => {
