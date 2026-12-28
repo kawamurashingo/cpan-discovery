@@ -85,6 +85,6 @@ Perl filters distinguish declared minimums from sourced test records for a Perl 
 
 ## Maintenance
 
-Research daily (06:00 JST); update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
+Research twice daily (06:00 and 18:00 JST); update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
 
 The source license is not yet selected; confirm licensing before accepting external contributions.
