@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — Five file and Unicode candidates; refreshed evidence (#30, #33)
+
+- Add bilingual File::Slurper, File::Temp, File::Path, Encode and Unicode::Normalize cards (15 → 20). File::Find and File::Copy are deferred because MetaCPAN identifies their distribution as Perl itself.
+- Refresh all 20 listed distributions against a pinned CPANSA snapshot and exact-release CPAN Testers summaries. Preserve failed captures and prior observations. File::Temp matches CVE-2011-4116; no fixed upstream release is confirmed.
+- 5 new examples ran in an isolated Linux/Perl 5.40.1 environment; File::Slurper matched the listed version, the other four used bundled versions. See the dated review.
+- 日英5件を追加し、全20件の脆弱性を照合。テスト報告17件、取得内容の検証不能3件。File::Tempの既知の該当と未確認の修正版を明記。
+
 ## 2026-12-28 — Selection evidence and weekly goals (#33)
 
 - Defined seven measures in ROADMAP.md and aligned the weekly discovery target in EDITORIAL.md.
