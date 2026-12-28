@@ -4,6 +4,28 @@
 
 優先するのは、特定の版について「何が確認できたか」「何が分からないか」「どこで再確認できるか」に答えること。作者自身の作品にも同じ基準を適用する。古い環境での成功例も残し、今の版に当てはまるかを区別する。
 
+## 人とAIが同じ根拠を確かめられる選定基盤 / Evidence for people and AI
+
+AIを使って、人間がAIに依存しすぎずにソフトウェアを選び、使い、保守できる基盤を作る。AIの提案を検証する人が、対象のPerl・OS・依存関係、実行例、版ごとの履歴と一次資料を自分で確認できるようにする。コードと証拠を手元に保存し、外部サービスが使えない環境でも判断できるようにする。
+
+Use AI to help people remain independent of it. A developer should be able to verify an AI suggestion, compare environments and alternatives, run an example, and keep the evidence offline. Tools should consume the same dated, version-specific observations a reader can inspect.
+
+[目標と進捗](https://cpan-rescue.com/discovery/?lang=ja#goals-ja) · [Live progress](https://cpan-rescue.com/discovery/?lang=en#goals-en) · [Weekly tracker #33](https://github.com/kawamurashingo/cpan-discovery/issues/33)
+
+| 指標 / Measure | 初期目標 / Target | Count only |
+| --- | --- | --- |
+| 掲載 / Catalogue | 100 | Unique published module names, separate from recipes (#30) |
+| 掲載例の実行 / Example checks | 100% | Current card snippet with matching source hash and verified output on a recorded environment. Also report exact listed module versions separately. |
+| テスト取得 / Test coverage | ≥95% | Listed distribution versions with a nonempty CPAN Testers result retrieved within 90 days, including failures |
+| 脆弱性照合 / Advisory coverage | 100% | Version-specific CPANSA checks with both check and database within 30 days, including affected releases. Unknown and expired checks do not count. |
+| OSの広がり / OS breadth | ≥10 | Distinct normalized OS families with a sourced PASS in the above test sample across the catalogue. Exclude ambiguous labels. |
+| 今週の発見 / Weekly discoveries | 5 per week | Unique, newly published, sourced write-ups with examples. Count translations once, Monday–Sunday JST. |
+| APIの外部利用 / External integrations | 10 | Independent projects with public evidence of API use. Exclude self-use and raw hits (#11). |
+
+毎週日曜に未取得の根拠を再調査し、既存の誤りや脆弱性情報を優先して訂正する。具体的な用途、動く例、注意点を添えて新しい発見を紹介する。件数を満たすために根拠の薄い候補を掲載しない。前週差、分母、確認日、未確認項目と次の対応を報告する。
+
+Every Sunday, refresh missing evidence, review advisories and corrections, and select useful discoveries. Publish denominators, dates, gaps, changes since the previous review and the next action. Keep prior observations when a release changes (#17). Missing evidence is not a failure. These are coverage goals, not quality scores or security guarantees.
+
 ## Development priorities
 
 1. **P0 — Share evidence.** Keep the same version, sources, observation dates and gaps in the bilingual UI and downloadable search results. Check that no private query text is exported.
