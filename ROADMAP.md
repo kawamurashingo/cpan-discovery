@@ -14,7 +14,7 @@ Use AI to help people remain independent of it. A developer should be able to ve
 
 | 指標 / Measure | 初期目標 / Target | Count only |
 | --- | --- | --- |
-| 掲載 / Catalogue | 100 | Unique published module names, separate from recipes (#30) |
+| 掲載 / Catalogue | 1,000 | Unique published module names, separate from recipes (#30) |
 | 掲載例の実行 / Example checks | 100% | Current card snippet with matching source hash and verified output on a recorded environment. Also report exact listed module versions separately. |
 | テスト取得 / Test coverage | ≥95% | Listed distribution versions with a nonempty CPAN Testers result retrieved within 90 days, including failures |
 | 脆弱性照合 / Advisory coverage | 100% | Version-specific CPANSA checks with both check and database within 30 days, including affected releases. Unknown and expired checks do not count. |
@@ -22,9 +22,9 @@ Use AI to help people remain independent of it. A developer should be able to ve
 | 今週の発見 / Weekly discoveries | 140 per week | Unique, newly published, sourced write-ups with examples. Count translations once, Monday–Sunday JST. |
 | APIの外部利用 / External integrations | 10 | Independent projects with public evidence of API use. Exclude self-use and raw hits (#11). |
 
-2026年12月29日から毎日0時・6時・12時・18時（日本時間）に調査を開始する。1回5件を目安に、2026年12月30日に50件、2027年1月2日に100件を目指す。各回で未取得の根拠を再調査し、既存の誤りや脆弱性情報を優先して訂正する。具体的な用途、動く例、注意点を添えて新しい発見を紹介する。件数を満たすために根拠の薄い候補を掲載しない。前週差、分母、確認日、未確認項目と次の対応を報告する。
+2026年12月29日から毎日0時・6時・12時・18時（日本時間）に調査を開始する。1回5件を目安に、50件（2026年12月30日）と100件（2027年1月2日）は途中経過とし、最終掲載目標を1,000件とする。1日20件の純増なら掲載20件から残り980件、約49日が目安。実際の到達時期は検証・公開の結果による。各回で未取得の根拠を再調査し、既存の誤りや脆弱性情報を優先して訂正する。具体的な用途、動く例、注意点を添えて新しい発見を紹介する。件数を満たすために根拠の薄い候補を掲載しない。前週差、分母、確認日、未確認項目と次の対応を報告する。
 
-Starting 29 December 2026, reviews begin every six hours at 00:00, 06:00, 12:00 and 18:00 JST. At five additions per review, the targets are 50 modules by 30 December 2026 and 100 by 2 January 2027. Each time, refresh missing evidence, review advisories and corrections, and select useful discoveries. Publish denominators, dates, gaps, changes since the previous review and the next action. Keep prior observations when a release changes (#17). Missing evidence is not a failure. These are coverage goals, not quality scores or security guarantees.
+Starting 29 December 2026, reviews begin every six hours at 00:00, 06:00, 12:00 and 18:00 JST. At five additions per review, the interim checkpoints are 50 modules by 30 December 2026 and 100 by 2 January 2027; the catalogue target is 1,000 unique modules. At 20 net additions per day, moving from 20 to 1,000 takes about 49 days, subject to verification and publication. Each time, refresh missing evidence, review advisories and corrections, and select useful discoveries. Publish denominators, dates, gaps, changes since the previous review and the next action. Keep prior observations when a release changes (#17). Missing evidence is not a failure. These are coverage goals, not quality scores or security guarantees.
 
 ## Development priorities
 
