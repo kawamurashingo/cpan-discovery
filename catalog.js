@@ -15383,12 +15383,17 @@ const DISCOVERY_CATALOG = {
         "recordPresent": false
       },
       "adoption": {
-        "dependents": null,
-        "source": null,
+        "dependents": 1,
+        "source": "https://metacpan.org/dist/HTTP-API-Core/requires",
         "scope": "distribution",
         "core": null,
-        "caseStudies": [],
-        "checkedAt": "2026-12-05T22:45:36Z"
+        "caseStudies": [
+          {
+            "title": "Cloudflare::API (Cloudflare-API 1.011, ASPEER) — HTTP::API::Core >= 1.08 (runtime requires)",
+            "source": "https://metacpan.org/release/ASPEER/Cloudflare-API-1.011"
+          }
+        ],
+        "checkedAt": "2026-12-28T23:22:27Z"
       },
       "provenance": {
         "security": {
