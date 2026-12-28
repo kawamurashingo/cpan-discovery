@@ -4,6 +4,10 @@ Help people and AI choose Perl modules by checking exact releases, environment-s
 
 人とAIが、対象環境に合うPerlモジュールを根拠付きで選べるようにします。検索結果のJSONには、対象バージョン、出典、確認日時、未確認の項目が含まれます。
 
+**AIを使って、人がAIに依存しすぎずにソフトウェアを選び、保守できる基盤を作る。** 版ごとの動作実績と出典を、人とAIの両方が確認できるようにします。
+
+[目標と進捗](https://cpan-rescue.com/discovery/?lang=ja#goals-ja) · [Goals and progress](https://cpan-rescue.com/discovery/?lang=en#goals-en) · [Seven measures / 7指標](ROADMAP.md) · [Weekly review #33](https://github.com/kawamurashingo/cpan-discovery/issues/33)
+
 ## Goal and issue management
 
 [Global goal and tracked issues](https://github.com/kawamurashingo/cpan-discovery/issues/3) · [Roadmap](ROADMAP.md) · [Contribution guide](CONTRIBUTING.md) · [Registry API](API.md)
