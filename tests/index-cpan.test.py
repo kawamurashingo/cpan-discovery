@@ -1,5 +1,7 @@
 """Offline tests for the PAUSE index inventory helper (Python 3.11+)."""
 import gzip
+import base64
+import hashlib
 import importlib.util
 import json
 import pathlib
@@ -30,9 +32,10 @@ class IndexTest(unittest.TestCase):
             callback(source, out)
 
     def test_aliases_versions_legacy_path_and_determinism(self):
-        rows = ["X::A 0.01 N/NI/NI-S/old/Audio-1.029.tar.gz",
-                "X::B undef N/NI/NI-S/old/Audio-1.029.tar.gz",
-                "X::C v1.0.0 A/AB/ABC/Audio-1.029.tar.gz"]
+        # Fixed gzip bytes avoid platform-dependent compressor headers.
+        data = base64.b64decode(
+            "H4sIAAAAAAACA43KvQrCMBRA4T1PcR/A3Nym4E+2tKIIbRcVXEOTlmBJik1FfHrr7iCc6fAd/OAUkBxNeze9m9C6ZPwwYXolVvngeBnnkBTkrDJT4tfRmuSsgjqGFcgt7F0LkuQaZK6yjSIJx/rC2E0pDYSUQSOa0xI/izhYoWfrI8+Q5A6TeWD//tIC5mBd95ct4bksJNBCF0vlL/cB9tP8fdcAAAA="
+        )
         def verify(source, out):
             summary = INDEX.snapshot(source, out, RETRIEVED)
             self.assertEqual(summary["indexedPackages"], 3)
@@ -45,13 +48,20 @@ class IndexTest(unittest.TestCase):
             package_rows = [json.loads(line) for line in (out / "packages.jsonl").read_text().splitlines()]
             self.assertIsNone(package_rows[1]["packageVersion"])
             self.assertEqual(package_rows[2]["packageVersion"], "v1.0.0")
+            self.assertEqual(summary["packagesSha256"], "fc30e24fc70d49bb2634b7fc469463c3ae8fb95ef84a4995fd9d626f6589a891")
+            self.assertEqual(summary["archivesSha256"], "46f49b0d95c7eaa5876478e4a2665e009003152299bc720c9ce2ffb07f19369f")
             other = out.parent / "second"
             self.assertEqual(summary, INDEX.snapshot(source, other, RETRIEVED))
             for name in ("summary.json", "archives.jsonl", "packages.jsonl"):
-                self.assertEqual((out / name).read_bytes(), (other / name).read_bytes())
+                data = (out / name).read_bytes()
+                self.assertEqual(data, (other / name).read_bytes())
+                self.assertNotIn(b"\r", data)
+                self.assertTrue(data.endswith(b"\n"))
+            self.assertEqual(hashlib.sha256((out / "summary.json").read_bytes()).hexdigest(),
+                             "a6e7d6d097b4d1bedf13b9f7f329cf2e981b800ef02d1bc30025003154bbe733")
             with self.assertRaises(ValueError):
                 INDEX.snapshot(source, out, RETRIEVED)
-        self.run_fixture(fixture(rows), verify)
+        self.run_fixture(data, verify)
 
     def test_reject_incomplete_duplicate_unsafe_and_corrupt(self):
         good = "X 1.0 A/AB/ABC/X-1.0.tar.gz"
