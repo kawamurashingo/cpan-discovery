@@ -1,0 +1,356 @@
+{
+  "schemaVersion": 1,
+  "kind": "published-card-exact-version-checks",
+  "state": "review-only-not-published",
+  "sourceRevision": "5325b98431abb7d4f9ab674f64d8ec4f0cc296b6",
+  "registrySha256": "826a163fe7c067c3b9bf07f79e6211226216575ef4f29ca1435481a1f236dff6",
+  "discoveryChecksSha256": "bf26e699d3ebd93003a1f76648d34ae8431e84e1513657d5b14aa99daa1c0740",
+  "liveHtmlSha256": "3fd09aff2ca5837480fb88ad698f392460ea0f3f9e31f4edba2d3b4a6f81341e",
+  "publishedModuleCount": 35,
+  "publishedArticlesToday": 20,
+  "runs": [
+    {
+      "module": "DBI",
+      "moduleVersion": "1.656",
+      "code": "use DBI;\nmy $dbh = DBI->connect('dbi:SQLite:dbname=:memory:', '', '',\n  { RaiseError => 1, PrintError => 0 });\nmy ($value) = $dbh->selectrow_array('SELECT ?', undef, 42);\nprint \"$value\\n\";\n$dbh->disconnect;",
+      "codeSha256": "0c05de6096dc409d6205928b0a2f42a13aa10cd18c4238dbc3e3eaa708035d9c",
+      "stdout": "42\n",
+      "fixture": "SQLite in-memory database",
+      "exit": 0,
+      "perl": "5.40.1",
+      "os": "linux",
+      "architecture": "x86_64",
+      "checkedAt": "2026-12-29",
+      "loadedRelativePath": "blib/lib/DBI.pm",
+      "dependencyVersions": "1.76",
+      "network": "isolated namespace"
+    },
+    {
+      "module": "DateTime",
+      "moduleVersion": "1.68",
+      "code": "use DateTime;\nmy $dt = DateTime->new(year => 2026, month => 12,\n  day => 25, time_zone => 'UTC');\n$dt->add(days => 1);\nprint $dt->ymd, \"\\n\";",
+      "codeSha256": "f670b2611ad5ffa3170036bc8c8c4323c7146c44dfad04ef4b73f68c5e7c1e6a",
+      "stdout": "2026-12-26\n",
+      "fixture": null,
+      "exit": 0,
+      "perl": "5.40.1",
+      "os": "linux",
+      "architecture": "x86_64",
+      "checkedAt": "2026-12-29",
+      "loadedRelativePath": "blib/lib/DateTime.pm",
+      "dependencyVersions": "1.47 2.65 0.31 0.50",
+      "network": "isolated namespace"
+    },
+    {
+      "module": "HTTP::Tiny",
+      "moduleVersion": "0.096",
+      "code": "use HTTP::Tiny;\nmy $res = HTTP::Tiny->new(verify_SSL => 1)\n  ->get('https://example.com/');\ndie $res->{status} unless $res->{success};",
+      "codeSha256": "9562b5219cf04ff96dd3553f6406d76aa8120ee995ab5fcc6557c0a1546ac31a",
+      "stdout": "",
+      "fixture": null,
+      "exit": 0,
+      "perl": "5.40.1",
+      "os": "linux",
+      "architecture": "x86_64",
+      "checkedAt": "2026-12-29",
+      "loadedRelativePath": "lib/HTTP/Tiny.pm",
+      "dependencyVersions": {
+        "IO::Socket::SSL": "2.089",
+        "Net::SSLeay": "1.94"
+      },
+      "network": "public HTTPS GET to example.com through environment proxy; verify_SSL=1, no bypass. Exact card exited 0, stdout/stderr empty. Does not establish direct path or all TLS environments."
+    }
+  ],
+  "scope": "The exact EN/JA live card code is identical. Exact module versions loaded from official source; DBI and DateTime built, dependencies from local extracted Debian packages or exact DateTime::Locale source. No distribution-wide compatibility/security claim; publication not changed.",
+  "sourceArchives": [
+    {
+      "name": "DateTime-1.68.tar.gz",
+      "sha256": "dddaf4a0def18dce6b301079881a17b4a8c91184ae3fa3dc58723a3005eab9d3"
+    },
+    {
+      "name": "DateTime-Locale-1.47.tar.gz",
+      "sha256": "c0b25e1cdb2825d4469b96c7bbd1d7f20c5fc5fc5ae7f5e2bf6e69e08bfb9ecd"
+    },
+    {
+      "name": "HTTP-Tiny-0.096.tar.gz",
+      "sha256": "1df1a8caecbf97a2cbe002a655e0fe21d4cd5bbee9e40656a3a602423f98eaef"
+    },
+    {
+      "name": "DBI-1.656.tgz",
+      "sha256": "ab5f2b9aef00951ed4598723d6131a00b03e68193478dd5e5f211015520a6ef0"
+    }
+  ],
+  "debianIndexSha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412",
+  "debianPackages": [
+    {
+      "name": "libnet-ssleay-perl",
+      "archive": "libnet-ssleay-perl_1.94-3_amd64.deb",
+      "version": "1.94-3",
+      "sha256": "fc67b418ec1ed7277902702791c91b3023eb488d7c01029f0cc2acfdfdebd13a"
+    },
+    {
+      "name": "libio-socket-ssl-perl",
+      "archive": "libio-socket-ssl-perl_2.089-1_all.deb",
+      "version": "2.089-1",
+      "sha256": "9fe58e2dd2847896e380f9fb26b5344d62cab21d8390598912e485ceedb30f00"
+    },
+    {
+      "name": "libdatetime-perl",
+      "archive": "libdatetime-perl_1.65-1+b2_amd64.deb",
+      "version": "2:1.65-1+b2",
+      "sha256": "0a4a68ba1d6e72ad059d3723cb42d659f396c4d0a67320da313cf93669890bfc"
+    },
+    {
+      "name": "libtry-tiny-perl",
+      "archive": "libtry-tiny-perl_0.32-1_all.deb",
+      "version": "0.32-1",
+      "sha256": "f160af736fa67df5a5f6ec222d28e6c188b5b87965bd649956a6bea8795c1d3a"
+    },
+    {
+      "name": "libspecio-perl",
+      "archive": "libspecio-perl_0.50-1_all.deb",
+      "version": "0.50-1",
+      "sha256": "9fbed0602d9fb74c9bb83a68821660b01a9d5006b545e40d3ee0b50b0ba1ca26"
+    },
+    {
+      "name": "libxstring-perl",
+      "archive": "libxstring-perl_0.005-2+b4_amd64.deb",
+      "version": "0.005-2+b4",
+      "sha256": "470a2d192972275e5397935e1c586dbe490078656ede91b87a750b3afd143f30"
+    },
+    {
+      "name": "libsub-quote-perl",
+      "archive": "libsub-quote-perl_2.006008-1_all.deb",
+      "version": "2.006008-1",
+      "sha256": "2b8ede3c2db598324eb2bcf3e2ae146dc031a1ca450d337efeabc4a2186fc02c"
+    },
+    {
+      "name": "libscalar-list-utils-perl",
+      "archive": "libscalar-list-utils-perl_1.63-1+b4_amd64.deb",
+      "version": "1:1.63-1+b4",
+      "sha256": "93b7ed975d41e50ba78b2c23799baa11242fc5c50d465c6fab2585184aff3e6f"
+    },
+    {
+      "name": "librole-tiny-perl",
+      "archive": "librole-tiny-perl_2.002004-1_all.deb",
+      "version": "2.002004-1",
+      "sha256": "ba2e4028236ada61e5d59d0a05503dc88301cd276091b8a42dd177598a8ebcc6"
+    },
+    {
+      "name": "libclass-method-modifiers-perl",
+      "archive": "libclass-method-modifiers-perl_2.15-1_all.deb",
+      "version": "2.15-1",
+      "sha256": "e23c4f48b4a89115b24e3a97bb2cd40a5e00e1454741113100eac8b6082f553a"
+    },
+    {
+      "name": "libmro-compat-perl",
+      "archive": "libmro-compat-perl_0.15-2_all.deb",
+      "version": "0.15-2",
+      "sha256": "2cc4f76171dcd33eb71ac3c808f4541f46bf89235ded1d022a854b011671bf5b"
+    },
+    {
+      "name": "libclass-c3-perl",
+      "archive": "libclass-c3-perl_0.35-2_all.deb",
+      "version": "0.35-2",
+      "sha256": "5504859968dde2ec2392115299f9363c8096eb6e950565dbe822a16d0e2c2f3f"
+    },
+    {
+      "name": "libalgorithm-c3-perl",
+      "archive": "libalgorithm-c3-perl_0.11-2_all.deb",
+      "version": "0.11-2",
+      "sha256": "e1a319e126c101ea1ab3f16cc4083aa6719209e231169eb4849a019dd7e46e31"
+    },
+    {
+      "name": "libmodule-runtime-perl",
+      "archive": "libmodule-runtime-perl_0.018-1_all.deb",
+      "version": "0.018-1",
+      "sha256": "e0244fda81ace4f75ef26bef83362742468f229bb0fa4b531b4be583100a5505"
+    },
+    {
+      "name": "libparams-classify-perl",
+      "archive": "libparams-classify-perl_0.015-2+b4_amd64.deb",
+      "version": "0.015-2+b4",
+      "sha256": "81e4cd06ca1d23b5f22778feb90a6de03aa98c6ba66e752c74c290a08dfddbb6"
+    },
+    {
+      "name": "libdevel-callchecker-perl",
+      "archive": "libdevel-callchecker-perl_0.009-2_amd64.deb",
+      "version": "0.009-2",
+      "sha256": "c591d0c927ba6f61b53eed6ae0c976737dd3159a6e2b8ff5618d6c8b7dfea35e"
+    },
+    {
+      "name": "libdynaloader-functions-perl",
+      "archive": "libdynaloader-functions-perl_0.004-2_all.deb",
+      "version": "0.004-2",
+      "sha256": "41a780d15e9c1093c2f9d254f7496eeff8819522a6971182373c3a16cb050bee"
+    },
+    {
+      "name": "libb-hooks-op-check-perl",
+      "archive": "libb-hooks-op-check-perl_0.22-3+b2_amd64.deb",
+      "version": "0.22-3+b2",
+      "sha256": "90cc8931725ef9a0fcfe16df3e55b6397b4cf57d033f2228ebcf9175ada254de"
+    },
+    {
+      "name": "libeval-closure-perl",
+      "archive": "libeval-closure-perl_0.14-3_all.deb",
+      "version": "0.14-3",
+      "sha256": "611c80719fa5a0c253f6f087466b44e24ea585e38e1672551d2c0b8a92b00b1a"
+    },
+    {
+      "name": "libsub-exporter-perl",
+      "archive": "libsub-exporter-perl_0.990-1_all.deb",
+      "version": "0.990-1",
+      "sha256": "66e41e65d5bd922a96b32ccf8e34edd7eed897ee1cf9adc96581db4bd481a134"
+    },
+    {
+      "name": "libsub-install-perl",
+      "archive": "libsub-install-perl_0.929-1_all.deb",
+      "version": "0.929-1",
+      "sha256": "90041a7c0dc1916e1b08c8573fbc8b549acf76bf8573dfb003ebf3d2af04b0ea"
+    },
+    {
+      "name": "libdata-optlist-perl",
+      "archive": "libdata-optlist-perl_0.114-1_all.deb",
+      "version": "0.114-1",
+      "sha256": "cedbb74d891679cde4f10a1ad1e47e99da825ec22f55c8667657d1a80f37eb65"
+    },
+    {
+      "name": "libparams-util-perl",
+      "archive": "libparams-util-perl_1.102-3+b1_amd64.deb",
+      "version": "1.102-3+b1",
+      "sha256": "6a8e5f00b1b390241a78e4ca1ff15f103a92b39862d61ca282b75c442eda5966"
+    },
+    {
+      "name": "libdevel-stacktrace-perl",
+      "archive": "libdevel-stacktrace-perl_2.0500-1_all.deb",
+      "version": "2.0500-1",
+      "sha256": "34f9d4bb6f73e4a7d2af533a04ca1ce7de8dfdab4d9af3d201a8d1c552261607"
+    },
+    {
+      "name": "libclone-perl",
+      "archive": "libclone-perl_0.47-1+b1_amd64.deb",
+      "version": "0.47-1+b1",
+      "sha256": "c1ca65f05a5fb68b04b4fb0c9f1bd1210c80041c98b0ea7848d80be8bc7a72a5"
+    },
+    {
+      "name": "libparams-validationcompiler-perl",
+      "archive": "libparams-validationcompiler-perl_0.31-1_all.deb",
+      "version": "0.31-1",
+      "sha256": "b01b521112716a66b85bde850a60a6724c3cd2750ecaa1be468ef248b2a4da9c"
+    },
+    {
+      "name": "libexception-class-perl",
+      "archive": "libexception-class-perl_1.45-1_all.deb",
+      "version": "1.45-1",
+      "sha256": "2a334645983bfadc0522651c6d86999ebb9b37cf10588ef5b6631c40e045bd1c"
+    },
+    {
+      "name": "libclass-data-inheritable-perl",
+      "archive": "libclass-data-inheritable-perl_0.10-1_all.deb",
+      "version": "0.10-1",
+      "sha256": "363776352e02e2a4423997d1f03a815194bf69c391fb5d460e3327f244d0b635"
+    },
+    {
+      "name": "libnamespace-autoclean-perl",
+      "archive": "libnamespace-autoclean-perl_0.31-1_all.deb",
+      "version": "0.31-1",
+      "sha256": "5b97776d49b87273a8123187ba42f0cdae8f079f0d1e603caf8c5d877849a4c5"
+    },
+    {
+      "name": "libnamespace-clean-perl",
+      "archive": "libnamespace-clean-perl_0.27-2_all.deb",
+      "version": "0.27-2",
+      "sha256": "d2f3cd0d52f5d6b5d11787ef2c13e3b19378140ccde948ebcde9b8d8fc910605"
+    },
+    {
+      "name": "libsub-name-perl",
+      "archive": "libsub-name-perl_0.28-1_amd64.deb",
+      "version": "0.28-1",
+      "sha256": "ed73735c1ea774f42702fb5cdb4dbcd1342a5d9bacbc575be114099c72315be4"
+    },
+    {
+      "name": "libsub-identify-perl",
+      "archive": "libsub-identify-perl_0.14-3+b3_amd64.deb",
+      "version": "0.14-3+b3",
+      "sha256": "8bdcf086e4c78fcd867d0b7f347fcc49fef0beed8f60cb5d5fba9dafb0598e9f"
+    },
+    {
+      "name": "libpackage-stash-perl",
+      "archive": "libpackage-stash-perl_0.40-1_all.deb",
+      "version": "0.40-1",
+      "sha256": "282fe1cf280bb9c74d4c5b1e6eab1e4ce9503e67221cb89b9a9a2fe8d020a110"
+    },
+    {
+      "name": "libmodule-implementation-perl",
+      "archive": "libmodule-implementation-perl_0.09-2_all.deb",
+      "version": "0.09-2",
+      "sha256": "a2e46abd11eb315f2db905358e8dcd477a6078ffbb9a2e124e496b7a182abc5b"
+    },
+    {
+      "name": "libb-hooks-endofscope-perl",
+      "archive": "libb-hooks-endofscope-perl_0.28-2_all.deb",
+      "version": "0.28-2",
+      "sha256": "440aec0a0530404696ee7393ff1ae9af97959e9f957887f0c1795505620f1f6a"
+    },
+    {
+      "name": "libvariable-magic-perl",
+      "archive": "libvariable-magic-perl_0.64-1+b1_amd64.deb",
+      "version": "0.64-1+b1",
+      "sha256": "ce72fca9eb64c914d88e7c3146c38489610b89c3315e41a9f00bee4e1c31d57f"
+    },
+    {
+      "name": "libsub-exporter-progressive-perl",
+      "archive": "libsub-exporter-progressive-perl_0.001013-3_all.deb",
+      "version": "0.001013-3",
+      "sha256": "4a93e349aa066b7d57492fcf6e9e19a5afd8ff02d814733eef2c42297dc9bdb3"
+    },
+    {
+      "name": "libdatetime-timezone-perl",
+      "archive": "libdatetime-timezone-perl_2.65-1+2026f_all.deb",
+      "version": "1:2.65-1+2026f",
+      "sha256": "e9040d4940500f0b58e7993758a8175fef24a8ddafda87f7e89ef9a4316683d4"
+    },
+    {
+      "name": "libclass-singleton-perl",
+      "archive": "libclass-singleton-perl_1.6-2_all.deb",
+      "version": "1.6-2",
+      "sha256": "e46b5e21b578acdf7772fe1d03e6b8875ccc4b0bdd32c2e92249a7aaae940bbc"
+    },
+    {
+      "name": "libdatetime-locale-perl",
+      "archive": "libdatetime-locale-perl_1.41-1_all.deb",
+      "version": "1:1.41-1",
+      "sha256": "b16aa1079cc2b43b3d225bb914a3a3a406c906d2d1ba46569def11e453e09b4d"
+    },
+    {
+      "name": "libfile-sharedir-perl",
+      "archive": "libfile-sharedir-perl_1.118-3_all.deb",
+      "version": "1.118-3",
+      "sha256": "7e5b817dcf3f178eddf341c1a7ccdc143ff325691d25661248f67f6430cd53e5"
+    },
+    {
+      "name": "libclass-inspector-perl",
+      "archive": "libclass-inspector-perl_1.36-3_all.deb",
+      "version": "1.36-3",
+      "sha256": "d924d590afec9dc090f688384901de638453862594b11085735ea01658ee8338"
+    },
+    {
+      "name": "libdbd-sqlite3-perl",
+      "archive": "libdbd-sqlite3-perl_1.76-1_amd64.deb",
+      "version": "1.76-1",
+      "sha256": "344caa03a2ffa0328e1cd8c2ccf0e2e611d106e6c75b1a44c524a60a89fe89fb"
+    },
+    {
+      "name": "libdbi-perl",
+      "archive": "libdbi-perl_1.656-1~deb13u1_amd64.deb",
+      "version": "1.656-1~deb13u1",
+      "sha256": "2a0d15ff683fc84084ff57c95cedb531ac6010171806e438a3b5504bf9b7c7ee"
+    },
+    {
+      "name": "libfile-sharedir-install-perl",
+      "archive": "libfile-sharedir-install-perl_0.14-2_all.deb",
+      "version": "0.14-2",
+      "sha256": "70213a7a89dd9518b97c30256400ec988f5f040a98cf4a656204aec9cbac0513"
+    }
+  ]
+}
