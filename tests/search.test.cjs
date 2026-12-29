@@ -115,3 +115,22 @@ test('published evidence is dated, version-scoped and links to primary sources',
   }
   assert.notEqual(http.adoption.core.version, http.version, 'bundled and current CPAN versions must stay distinct');
 });
+
+test('declared downstream requirements are not production case studies', () => {
+  const entry = catalog.modules.find(m => m.id === 'HTTP::API::Core');
+  const edge = entry.adoption.dependencyEvidence[0];
+  assert.equal(entry.adoption.dependents, 1);
+  assert.equal(entry.adoption.caseStudies.length, 0);
+  assert.deepEqual([edge.distribution, edge.distributionVersion, edge.module,
+    edge.phase, edge.relationship, edge.requirement],
+    ['Cloudflare-API', '1.011', 'HTTP::API::Core', 'runtime', 'requires', '1.08']);
+  assert.equal(edge.source, 'https://metacpan.org/release/ASPEER/Cloudflare-API-1.011');
+  assert.match(edge.metadataSha256, /^[a-f0-9]{64}$/);
+  for (const lang of ['en', 'ja']) {
+    assert.equal(engine.search(catalog.modules, { q: entry.id, lang }, catalog, now)[0].id, entry.id);
+    assert.equal(engine.search([entry], { q: entry.id, lang, adoption: 'case-study' }, catalog, now).length, 0);
+    assert.equal(engine.search([entry], { q: entry.id, lang, adoption: 'unknown' }, catalog, now).length, 0);
+  }
+  const exported = engine.evidenceSnapshot([entry], catalog, now, 'https://cpan-rescue.com/discovery/');
+  assert.deepEqual(exported.modules[0].adoption.dependencyEvidence, [edge]);
+});
