@@ -1,0 +1,586 @@
+{
+  "dateJST": "2026-12-29",
+  "scope": "Two batches (5 + 8). No owner projects. Direct runtime requires from release metadata only, including perl where declared. No transitive audit or CPAN endorsement. First five examples from #44 at 0d7585eb71113f232f94cd4323b2b0435c9f3194, remaining eight on Linux Perl 5.40.1, clean environment with sockets blocked.",
+  "reviews": [
+    {
+      "module": "Text::CSV_XS",
+      "version": "1.65",
+      "archive": "https://cpan.metacpan.org/authors/id/H/HM/HMBRAND/Text-CSV_XS-1.65.tgz",
+      "sha256": "4f0c16457c87def295a994e9c4ba397a8baafad96cefaf2d61483125f90ff974",
+      "metadata": "https://fastapi.metacpan.org/v1/release/HMBRAND/Text-CSV_XS-1.65",
+      "runtimeRequires": [
+        {
+          "module": "perl",
+          "version": "5.008001"
+        },
+        {
+          "module": "XSLoader",
+          "version": "0"
+        },
+        {
+          "module": "IO::Handle",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "Text::CSV_XS",
+        "moduleVersion": "1.65",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "1d2eaab2e3afafc974fb89a921c885383b115ffdb6440d2ca38468ceb5acfb78",
+        "stdout": "a|b,c\n",
+        "code": "use Text::CSV_XS;\nmy $csv = Text::CSV_XS->new({ binary => 1 });\n$csv->parse('a,\"b,c\"') or die \"invalid CSV\";\nprint join(\"|\", $csv->fields), \"\\n\";",
+        "fixture": "PR #44, Debian 13, isolated network. "
+      }
+    },
+    {
+      "module": "Cpanel::JSON::XS",
+      "version": "4.86",
+      "archive": "https://cpan.metacpan.org/authors/id/R/RU/RURBAN/Cpanel-JSON-XS-4.86.tar.gz",
+      "sha256": "602bc04ec499712e3efabb523cc655bdb71c6801325a56555e91f74c26a9c150",
+      "metadata": "https://fastapi.metacpan.org/v1/release/RURBAN/Cpanel-JSON-XS-4.86",
+      "runtimeRequires": [
+        {
+          "module": "overload",
+          "version": "0"
+        },
+        {
+          "module": "Exporter",
+          "version": "0"
+        },
+        {
+          "module": "Pod::Text",
+          "version": "2.08"
+        },
+        {
+          "module": "warnings",
+          "version": "0"
+        },
+        {
+          "module": "Carp",
+          "version": "0"
+        },
+        {
+          "module": "strict",
+          "version": "0"
+        },
+        {
+          "module": "Encode",
+          "version": "1.9801"
+        },
+        {
+          "module": "XSLoader",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "Cpanel::JSON::XS",
+        "moduleVersion": "4.86",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "bd6b722d649e22834d46e0f99ca987cc249628311223f2aaf6ec8fbb8d9af958",
+        "stdout": "{\"ok\":true}\n",
+        "code": "use Cpanel::JSON::XS qw(decode_json encode_json);\nmy $data = decode_json('{\"ok\":true}');\nprint encode_json($data), \"\\n\";",
+        "fixture": "PR #44, Debian 13, isolated network. "
+      }
+    },
+    {
+      "module": "JSON::MaybeXS",
+      "version": "1.004008",
+      "archive": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/JSON-MaybeXS-1.004008.tar.gz",
+      "sha256": "cd3937afa78831f80a2ad5abab6c51b9e82fca4c31e5856ea208d598db5dc867",
+      "metadata": "https://fastapi.metacpan.org/v1/release/ETHER/JSON-MaybeXS-1.004008",
+      "runtimeRequires": [
+        {
+          "module": "Scalar::Util",
+          "version": "0"
+        },
+        {
+          "module": "JSON::PP",
+          "version": "2.27300"
+        },
+        {
+          "module": "Carp",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "5.006"
+        }
+      ],
+      "example": {
+        "module": "JSON::MaybeXS",
+        "moduleVersion": "1.004008",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "d7e8612144b28e3e503d0afde61724cb8753d4397aa7cd639d4b15b36ebb11b5",
+        "stdout": "{\"ok\":true}\n",
+        "code": "use JSON::MaybeXS qw(decode_json encode_json);\nmy $data = decode_json('{\"ok\":true}');\nprint encode_json($data), \"\\n\";",
+        "fixture": "PR #44, Debian 13, isolated network. Cpanel::JSON::XS 4.86"
+      }
+    },
+    {
+      "module": "YAML::Tiny",
+      "version": "1.78",
+      "archive": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/YAML-Tiny-1.78.tar.gz",
+      "sha256": "b6675c2a8a07bc0e82e3b2626ceb17b55e1329f29802de7a5149dd26ab189eee",
+      "metadata": "https://fastapi.metacpan.org/v1/release/ETHER/YAML-Tiny-1.78",
+      "runtimeRequires": [
+        {
+          "module": "Carp",
+          "version": "0"
+        },
+        {
+          "module": "B",
+          "version": "0"
+        },
+        {
+          "module": "strict",
+          "version": "0"
+        },
+        {
+          "module": "warnings",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "5.008001"
+        },
+        {
+          "module": "Scalar::Util",
+          "version": "0"
+        },
+        {
+          "module": "Fcntl",
+          "version": "0"
+        },
+        {
+          "module": "Exporter",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "YAML::Tiny",
+        "moduleVersion": "1.78",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "dbcd0580cc2e2c7394309a69b3e118e43c930bc2bdd120c72e6f31c79cc9886c",
+        "stdout": "Ada\n",
+        "code": "use YAML::Tiny;\nmy $yaml = YAML::Tiny->read_string(\"name: Ada\\n\");\nprint $yaml->[0]{name}, \"\\n\";",
+        "fixture": "PR #44, Debian 13, isolated network. "
+      }
+    },
+    {
+      "module": "YAML::PP",
+      "version": "v0.43.0",
+      "archive": "https://cpan.metacpan.org/authors/id/T/TI/TINITA/YAML-PP-v0.43.0.tar.gz",
+      "sha256": "f4a2a6d22b32a31e418debcbd04b843ba0997f9dea0fcc1f96b08b2f2ebcb2e7",
+      "metadata": "https://fastapi.metacpan.org/v1/release/TINITA/YAML-PP-v0.43.0",
+      "runtimeRequires": [
+        {
+          "module": "base",
+          "version": "0"
+        },
+        {
+          "module": "B",
+          "version": "0"
+        },
+        {
+          "module": "Carp",
+          "version": "0"
+        },
+        {
+          "module": "Getopt::Long",
+          "version": "0"
+        },
+        {
+          "module": "Tie::Hash",
+          "version": "0"
+        },
+        {
+          "module": "File::Spec",
+          "version": "0"
+        },
+        {
+          "module": "warnings",
+          "version": "0"
+        },
+        {
+          "module": "MIME::Base64",
+          "version": "0"
+        },
+        {
+          "module": "strict",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "v5.8.0"
+        },
+        {
+          "module": "constant",
+          "version": "0"
+        },
+        {
+          "module": "Module::Load",
+          "version": "0"
+        },
+        {
+          "module": "overload",
+          "version": "0"
+        },
+        {
+          "module": "Tie::Array",
+          "version": "0"
+        },
+        {
+          "module": "Encode",
+          "version": "0"
+        },
+        {
+          "module": "Data::Dumper",
+          "version": "0"
+        },
+        {
+          "module": "Scalar::Util",
+          "version": "1.07"
+        },
+        {
+          "module": "Exporter",
+          "version": "0"
+        },
+        {
+          "module": "B::Deparse",
+          "version": "0"
+        },
+        {
+          "module": "File::Basename",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "YAML::PP",
+        "moduleVersion": "v0.43.0",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "13567c7a7475c403ced1ef7dd1b81d57fa063bfb8f9d7eb2ff860114d2a7d678",
+        "stdout": "Ada\n",
+        "code": "use YAML::PP;\nmy $yaml = YAML::PP->new;\nmy $data = $yaml->load_string(\"name: Ada\\n\");\nprint $data->{name}, \"\\n\";",
+        "fixture": "PR #44, Debian 13, isolated network. "
+      }
+    },
+    {
+      "module": "Config::Tiny",
+      "version": "2.30",
+      "archive": "https://cpan.metacpan.org/authors/id/R/RS/RSAVAGE/Config-Tiny-2.30.tgz",
+      "sha256": "b2f7345619b3b8e636dd39ea010731c9dc2bfb8f022bcbd86ae6ad17866e110d",
+      "metadata": "https://fastapi.metacpan.org/v1/release/RSAVAGE/Config-Tiny-2.30",
+      "runtimeRequires": [
+        {
+          "module": "strict",
+          "version": "0"
+        },
+        {
+          "module": "utf8",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "5.008001"
+        },
+        {
+          "module": "File::Spec",
+          "version": "3.30"
+        },
+        {
+          "module": "File::Temp",
+          "version": "0.22"
+        }
+      ],
+      "example": {
+        "module": "Config::Tiny",
+        "moduleVersion": "2.30",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "b5a9dc7710025df801a619afa27d613f5f28d9214b38ee8e53d335a7c0b606fc",
+        "stdout": "8080\n",
+        "fixture": null,
+        "code": "use Config::Tiny;\nmy $cfg = Config::Tiny->read_string(\"[web]\\nport=8080\\n\")\n    or die Config::Tiny->errstr;\nprint $cfg->{web}{port}, \"\\n\";"
+      }
+    },
+    {
+      "module": "Text::Trim",
+      "version": "1.04",
+      "archive": "https://cpan.metacpan.org/authors/id/R/RJ/RJT/Text-Trim-1.04.tar.gz",
+      "sha256": "d5878a9079d33cd1766cf6abc44cd625bd00a0213d2ce8e3143fe6944abaaa11",
+      "metadata": "https://fastapi.metacpan.org/v1/release/RJT/Text-Trim-1.04",
+      "runtimeRequires": [
+        {
+          "module": "perl",
+          "version": "5.006"
+        }
+      ],
+      "example": {
+        "module": "Text::Trim",
+        "moduleVersion": "1.04",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "33128f064892ebb6e5918aae4574086a4abff806e1af119585dbc622debc5133",
+        "stdout": "Ada|Perl\n",
+        "fixture": null,
+        "code": "use Text::Trim qw(trim);\nmy @fields = trim(\" Ada \", \" Perl \");\nprint join(\"|\", @fields), \"\\n\";"
+      }
+    },
+    {
+      "module": "Text::Unidecode",
+      "version": "1.30",
+      "archive": "https://cpan.metacpan.org/authors/id/S/SB/SBURKE/Text-Unidecode-1.30.tar.gz",
+      "sha256": "6c24f14ddc1d20e26161c207b73ca184eed2ef57f08b5fb2ee196e6e2e88b1c6",
+      "metadata": "https://fastapi.metacpan.org/v1/release/SBURKE/Text-Unidecode-1.30",
+      "runtimeRequires": [
+        {
+          "module": "perl",
+          "version": "5.008"
+        }
+      ],
+      "example": {
+        "module": "Text::Unidecode",
+        "moduleVersion": "1.30",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "c2976ca51bdc087d6c9468684aadbcfb21c28a998f44ecaa35ab7f42fe538264",
+        "stdout": "cafe\n",
+        "fixture": null,
+        "code": "use Text::Unidecode;\nprint unidecode(\"caf\\x{e9}\"), \"\\n\";"
+      }
+    },
+    {
+      "module": "String::Util",
+      "version": "1.36",
+      "archive": "https://cpan.metacpan.org/authors/id/B/BA/BAKERSCOT/String-Util-1.36.tar.gz",
+      "sha256": "517b1ab32566fd4d5e8be23d99339ce3bffee2912c5ff29f5dc95870ff4fcb0e",
+      "metadata": "https://fastapi.metacpan.org/v1/release/BAKERSCOT/String-Util-1.36",
+      "runtimeRequires": [
+        {
+          "module": "perl",
+          "version": "5.014"
+        }
+      ],
+      "example": {
+        "module": "String::Util",
+        "moduleVersion": "1.36",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "31da82e10669ab3cc1c0c91178ad89512d731d71f38ea50c41854b38294191b1",
+        "stdout": "hello world\n",
+        "fixture": null,
+        "code": "use String::Util qw(collapse);\nprint collapse(\"  hello   world  \"), \"\\n\";"
+      }
+    },
+    {
+      "module": "File::Which",
+      "version": "1.27",
+      "archive": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-Which-1.27.tar.gz",
+      "sha256": "3201f1a60e3f16484082e6045c896842261fc345de9fb2e620fd2a2c7af3a93a",
+      "metadata": "https://fastapi.metacpan.org/v1/release/PLICEASE/File-Which-1.27",
+      "runtimeRequires": [
+        {
+          "module": "perl",
+          "version": "5.006"
+        },
+        {
+          "module": "base",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "File::Which",
+        "moduleVersion": "1.27",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "5fba889ce621e43bc9424aaaa659764981792c967212e8500546691b0b8b2e69",
+        "stdout": "found\n",
+        "fixture": "PATH=/usr/bin",
+        "code": "use File::Which qw(which);\nprint defined(which(\"perl\")) ? \"found\\n\" : \"missing\\n\";"
+      }
+    },
+    {
+      "module": "Capture::Tiny",
+      "version": "0.50",
+      "archive": "https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Capture-Tiny-0.50.tar.gz",
+      "sha256": "ca6e8d7ce7471c2be54e1009f64c367d7ee233a2894cacf52ebe6f53b04e81e5",
+      "metadata": "https://fastapi.metacpan.org/v1/release/DAGOLDEN/Capture-Tiny-0.50",
+      "runtimeRequires": [
+        {
+          "module": "File::Spec",
+          "version": "0"
+        },
+        {
+          "module": "strict",
+          "version": "0"
+        },
+        {
+          "module": "warnings",
+          "version": "0"
+        },
+        {
+          "module": "IO::Handle",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "5.006"
+        },
+        {
+          "module": "Exporter",
+          "version": "0"
+        },
+        {
+          "module": "Scalar::Util",
+          "version": "0"
+        },
+        {
+          "module": "Carp",
+          "version": "0"
+        },
+        {
+          "module": "File::Temp",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "Capture::Tiny",
+        "moduleVersion": "0.50",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "5ef66d6fd9ab2cc3824ac55ee721f4a0a01d5888b8f53963a7d16276ceab1621",
+        "stdout": "ok\nnote\n",
+        "fixture": null,
+        "code": "use Capture::Tiny qw(capture);\nmy ($out, $err) = capture { print \"ok\\n\"; warn \"note\\n\" };\nprint $out, $err;"
+      }
+    },
+    {
+      "module": "IPC::System::Simple",
+      "version": "1.30",
+      "archive": "https://cpan.metacpan.org/authors/id/J/JK/JKEENAN/IPC-System-Simple-1.30.tar.gz",
+      "sha256": "22e6f5222b505ee513058fdca35ab7a1eab80539b98e5ca4a923a70a8ae9ba9e",
+      "metadata": "https://fastapi.metacpan.org/v1/release/JKEENAN/IPC-System-Simple-1.30",
+      "runtimeRequires": [
+        {
+          "module": "List::Util",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "5.006"
+        },
+        {
+          "module": "Exporter",
+          "version": "0"
+        },
+        {
+          "module": "re",
+          "version": "0"
+        },
+        {
+          "module": "strict",
+          "version": "0"
+        },
+        {
+          "module": "warnings",
+          "version": "0"
+        },
+        {
+          "module": "Scalar::Util",
+          "version": "0"
+        },
+        {
+          "module": "POSIX",
+          "version": "0"
+        },
+        {
+          "module": "Carp",
+          "version": "0"
+        },
+        {
+          "module": "constant",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "IPC::System::Simple",
+        "moduleVersion": "1.30",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "480ba1219ba2b14bbcbc05e228172c6733feaa00985aeb9bc0e06a2bef615d4b",
+        "stdout": "ok\n",
+        "fixture": null,
+        "code": "use IPC::System::Simple qw(capturex);\nprint scalar capturex($^X, \"-e\", 'print \"ok\\n\"');"
+      }
+    },
+    {
+      "module": "Spreadsheet::Read",
+      "version": "0.95",
+      "archive": "https://cpan.metacpan.org/authors/id/H/HM/HMBRAND/Spreadsheet-Read-0.95.tgz",
+      "sha256": "99fe77002189b6b90d9a2d502b9c597ac0beb57b4ad8531a356a5912db72107e",
+      "metadata": "https://fastapi.metacpan.org/v1/release/HMBRAND/Spreadsheet-Read-0.95",
+      "runtimeRequires": [
+        {
+          "module": "Encode",
+          "version": "0"
+        },
+        {
+          "module": "Data::Peek",
+          "version": "0"
+        },
+        {
+          "module": "perl",
+          "version": "5.008001"
+        },
+        {
+          "module": "Exporter",
+          "version": "0"
+        },
+        {
+          "module": "Data::Dumper",
+          "version": "0"
+        },
+        {
+          "module": "File::Temp",
+          "version": "0.22"
+        },
+        {
+          "module": "List::Util",
+          "version": "0"
+        },
+        {
+          "module": "Carp",
+          "version": "0"
+        }
+      ],
+      "example": {
+        "module": "Spreadsheet::Read",
+        "moduleVersion": "0.95",
+        "perl": "5.40.1",
+        "os": "linux",
+        "checkedAt": "2026-12-29",
+        "codeSha256": "3f7a5efb12c2b2778dd9d6c5818de5c94359c0c2c25c6592557f6cdd4513f52a",
+        "stdout": "27,12\n",
+        "fixture": null,
+        "code": "use Spreadsheet::Read qw(cell2cr);\nmy ($col, $row) = cell2cr(\"AA12\");\nprint \"$col,$row\\n\";"
+      }
+    }
+  ]
+}

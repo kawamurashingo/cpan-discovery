@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-29 — Evening catalogue review / 夕方の追加調査 (#30, #33)
+
+- Add 13 bilingual examples (22 → 35) in two reviewed groups. Five CSV/JSON/YAML examples use the verified packet from #44. Eight more cover configuration, text processing, command output and spreadsheet coordinates. See [release sources, declared requirements and exact runs](evidence/discovery-evening-2026-12-29.json).
+- Recheck all 35 listed versions against CPANSA f2add28bb91079ab9ada0e2ab52bf4e2cea0279a, generated December 27. File::Temp 0.2312 remains affected by CVE-2011-4116. No new listed matches. This does not cover dependencies.
+- 31 releases have version-specific test summaries. JSON::PP, List::Util, Text::Diff and YAML::PP lack complete report environments. Repository API access returned 403 for 12 new entries. Text::Unidecode did not declare a repository in the release metadata. Keep those statuses unknown.
+- 日英13件を追加。掲載版で例を実行し、全35件を照合。該当は既存のFile::Tempの1件。テスト報告の環境情報が欠けた4件、上流のアーカイブ状態を確認できなかった新規13件は未確認。依存先全体の監査やCPAN公式認定ではありません。
+
 ## 2026-12-29 — Add owner-authored modules with disclosure
 
 - Add JQ::Lite 3.03 and HTTP::API::Core 1.20, bilingual, 20 → 22. Both are maintained by project owner SHINGO; ordinary assessment criteria apply without preferential treatment.
