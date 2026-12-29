@@ -83,3 +83,25 @@ test('export is deterministic and every JSON record and downloaded script matche
   }
 });
 
+
+test('registry preserves legacy header and exposes additive verified-source coverage', () => {
+  const catalog = require('../catalog.js');
+  const engine = require('../app.js');
+  const registry = buildRegistry({sourceRevision:revision});
+  assert.equal(registry.schemaVersion,'1.0.0');
+  assert.equal(registry.catalogue.checkedAt,catalog.checkedAt);
+  assert.equal(registry.catalogue.displayDate,catalog.displayDate);
+  assert.deepEqual(registry.catalogue.securityDatabase,catalog.securityDatabase);
+  assert.equal(registry.catalogue.legacyHeaderScope,engine.legacyHeaderScope);
+  assert.deepEqual(registry.catalogue.coverage,engine.catalogueCoverage(catalog.modules));
+  for (const counts of Object.values(registry.catalogue.coverage.sourceChecks)) {
+    assert.equal(counts.observed+counts.unavailable+counts.missingOrInvalid,catalog.modules.length);
+  }
+  const tampered = structuredClone(registry);
+  tampered.catalogue.coverage.sourceChecks.tests.observed++;
+  assert.match(validateRegistry(tampered).join('\n'),/catalogue.coverage/);
+  const historicalV1 = structuredClone(registry);
+  delete historicalV1.catalogue.coverage;
+  delete historicalV1.catalogue.legacyHeaderScope;
+  assert.deepEqual(validateRegistry(historicalV1),[]);
+});
