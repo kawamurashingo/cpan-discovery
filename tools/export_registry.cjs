@@ -31,6 +31,8 @@ write('api/v1/contract.json', {
   executionAssessmentStatuses: ['checked-example', 'historical-only', 'not-confirmed', 'mixed', 'unverified'],
   catalogueObservationStatuses: ['observed', 'unavailable'],
   catalogueSourceKinds: ['release', 'repository', 'security', 'tests'],
+  catalogueHeaderScope: registry.catalogue.legacyHeaderScope,
+  catalogueCoverageScope: registry.catalogue.coverage.scope,
   catalogueFreshness: 'Facts have independent retrieval times. Security negatives require both retrieval and database generation within the review window. Exact Perl patch queries require the same recorded patch; a series query selects reported patches. Failed refreshes never renew confirmation.',
   executionFreshness: 'Assessments are dated snapshots. Re-evaluate the original observations at consumer time; a series query only selects the actual observed patch versions.',
   checkedExampleRequirements: ['dated HTTPS evidence source', 'actual environment', 'matching codeSha256', 'matching execution scope'],
