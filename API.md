@@ -55,6 +55,8 @@ Each recipe now includes executionEvidence: an assessment with evaluatedAt, exac
 
 `/api/v1/catalogue-evidence.json` retains source observations. `/api/v1/catalogue/observations/<id>.json` returns one observation and the exported source revision. Catalogue `provenance` has separate `release`, `repository`, `security` and `tests` records with status, retrieval time, source and preserved-record links. The manifest contains selected factual excerpts and original response hashes, not original response bytes or signatures. See [CATALOGUE_EVIDENCE.md](CATALOGUE_EVIDENCE.md).
 
+The optional `adoption.dependencyEvidence` array preserves a declared downstream dependency at a named distribution release, including its runtime requirement and source. It is distinct from `adoption.caseStudies`, which is reserved for sourced production use. The declared requirement is not the installed dependency version or evidence of a company deployment. `adoption.dependents` is the distribution-level count, not a production installation count.
+
 Security uses its own checked time and database generation time; failed refreshes cannot yield a new negative result. An existing positive finding remains visible when refresh fails. CPAN Testers entries carry `distributionVersion`, `grade`, exact Perl/OS/platform, report date and original report URL. They are third-party summary observations, not independently reviewed logs or recipe CI. A two-component Perl query selects reported patches; a three-component query requires the same patch. The UI retains failures and makes newest-report sampling explicit. Re-evaluate freshness at consumer time.
 
 ## Search evidence download
