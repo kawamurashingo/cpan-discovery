@@ -126,6 +126,48 @@ const DiscoverySearch = (() => {
     });
     return result.map(row => row.entry);
   }
+  const legacyHeaderScope = "Legacy catalogue header values are retained for v1 compatibility; they do not date every entry. Use per-record provenance, checkedAt and security.database.";
+  function catalogueCoverage(entries) {
+    const kinds = ["release", "repository", "security", "tests"];
+    const sourceChecks = Object.fromEntries(kinds.map(kind => [kind, {
+      observed: 0, unavailable: 0, missingOrInvalid: 0,
+      oldestObservedAt: null, newestObservedAt: null
+    }]));
+    const date = value => typeof value === "string" && Number.isFinite(Date.parse(value))
+      ? new Date(value).toISOString() : null;
+    const sha = (value, length) => typeof value === "string" && value.length === length && /^[a-f0-9]+$/.test(value);
+    const groups = new Map();
+    for (const entry of entries) {
+      for (const kind of kinds) {
+        const p = entry.provenance?.[kind], summary = sourceChecks[kind], time = date(p?.retrievedAt);
+        if (!p || !time || !sha(p.id, 64) || !(typeof p.source === "string" && p.source.startsWith("https://"))) {
+          summary.missingOrInvalid++;
+          continue;
+        }
+        if (p.status === "unavailable") { summary.unavailable++; continue; }
+        if (p.status !== "observed") { summary.missingOrInvalid++; continue; }
+        summary.observed++;
+        if (!summary.oldestObservedAt || time < summary.oldestObservedAt) summary.oldestObservedAt = time;
+        if (!summary.newestObservedAt || time > summary.newestObservedAt) summary.newestObservedAt = time;
+        // A failed refresh may retain historical findings, but only a
+        // matching current security observation contributes to this grouping.
+        if (kind !== "security") continue;
+        const s = entry.security, db = s?.database, generation = date(db?.updatedAt);
+        if (s?.version !== entry.version || s.observationId !== p.id ||
+            date(s.checkedAt) !== time || s.source !== p.source || s.refreshStatus !== "observed" || db?.url !== p.source ||
+            !sha(db?.commit, 40) || !generation || generation > time) continue;
+        const key = db.commit + ":" + generation;
+        if (!groups.has(key)) groups.set(key, { commit: db.commit, generatedAt: generation, count: 0 });
+        groups.get(key).count++;
+      }
+    }
+    const securityDatabases = [...groups.values()].sort((a,b) => a.commit.localeCompare(b.commit) || a.generatedAt.localeCompare(b.generatedAt));
+    return {
+      scope: "Selected entries; retained per-record source statuses, not complete attempt history, freshness, PASS counts, advisory verdicts or safety certification.",
+      total: entries.length, sourceChecks, securityDatabases,
+      observedSecurityWithoutMatchingDatabase: sourceChecks.security.observed - securityDatabases.reduce((n, g) => n + g.count, 0)
+    };
+  }
   // Export only reviewed fields. Never include the visitor's query, URL or DOM text.
   function evidenceSnapshot(results, catalog, now = Date.now(), pageURL) {
     const fallback = "https://cpan-rescue.com/discovery/";
@@ -139,6 +181,8 @@ const DiscoverySearch = (() => {
       scope: "Selected catalogue releases only. Minimum Perl is not a test result. PASS applies only to the recorded environment. Missing evidence is unknown. No listed advisory does not establish safety.",
       securityMaxAgeDays: catalog.securityMaxAgeDays,
       securityDatabase: catalog.securityDatabase,
+      legacyHeaderScope,
+      coverage: catalogueCoverage(results),
       modules: results.map(entry => {
         const { id, distribution, version, purpose, perl, release, maintenance, security, adoption, provenance } = entry;
         return {
@@ -150,7 +194,7 @@ const DiscoverySearch = (() => {
       })
     };
   }
-  return { evidenceSnapshot, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
+  return { evidenceSnapshot, catalogueCoverage, legacyHeaderScope, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = DiscoverySearch;
