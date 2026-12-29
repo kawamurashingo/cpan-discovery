@@ -97,16 +97,16 @@ def snapshot(input_path, output, retrieved_at):
     with tempfile.TemporaryDirectory(dir=output.parent, prefix=".cpan-index-") as temp:
         stage = pathlib.Path(temp) / "snapshot"
         stage.mkdir()
-        with (stage / "packages.jsonl").open("w", encoding="utf-8") as handle:
+        with (stage / "packages.jsonl").open("w", encoding="utf-8", newline="\n") as handle:
             for name, (version, archive) in sorted(packages.items()):
                 handle.write(emit({"package": name, "packageVersion": version, "archivePath": archive}) + "\n")
-        with (stage / "archives.jsonl").open("w", encoding="utf-8") as handle:
+        with (stage / "archives.jsonl").open("w", encoding="utf-8", newline="\n") as handle:
             for archive, count in sorted(archives.items()):
                 handle.write(emit({"archivePath": archive, "indexedPackageCount": count,
                                    "metadataStatus": "pending"}) + "\n")
         summary["packagesSha256"] = file_hash(stage / "packages.jsonl")
         summary["archivesSha256"] = file_hash(stage / "archives.jsonl")
-        (stage / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        (stage / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
         stage.rename(output)
     return summary
 
