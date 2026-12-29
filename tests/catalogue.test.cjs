@@ -130,6 +130,30 @@ test('report filters require a recent captured PASS for the listed release and e
   assert.equal(http(run([item('tests', [wrong])])).provenance.tests.status, 'unavailable');
 });
 
+test('release-candidate reports are retained without claiming final-patch compatibility', () => {
+  const rc = { ...report(), perl: '5.30.0 RC2' };
+  const stable = { ...report('fail'), perl: '5.30.0', guid: '00000000-0000-0000-0000-000000000002' };
+  const result = run([item('tests', [rc, stable])]);
+  const e = http(result);
+  assert.equal(e.provenance.tests.status, 'observed');
+  assert.deepEqual(e.perl.testSummary.counts, { pass: 1, fail: 1, na: 0, unknown: 0 });
+  assert.equal(e.perl.tested.find(r => r.grade === 'pass').version, '5.30.0 RC2');
+  for (const perl of ['', '5.30', '5.30.0']) {
+    assert.equal(search.search([e], { perl, perlMode: 'tested' }, result.catalog, now).length, 0);
+  }
+  assert.deepEqual(engine.validateCatalogue(result.catalog, result.evidence), []);
+  const good = run([item('tests', [rc, { ...stable, grade: 'pass' }])]);
+  assert.equal(search.search([http(good)], { perl: '5.30.0', perlMode: 'tested' }, good.catalog, now).length, 1);
+  for (const perl of ['', '5.30.0 RC0', '5.30.0 RC', '5.30.0 garbage', '5.30', 5.30]) {
+    const bad = run([item('tests', [{ ...rc, perl }, stable])]);
+    assert.equal(http(bad).provenance.tests.status, 'unavailable');
+  }
+  for (const invalid of [{ osname: '' }, { platform: '' }, { version: '0.082' }, { date: '2027-01-01T00:00:00Z' }]) {
+    const bad = run([item('tests', [{ ...rc, ...invalid }])]);
+    assert.equal(http(bad).provenance.tests.status, 'unavailable');
+  }
+});
+
 test('capture retains all-grade counts and makes sampling and immutable history explicit', () => {
   const reports = Array.from({ length: 65 }, (_, i) => ({ ...report(i === 0 ? 'fail' : 'pass'), guid: '00000000-0000-0000-0000-' + String(i + 1).padStart(12, '0'), date: new Date(Date.parse('2026-12-01T00:00:00Z') + i * 1000).toISOString() }));
   const result = run([item('tests', reports)]);
