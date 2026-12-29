@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30 — Choosing among results / 検索結果の選び方
+
+- Add bilingual task shortcuts above filtered results in the integrated comparison UI. Open the matching example without changing filters. Only show a starting point for a broad, single-purpose search.
+- 複数候補の使い分けを表示し、選んだ例を直接開けるように変更。掲載版の脆弱性と運営者の自作表示を維持。
+
 ## 2026-12-29 — Evening catalogue review / 夕方の追加調査 (#30, #33)
 
 - Add 13 bilingual examples (22 → 35) in two reviewed groups. Five CSV/JSON/YAML examples use the verified packet from #44. Eight more cover configuration, text processing, command output and spreadsheet coordinates. See [release sources, declared requirements and exact runs](evidence/discovery-evening-2026-12-29.json).
