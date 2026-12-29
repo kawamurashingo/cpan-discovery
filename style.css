@@ -32,3 +32,12 @@
 .task-picker summary{padding:.45rem .35rem;font-size:.9rem}
 .grid article:focus{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:640px){.task-picker{padding:.8rem}.task-picker button.task-option{display:grid;gap:.2rem}.task-option b{max-width:100%}}
+
+.topic-bar:not([hidden]){display:flex;align-items:stretch;flex-wrap:wrap;gap:.4rem;margin-top:.7rem;padding:.65rem;background:var(--soft);border-radius:10px}
+.topic-bar button:not([hidden]){display:flex;gap:.55rem;justify-content:space-between;align-items:center;min-height:40px;padding:.45rem .7rem;border-radius:7px;line-height:1.35;font-size:.875rem;background:#fff;color:var(--ink);border:1px solid var(--line);text-align:left}
+.topic-bar button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
+.topic-bar button:hover:enabled{border-color:var(--accent)}
+.topic-bar button:disabled{opacity:.55;cursor:default}
+.topic-bar span{font-variant-numeric:tabular-nums;font-size:.8rem}
+@media(max-width:600px){.topic-bar:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.topic-bar button:not([hidden]){min-height:44px;overflow-wrap:anywhere;padding:.5rem}.topic-bar button[data-topic=data],.topic-bar button[data-topic=cli]{grid-column:1/-1}}
+@media(max-width:600px){.topic-bar button:not([hidden]){font-size:.8125rem;gap:.2rem;padding:.45rem .38rem}}
