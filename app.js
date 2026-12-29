@@ -9,6 +9,19 @@ const DiscoverySearch = (() => {
     adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
     match: ["all", "any"], sort: ["relevance", "name", "release", "dependents"], lang: ["en", "ja"]
   };
+  // Keep the original purpose URLs and catalogue/API categories intact.
+  const topics = {
+    config: {parent:"data", ja:"設定ファイル", en:"Configuration", ids:["Config::Tiny","YAML::Tiny","YAML::PP"]},
+    text: {parent:"data", ja:"文字列・差分", en:"Text & diffs", ids:["Text::Trim","String::Util","Text::Diff"]},
+    encoding: {parent:"data", ja:"文字コード・変換", en:"Encoding & Unicode", ids:["Encode","Unicode::Normalize","Text::Unidecode","MIME::Base64"]},
+    tables: {parent:"data", ja:"集計・表計算", en:"Lists & spreadsheets", ids:["List::Util","Spreadsheet::Read"]},
+    files: {parent:"filesystem", ja:"読み書き・パス", en:"File I/O & paths", ids:["Path::Tiny","File::Slurper"]},
+    directories: {parent:"filesystem", ja:"階層・一時ファイル", en:"Directories & temp files", ids:["File::Path","File::Temp"]},
+    archives: {parent:"filesystem", ja:"アーカイブ", en:"Archives", ids:["Archive::Tar"]},
+    options: {parent:"cli", ja:"引数・PATH", en:"Options & lookup", ids:["Getopt::Long","File::Which"]},
+    processes: {parent:"cli", ja:"実行・出力", en:"Execution & output", ids:["Capture::Tiny","IPC::System::Simple"]}
+  };
+  choices.purpose.push(...Object.keys(topics));
   const fold = value => String(value || "").normalize("NFKC").toLowerCase();
   const compact = value => fold(value).replace(/[^\p{L}\p{N}]+/gu, "");
   const words = query => fold(query).trim().split(/[\s,、]+/u).map(compact).filter(Boolean);
@@ -72,7 +85,9 @@ const DiscoverySearch = (() => {
     return url.href;
   }
   function matchesFacets(entry, state, catalog, now) {
-    if (state.purpose !== "all" && entry.purpose !== state.purpose) return false;
+    const topic = topics[state.purpose];
+    if (topic && !topic.ids.includes(entry.id)) return false;
+    if (state.purpose !== "all" && entry.purpose !== (topic?.parent || state.purpose)) return false;
     const target = state.perl && perlParts(state.perl);
     if (state.perl && !target) return false;
     if (state.perlMode === "tested") {
@@ -194,7 +209,7 @@ const DiscoverySearch = (() => {
       })
     };
   }
-  return { evidenceSnapshot, catalogueCoverage, legacyHeaderScope, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
+  return { evidenceSnapshot, catalogueCoverage, legacyHeaderScope, topics, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = DiscoverySearch;
@@ -344,8 +359,46 @@ if (typeof document !== "undefined") (() => {
   const activeKeys = () => Object.keys(DiscoverySearch.defaults).filter(key => key !== "lang" && state[key] !== DiscoverySearch.defaults[key] && String(state[key]).trim());
   const apply = patch => { state = { ...state, ...patch }; render(); };
   function reset() { apply({ ...DiscoverySearch.defaults, lang: state.lang }); }
+  const topics = DiscoverySearch.topics;
+  for (const section of sections) {
+    const lang = section.dataset.lang, ja = lang === "ja";
+    const buttons = section.querySelector(".purpose-buttons");
+    buttons.querySelector('[data-purpose="data"]').firstChild.textContent = ja ? "データ・設定" : "Data & config";
+    const bar = node("div", null, "topic-bar");
+    bar.setAttribute("role","group");
+    bar.setAttribute("aria-label",ja ? "用途の絞り込み" : "Narrow by task");
+    buttons.after(bar);
+    const add = (id,label,parent) => {
+      const button = node("button",label);
+      button.type = "button";
+      button.dataset.topic = id;
+      button.dataset.parent = parent;
+      button.append(node("span"));
+      button.onclick = () => apply({purpose:id});
+      bar.append(button);
+    };
+    for (const parent of new Set(Object.values(topics).map(t=>t.parent))) {
+      add(parent,ja ? "すべて" : "All",parent);
+      for (const [id,topic] of Object.entries(topics)) if(topic.parent===parent) add(id,topic[lang],parent);
+    }
+  }
+  function showTopics(section, parent, now) {
+    const bar=section.querySelector(".topic-bar");
+    bar.hidden = !bar.querySelector('[data-parent="'+parent+'"]');
+    if(bar.hidden)return;
+    for(const button of bar.children) {
+      button.hidden=button.dataset.parent!==parent;
+      if(button.hidden)continue;
+      const id=button.dataset.topic;
+      const count=DiscoverySearch.search(entries,{...state,purpose:id},catalog,now).length;
+      button.setAttribute("aria-pressed",String(id===state.purpose));
+      button.querySelector("span").textContent=count;
+      button.disabled=!count && id!==parent && id!==state.purpose;
+    }
+  }
   function fieldLabel(section, key) {
     if (key === "q") return text[section.dataset.lang].query;
+    if (key === "purpose" && topics[state.purpose]) return topics[state.purpose][section.dataset.lang];
     if (key === "purpose") return section.querySelector(`button[data-purpose="${state.purpose}"]`).childNodes[0].textContent;
     const control = section.querySelector(`[data-filter="${key}"]`);
     if (!control) return key;
@@ -389,8 +442,10 @@ if (typeof document !== "undefined") (() => {
       const perlInput = section.querySelector('[data-filter="perl"]');
       perlInput.setAttribute("aria-invalid", String(Boolean(invalidPerl)));
       const error = section.querySelector("[data-perl-error]"); error.hidden = !invalidPerl; error.textContent = invalidPerl ? t.invalidPerl : "";
+      const parent = topics[state.purpose]?.parent || state.purpose;
+      showTopics(section,parent,evaluatedAt);
       for (const button of section.querySelectorAll("button[data-purpose]")) {
-        button.setAttribute("aria-pressed", String(button.dataset.purpose === state.purpose));
+        button.setAttribute("aria-pressed", String(button.dataset.purpose === parent));
         button.querySelector("[data-purpose-count]").textContent = DiscoverySearch.search(entries, { ...state, purpose: button.dataset.purpose }, catalog).length;
       }
       section.querySelector("[data-count]").textContent = t.count(result.length, entries.length);
@@ -432,7 +487,7 @@ if (typeof document !== "undefined") (() => {
       }
       section.querySelector("[data-share]").href = DiscoverySearch.toURL(location.href, state);
       const meta = new URL("https://metacpan.org/search");
-      const query = state.q.trim() || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", all: "" }[state.purpose];
+      const query = state.q.trim() || topics[state.purpose]?.en || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", all: "" }[state.purpose];
       if (query) meta.searchParams.set("q", query);
       section.querySelector("[data-metacpan]").href = meta.href;
     }

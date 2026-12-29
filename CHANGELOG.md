@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-30 — Task filters / 用途の絞り込み
+
+- Add nine contextual filters for data, files and command-line work, with counts and shareable URLs. Existing category links and API records are unchanged.
+- データ・設定、ファイル、コマンドの選択時だけ、件数付きの小分類を表示。掲載追加時には親分類と小分類の件数・重複をテストします。
+
 ## 2026-12-30 — Choosing among results / 検索結果の選び方
 
 - Add bilingual task shortcuts above filtered results in the integrated comparison UI. Open the matching example without changing filters. Only show a starting point for a broad, single-purpose search.
