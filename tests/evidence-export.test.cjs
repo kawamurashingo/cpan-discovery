@@ -53,3 +53,38 @@ test('shared evidence resolves beneath its publication directory without search 
   assert.equal(snapshot('file:///private/index.html').evidenceBaseUrl, 'https://cpan-rescue.com/discovery/');
   assert.equal(snapshot('https://example.org/?q=private').evidenceBaseUrl, 'https://example.org/');
 });
+
+test('coverage retains mixed dates and database revisions without renewing old or missing records', () => {
+  const old = '2026-12-06T00:00:00.000Z', recent = '2026-12-29T09:24:00.000Z';
+  const a = 'a'.repeat(40), b = 'b'.repeat(40);
+  function entry(id, time, commit) {
+    const source = 'https://raw.githubusercontent.com/briandfoy/cpan-security-advisory/' + commit + '/cpan-security-advisory.json';
+    const obs = id.repeat(64);
+    return {id, version:'1.0', provenance:{security:{id:obs,status:'observed',retrievedAt:time,source}},
+      security:{version:'1.0',observationId:obs,checkedAt:time,source,refreshStatus:'observed',database:{commit,updatedAt:time,url:source}}};
+  }
+  const oldRecord = entry('1',old,a), newRecord = entry('2',recent,b);
+  const failed = entry('3',recent,b);
+  failed.provenance.security.status = 'unavailable';
+  // Retained positive evidence from an earlier successful observation.
+  failed.security.affected = ['historic-positive'];
+  const mismatch = entry('4',recent,b); mismatch.security.version = '0.9';
+  const missing = {id:'5',version:'1.0'};
+  const malformed = entry('6',recent,b); malformed.provenance.security.retrievedAt = 'not a date';
+  const entries = [oldRecord,newRecord,failed,mismatch,missing,malformed];
+  const summary = engine.catalogueCoverage(entries);
+  assert.equal(summary.total,6);
+  assert.deepEqual(summary.sourceChecks.security,{observed:3,unavailable:1,missingOrInvalid:2,oldestObservedAt:old,newestObservedAt:recent});
+  assert.equal(summary.sourceChecks.tests.missingOrInvalid,6);
+  assert.deepEqual(summary.securityDatabases,[{commit:a,generatedAt:old,count:1},{commit:b,generatedAt:recent,count:1}]);
+  assert.equal(summary.observedSecurityWithoutMatchingDatabase,1);
+  assert.deepEqual(engine.catalogueCoverage(entries.slice().reverse()),summary);
+  const empty = engine.evidenceSnapshot([],catalog,now);
+  assert.equal(empty.coverage.total,0);
+  assert.equal(empty.coverage.sourceChecks.security.oldestObservedAt,null);
+  assert.equal(empty.coverage.securityDatabases.length,0);
+  const subset = engine.evidenceSnapshot([catalog.modules[0]],catalog,now);
+  assert.equal(subset.coverage.total,1);
+  assert.deepEqual(subset.securityDatabase,catalog.securityDatabase);
+  assert.equal(subset.legacyHeaderScope,engine.legacyHeaderScope);
+});
