@@ -1,8 +1,17 @@
 # CPAN::Discovery
 
 The offline client lives in cpan/. It uses Perl 5.14 or later and core runtime modules.
-Each release contains a dated subset of factual observations. It does not mirror the entire site.
-Install a local release with cpanm ./CPAN-Discovery-0.02.tar.gz and run:
+Each release contains a dated subset of factual observations. It does not mirror the entire site or automatically update as the website catalogue grows.
+
+Install the indexed distribution from CPAN (version 0.02 was verified on 2026-12-25):
+
+    cpanm CPAN::Discovery
+
+For an offline/local archive, use the fallback:
+
+    cpanm ./CPAN-Discovery-0.02.tar.gz
+
+The [public filename-safe download page](https://cpan-rescue.com/releases/download?lang=en) also provides the original release. Run:
 
     cpan-discovery --list
     cpan-discovery --json HTTP::Tiny
