@@ -15387,10 +15387,19 @@ const DISCOVERY_CATALOG = {
         "source": "https://metacpan.org/dist/HTTP-API-Core/requires",
         "scope": "distribution",
         "core": null,
-        "caseStudies": [
+        "caseStudies": [],
+        "dependencyEvidence": [
           {
-            "title": "Cloudflare::API (Cloudflare-API 1.011, ASPEER) — HTTP::API::Core >= 1.08 (runtime requires)",
-            "source": "https://metacpan.org/release/ASPEER/Cloudflare-API-1.011"
+            "distribution": "Cloudflare-API",
+            "distributionVersion": "1.011",
+            "module": "HTTP::API::Core",
+            "phase": "runtime",
+            "relationship": "requires",
+            "requirement": "1.08",
+            "source": "https://metacpan.org/release/ASPEER/Cloudflare-API-1.011",
+            "metadataSource": "https://fastapi.metacpan.org/v1/release/ASPEER/Cloudflare-API-1.011",
+            "metadataSha256": "9660f3fa0f6c496c1e6fb89c9a9b7e2d3a688b0485febd5fc64affa9fc66470d",
+            "checkedAt": "2026-12-29T02:05:04.121056Z"
           }
         ],
         "checkedAt": "2026-12-28T23:22:27Z"
