@@ -1,0 +1,30 @@
+name: Verify PAUSE index snapshot bytes
+on:
+  pull_request:
+    paths:
+      - 'tools/index-cpan.py'
+      - 'tests/index-cpan.test.py'
+      - '.github/workflows/pause-index.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/index-cpan.py'
+      - 'tests/index-cpan.test.py'
+      - '.github/workflows/pause-index.yml'
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - run: python --version
+      - run: python tests/index-cpan.test.py -v
