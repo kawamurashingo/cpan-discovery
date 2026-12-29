@@ -1,0 +1,106 @@
+{
+  "checkedAt": "2026-12-29T15:00:17.129365+00:00",
+  "dateJST": "2026-12-30",
+  "sourceRevision": "5325b98431abb7d4f9ab674f64d8ec4f0cc296b6",
+  "sourceURLs": [
+    "https://cpan-rescue.com/discovery/?lang=en&analytics=off",
+    "https://cpan-rescue.com/discovery/?lang=ja&analytics=off",
+    "https://cpan-rescue.com/discovery/api/v1/registry.json",
+    "https://cpan-rescue.com/discovery/api/v1/discovery-checks.json"
+  ],
+  "environment": {
+    "os": "Debian 13",
+    "perl": "5.40.1",
+    "architecture": "x86_64-linux-gnu-thread-multi",
+    "locale": "C.UTF-8",
+    "network": "unshare -Urn",
+    "scope": "Unmodified published EN/JA code matched both source index and live runs by SHA-256. All four exact CPAN archives verified against MetaCPAN SHA-256. Source-only module paths, native builds for Encode and Unicode::Normalize; no install. Separate do-file probe checked VERSION, INC and loaded shared object paths. Direct script execution matched probe and prior stdout; stderr empty. File::Path also used File::Temp 0.2312. Ordinary examples only, not complete suite, security verification, OS matrix, or public ledger update."
+  },
+  "records": [
+    {
+      "module": "File::Temp",
+      "catalogueVersion": "0.2312",
+      "previousRunVersion": "0.2311",
+      "metadata": "https://fastapi.metacpan.org/v1/release/ETHER/File-Temp-0.2312",
+      "archive": "https://cpan.metacpan.org/authors/id/E/ET/ETHER/File-Temp-0.2312.tar.gz",
+      "archiveSha256": "6fa961d955cf84d5b87f2f219a723cf77cb44b79282793f6819ccb19e8d0b884",
+      "codeSha256": "96d43df5f7d501bf37e09f5edcfd9aa125c9eac9f0815e2b180955c4597846a1",
+      "code": "use File::Temp qw(tempfile);\nmy ($fh, $name) = tempfile(UNLINK => 1);\nprint {$fh} \"hello\\n\";\nseek($fh, 0, 0) or die $!;\nprint scalar <$fh>;",
+      "stdout": "hello\n",
+      "stderr": "",
+      "exitCode": 0,
+      "moduleLoadProbe": [
+        "VERSION=0.2312",
+        "INC=File-Temp-0.2312/lib/File/Temp.pm",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/Cwd/Cwd.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/Fcntl/Fcntl.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/IO/IO.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/List/Util/Util.so"
+      ],
+      "method": "CPAN source library"
+    },
+    {
+      "module": "File::Path",
+      "catalogueVersion": "2.24",
+      "previousRunVersion": "2.18",
+      "metadata": "https://fastapi.metacpan.org/v1/release/JKEENAN/File-Path-2.24",
+      "archive": "https://cpan.metacpan.org/authors/id/J/JK/JKEENAN/File-Path-2.24.tar.gz",
+      "archiveSha256": "604c9d124343deb78bcd311af0979dc8dda891e04aeb01cfcd06903d5ef6aeb7",
+      "codeSha256": "22332ba7bed4933ea6902ba4f737a26940ac3ead5ea147ead8b29c0b6b26f09b",
+      "code": "use File::Path qw(make_path);\nuse File::Temp qw(tempdir);\nmy $dir = tempdir(CLEANUP => 1);\nmake_path(\"$dir/a/b\");\nprint -d \"$dir/a/b\" ? \"created\\n\" : \"missing\\n\";",
+      "stdout": "created\n",
+      "stderr": "",
+      "exitCode": 0,
+      "moduleLoadProbe": [
+        "VERSION=2.24",
+        "INC=File-Path-2.24/lib/File/Path.pm",
+        "File::Temp=0.2312 File-Temp-0.2312/lib/File/Temp.pm",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/Cwd/Cwd.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/Fcntl/Fcntl.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/IO/IO.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/List/Util/Util.so"
+      ],
+      "method": "CPAN source library"
+    },
+    {
+      "module": "Encode",
+      "catalogueVersion": "3.25",
+      "previousRunVersion": "3.21",
+      "metadata": "https://fastapi.metacpan.org/v1/release/DANKOGAI/Encode-3.25",
+      "archive": "https://cpan.metacpan.org/authors/id/D/DA/DANKOGAI/Encode-3.25.tar.gz",
+      "archiveSha256": "28a83ef0e6a9740326e9a3e4cc523b1f1129d7692e580a2005a6117c646dfca7",
+      "codeSha256": "34da57a91c9fdbe6c2e75a8c81aa8acdde5f6d185095b19a9068489b80dd0b5f",
+      "code": "use Encode qw(decode encode FB_CROAK);\nmy $bytes = pack('H*', 'c3a9');\nmy $text = decode('UTF-8', $bytes, FB_CROAK);\nprint unpack('H*', encode('UTF-8', $text)), \"\\n\";",
+      "stdout": "c3a9\n",
+      "stderr": "",
+      "exitCode": 0,
+      "moduleLoadProbe": [
+        "VERSION=3.25",
+        "INC=Encode-3.25/blib/lib/Encode.pm",
+        "XS=Encode-3.25/blib/arch/auto/Encode/Encode.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl-base/auto/Fcntl/Fcntl.so",
+        "XS=/usr/lib/x86_64-linux-gnu/perl/5.40/auto/Storable/Storable.so"
+      ],
+      "method": "perl Makefile.PL; make -j4; blib/lib and blib/arch"
+    },
+    {
+      "module": "Unicode::Normalize",
+      "catalogueVersion": "1.26",
+      "previousRunVersion": "1.32",
+      "metadata": "https://fastapi.metacpan.org/v1/release/KHW/Unicode-Normalize-1.26",
+      "archive": "https://cpan.metacpan.org/authors/id/K/KH/KHW/Unicode-Normalize-1.26.tar.gz",
+      "archiveSha256": "bade6f74e89b95a4b2226a0965ac1218e0e4eeaa0edb4b30ee7aac9d5dae773f",
+      "codeSha256": "3436c8412b0aa645a70902c1d88d92f998ab6ecdbaf52a5daa67509c3941178d",
+      "code": "use Unicode::Normalize qw(NFC);\nmy $text = \"e\\x{0301}\";\nprint NFC($text) eq \"\\x{00e9}\" ? \"equal\\n\" : \"different\\n\";",
+      "stdout": "equal\n",
+      "stderr": "",
+      "exitCode": 0,
+      "moduleLoadProbe": [
+        "VERSION=1.26",
+        "INC=Unicode-Normalize-1.26/blib/lib/Unicode/Normalize.pm",
+        "XS=Unicode-Normalize-1.26/blib/arch/auto/Unicode/Normalize/Normalize.so"
+      ],
+      "method": "perl Makefile.PL; make -j4; blib/lib and blib/arch"
+    }
+  ]
+}

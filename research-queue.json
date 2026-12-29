@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "createdAtJst": "2026-12-29",
+  "purpose": "Fallback research queue when the Sites module-plan is unavailable.候補のみであり、掲載・検証・採用・安全性の実績ではない。",
+  "workflow": [
+    "Prefer the accessible current Sites module plan; if missing, use this repository-local queue without stopping the run.",
+    "Refresh the canonical catalog and open PRs; resolve distribution and release from primary sources and deduplicate by module and distribution before researching.",
+    "Use the existing EDITORIAL.md, CATALOGUE_EVIDENCE.md, ROADMAP.md and #33 quality gates. Record evidence failures as unknown, never as zero or PASS.",
+    "Select another candidate when blocked. Keep unverified candidates pending; do not count them as reviewed or published. Count only verified live additions under #33; track GitHub-only and draft work separately.",
+    "Update the queue with dispositions and evidence links as work is completed; refill before candidate exhaustion. Preserve existing historical records.",
+    "Use source URLs only as lookup starting points, not verified evidence; validate the exact release and documentation during each review."
+  ],
+  "candidates": [
+    {
+      "module": "Config::Tiny",
+      "topic": "ファイル・設定 / Files and configuration",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Config::Tiny",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "File::Which",
+      "topic": "ファイル・設定 / Files and configuration",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/File::Which",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "File::HomeDir",
+      "topic": "ファイル・設定 / Files and configuration",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/File::HomeDir"
+    },
+    {
+      "module": "File::ShareDir",
+      "topic": "ファイル・設定 / Files and configuration",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/File::ShareDir"
+    },
+    {
+      "module": "File::Copy::Recursive",
+      "topic": "ファイル・設定 / Files and configuration",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/File::Copy::Recursive"
+    },
+    {
+      "module": "Capture::Tiny",
+      "topic": "プロセス・CLI / Processes and CLI",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Capture::Tiny",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "IPC::Run",
+      "topic": "プロセス・CLI / Processes and CLI",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/IPC::Run"
+    },
+    {
+      "module": "IPC::System::Simple",
+      "topic": "プロセス・CLI / Processes and CLI",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/IPC::System::Simple",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "Term::ReadKey",
+      "topic": "プロセス・CLI / Processes and CLI",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Term::ReadKey"
+    },
+    {
+      "module": "Getopt::Long::Descriptive",
+      "topic": "プロセス・CLI / Processes and CLI",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Getopt::Long::Descriptive"
+    },
+    {
+      "module": "Text::CSV_XS",
+      "topic": "データ形式 / Data formats",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Text::CSV_XS",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "JSON::MaybeXS",
+      "topic": "データ形式 / Data formats",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/JSON::MaybeXS",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "Cpanel::JSON::XS",
+      "topic": "データ形式 / Data formats",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Cpanel::JSON::XS",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "YAML::Tiny",
+      "topic": "データ形式 / Data formats",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/YAML::Tiny",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "YAML::PP",
+      "topic": "データ形式 / Data formats",
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/YAML::PP",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
+    },
+    {
+      "module": "Moo",
+      "topic": "オブジェクト・型 / Objects and types",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Moo"
+    },
+    {
+      "module": "Moose",
+      "topic": "オブジェクト・型 / Objects and types",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Moose"
+    },
+    {
+      "module": "Role::Tiny",
+      "topic": "オブジェクト・型 / Objects and types",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Role::Tiny"
+    },
+    {
+      "module": "Type::Tiny",
+      "topic": "オブジェクト・型 / Objects and types",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Type::Tiny"
+    },
+    {
+      "module": "Module::Runtime",
+      "topic": "オブジェクト・型 / Objects and types",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Module::Runtime"
+    },
+    {
+      "module": "Log::Any",
+      "topic": "ログ・検証 / Logging and validation",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Log::Any"
+    },
+    {
+      "module": "Log::Log4perl",
+      "topic": "ログ・検証 / Logging and validation",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Log::Log4perl"
+    },
+    {
+      "module": "Log::Dispatch",
+      "topic": "ログ・検証 / Logging and validation",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Log::Dispatch"
+    },
+    {
+      "module": "Params::ValidationCompiler",
+      "topic": "ログ・検証 / Logging and validation",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Params::ValidationCompiler"
+    },
+    {
+      "module": "Data::Validate::IP",
+      "topic": "ログ・検証 / Logging and validation",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Data::Validate::IP"
+    },
+    {
+      "module": "LWP::UserAgent",
+      "topic": "ネットワーク / Networking",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/LWP::UserAgent"
+    },
+    {
+      "module": "HTTP::Message",
+      "topic": "ネットワーク / Networking",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/HTTP::Message"
+    },
+    {
+      "module": "HTTP::Date",
+      "topic": "ネットワーク / Networking",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/HTTP::Date"
+    },
+    {
+      "module": "IO::Socket::SSL",
+      "topic": "ネットワーク / Networking",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/IO::Socket::SSL"
+    },
+    {
+      "module": "Net::SSLeay",
+      "topic": "ネットワーク / Networking",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Net::SSLeay"
+    },
+    {
+      "module": "Test::Deep",
+      "topic": "テスト / Testing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Test::Deep"
+    },
+    {
+      "module": "Test::Exception",
+      "topic": "テスト / Testing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Test::Exception"
+    },
+    {
+      "module": "Test::Fatal",
+      "topic": "テスト / Testing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Test::Fatal"
+    },
+    {
+      "module": "Test::MockModule",
+      "topic": "テスト / Testing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Test::MockModule"
+    },
+    {
+      "module": "Test::Differences",
+      "topic": "テスト / Testing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Test::Differences"
+    },
+    {
+      "module": "Text::Template",
+      "topic": "テキスト・解析 / Text and parsing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Text::Template"
+    },
+    {
+      "module": "Template",
+      "topic": "テキスト・解析 / Text and parsing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Template"
+    },
+    {
+      "module": "HTML::Parser",
+      "topic": "テキスト・解析 / Text and parsing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/HTML::Parser"
+    },
+    {
+      "module": "XML::Twig",
+      "topic": "テキスト・解析 / Text and parsing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/XML::Twig"
+    },
+    {
+      "module": "Regexp::Common",
+      "topic": "テキスト・解析 / Text and parsing",
+      "state": "candidate",
+      "lookup": "https://metacpan.org/pod/Regexp::Common"
+    }
+  ]
+}

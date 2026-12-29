@@ -1,0 +1,25 @@
+name: Verify PAUSE metadata queue
+on:
+  pull_request:
+    paths:
+      - 'tools/collect-pause-meta.py'
+      - 'tests/collect-pause-meta.test.py'
+      - '.github/workflows/pause-meta.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/collect-pause-meta.py'
+      - 'tests/collect-pause-meta.test.py'
+      - '.github/workflows/pause-meta.yml'
+permissions:
+  contents: read
+jobs:
+  queue:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - run: python3 tests/collect-pause-meta.test.py -v

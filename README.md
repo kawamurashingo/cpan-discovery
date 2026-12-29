@@ -4,6 +4,10 @@ Help people and AI choose Perl modules by checking exact releases, environment-s
 
 人とAIが、対象環境に合うPerlモジュールを根拠付きで選べるようにします。検索結果のJSONには、対象バージョン、出典、確認日時、未確認の項目が含まれます。
 
+**AIを使って、人がAIに依存しすぎずにソフトウェアを選び、保守できる基盤を作る。** 版ごとの動作実績と出典を、人とAIの両方が確認できるようにします。
+
+[目標と進捗](https://cpan-rescue.com/discovery/?lang=ja#goals-ja) · [Goals and progress](https://cpan-rescue.com/discovery/?lang=en#goals-en) · [Seven measures / 7指標](ROADMAP.md) · [Weekly review #33](https://github.com/kawamurashingo/cpan-discovery/issues/33)
+
 ## Goal and issue management
 
 [Global goal and tracked issues](https://github.com/kawamurashingo/cpan-discovery/issues/3) · [Roadmap](ROADMAP.md) · [Contribution guide](CONTRIBUTING.md) · [Registry API](API.md)
@@ -37,7 +41,7 @@ Publication verification: 38 local tests passed; all three Linux Perl matrix job
 GitHub is the canonical source and revision history. ChatGPT Sites hosts the public site, not GitHub Pages. Publish Discovery to the existing **CPAN Rescue** Site at `https://cpan-rescue.com/discovery/`; do not deploy routine updates to the historical standalone project. Verify that the selected Rescue Site owns the live domain before making changes.
 
 1. Check out the reviewed Discovery commit. Run the pinned recipe and registry checks below, then run `python3 tools/export_site.py` from the repository root (Node 22+ and Python 3). The export creates self-contained `dist/index.html`, API records under `dist/api/v1/`, matching scripts under `dist/downloads/`, module HTML/JSON evidence pages, `sitemap.xml` and `llms.txt`. Exporting does not publish.
-2. In the deployment checkout of the existing Rescue Site, use its `scripts/embed-discovery.py` with that verified Discovery source checkout and full Git commit SHA. It generates the Discovery tree under `dist/discovery/`, including navigation/back links and shared analytics. Preserve the remainder of Rescue's `dist/` (including business, existing release/download routes and root crawl assets); do not replace the whole Site with Discovery's standalone export. Coordinate with any concurrently scheduled Rescue publication.
+2. In the deployment checkout of the existing Rescue Site, use its `scripts/embed-discovery.py` with that verified Discovery source checkout and full Git commit SHA. It generates the Discovery tree under `dist/discovery/`, including navigation/back links and shared analytics. Preserve the remainder of Rescue's `dist/` (including existing release/download routes and root crawl assets); do not replace the whole Site with Discovery's standalone export. Coordinate with any concurrently scheduled Rescue publication.
 3. Preview and publish the Rescue Site through the supported Sites publishing workflow. Confirm the published URL and source revision before recording a new deployment.
 
 After publication, verify the following on the live domain rather than only the local export:
@@ -46,7 +50,7 @@ After publication, verify the following on the live domain rather than only the 
 - `/discovery/api/v1/registry.json`: `sourceRevision`, catalogue count and recipe records match the reviewed commit.
 - `/discovery/downloads/read_csv.pl`, `/discovery/modules/HTTP-Tiny/`, and `/discovery/modules/HTTP-Tiny/evidence.json`: successful retrieval and matching reviewed content.
 - `/discovery/sitemap.xml` and `/discovery/llms.txt`: current module URLs under `/discovery/`.
-- Rescue landing/navigation, existing business and release download routes remain intact; check the filename-safe release download page and verify the underlying release archive's SHA-256. Confirm shared analytics configuration is preserved without sending synthetic analytics events.
+- Rescue landing/navigation and existing release download routes remain intact; check the filename-safe release download page and verify the underlying release archive's SHA-256. Confirm shared analytics configuration is preserved without sending synthetic analytics events.
 
 Record the verified Discovery source SHA and live URL; documentation-only commits may follow without changing the deployed page. Do not change CPAN publication, permissions, custom domain or the historical standalone Site as a side effect.
 
@@ -95,6 +99,6 @@ Perl filters distinguish declared minimums from sourced test records for a Perl 
 
 ## Maintenance
 
-Research weekly; update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
+Research every six hours (00:00, 06:00, 12:00 and 18:00 JST); update the matching English and Japanese cards in `index.html`, refresh the evidence in `catalog.js` with primary source links and dates, and record changes in `CHANGELOG.md`. Run the registry/search/recipe checks and export after changes. Follow `EDITORIAL.md`. Retain previous entries unless a documented correction requires revision. Use a pull request for substantial changes. No official CPAN endorsement is implied.
 
 The source license is not yet selected; confirm licensing before accepting external contributions.

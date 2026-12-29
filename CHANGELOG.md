@@ -1,5 +1,32 @@
 # Changelog
 
+## 2026-12-29 — Evening catalogue review / 夕方の追加調査 (#30, #33)
+
+- Add 13 bilingual examples (22 → 35) in two reviewed groups. Five CSV/JSON/YAML examples use the verified packet from #44. Eight more cover configuration, text processing, command output and spreadsheet coordinates. See [release sources, declared requirements and exact runs](evidence/discovery-evening-2026-12-29.json).
+- Recheck all 35 listed versions against CPANSA f2add28bb91079ab9ada0e2ab52bf4e2cea0279a, generated December 27. File::Temp 0.2312 remains affected by CVE-2011-4116. No new listed matches. This does not cover dependencies.
+- 31 releases have version-specific test summaries. JSON::PP, List::Util, Text::Diff and YAML::PP lack complete report environments. Repository API access returned 403 for 12 new entries. Text::Unidecode did not declare a repository in the release metadata. Keep those statuses unknown.
+- 日英13件を追加。掲載版で例を実行し、全35件を照合。該当は既存のFile::Tempの1件。テスト報告の環境情報が欠けた4件、上流のアーカイブ状態を確認できなかった新規13件は未確認。依存先全体の監査やCPAN公式認定ではありません。
+
+## 2026-12-29 — Add owner-authored modules with disclosure
+
+- Add JQ::Lite 3.03 and HTTP::API::Core 1.20, bilingual, 20 → 22. Both are maintained by project owner SHINGO; ordinary assessment criteria apply without preferential treatment.
+- Pin CPANSA and check all 22 listed releases. JQ::Lite historical CVE-2026-78497 is fixed from 2.51; listed 3.03 is outside the recorded affected range. No matching advisory for HTTP-API-Core 1.20.
+- Exact-release test reports: JQ-Lite 144 PASS, 0 FAIL, 1 NA; HTTP-API-Core 115 PASS, 0 FAIL. Examples executed on Linux Perl 5.40.1 against the exact CPAN archive versions; HTTP example used an in-process mock transport.
+- 日英2件を追加。自己プロジェクトであることを明示し、評価基準やOpen Stewardの対象除外は変更しない。
+
+## 2026-12-29 — Five file and Unicode candidates; refreshed evidence (#30, #33)
+
+- Add bilingual File::Slurper, File::Temp, File::Path, Encode and Unicode::Normalize cards (15 → 20). File::Find and File::Copy are deferred because MetaCPAN identifies their distribution as Perl itself.
+- Refresh all 20 listed distributions against a pinned CPANSA snapshot and exact-release CPAN Testers summaries. Preserve failed captures and prior observations. File::Temp matches CVE-2011-4116; no fixed upstream release is confirmed.
+- 5 new examples ran in an isolated Linux/Perl 5.40.1 environment; File::Slurper matched the listed version, the other four used bundled versions. See the dated review.
+- 日英5件を追加し、全20件の脆弱性を照合。テスト報告17件、取得内容の検証不能3件。File::Tempの既知の該当と未確認の修正版を明記。
+
+## 2026-12-28 — Selection evidence and weekly goals (#33)
+
+- Defined seven measures in ROADMAP.md and aligned the weekly discovery target in EDITORIAL.md.
+- Published [bilingual progress](https://cpan-rescue.com/discovery/?lang=en#goals-en) and [card execution records](https://cpan-rescue.com/discovery/api/v1/discovery-checks.json) in the integrated Sites wrapper. Six examples matched expected output on Linux with Perl 5.40.1. All six used module versions different from the catalogue.
+- 公開サイトで7指標と実行記録の追跡を開始。掲載版との一致と、別の版での実行を区別します。
+
 ## Unreleased — search evidence download
 
 - Refocused the English and Japanese introduction and roadmap on evidence for module selection.

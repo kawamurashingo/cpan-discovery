@@ -2,10 +2,11 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const engine = require('../app.js');
 const catalog = require('../catalog.js');
-const now = Date.parse('2026-12-06T23:59:59Z');
-// Preserve the historical three-candidate regression fixture at its original observation date.
+// Evaluate the original entry set after its latest preserved evidence capture.
+// A future observation must not be considered valid at an earlier fixture date.
 const originalIds = ['Data::Printer', 'Text::CSV_PP', 'HTTP::Tiny'];
 const original = catalog.modules.filter(entry => originalIds.includes(entry.id));
+const now = Math.max(...original.flatMap(entry => Object.values(entry.provenance).map(p => Date.parse(p.retrievedAt))));
 const find = patch => engine.search(original, patch, catalog, now).map(entry => entry.id);
 
 test('module spelling, Japanese use cases and CVE identifiers are searchable', () => {
@@ -113,4 +114,23 @@ test('published evidence is dated, version-scoped and links to primary sources',
     assert.ok(Number(http.version) >= Number(advisory.affected.slice(1)), advisory.id);
   }
   assert.notEqual(http.adoption.core.version, http.version, 'bundled and current CPAN versions must stay distinct');
+});
+
+test('declared downstream requirements are not production case studies', () => {
+  const entry = catalog.modules.find(m => m.id === 'HTTP::API::Core');
+  const edge = entry.adoption.dependencyEvidence[0];
+  assert.equal(entry.adoption.dependents, 1);
+  assert.equal(entry.adoption.caseStudies.length, 0);
+  assert.deepEqual([edge.distribution, edge.distributionVersion, edge.module,
+    edge.phase, edge.relationship, edge.requirement],
+    ['Cloudflare-API', '1.011', 'HTTP::API::Core', 'runtime', 'requires', '1.08']);
+  assert.equal(edge.source, 'https://metacpan.org/release/ASPEER/Cloudflare-API-1.011');
+  assert.match(edge.metadataSha256, /^[a-f0-9]{64}$/);
+  for (const lang of ['en', 'ja']) {
+    assert.equal(engine.search(catalog.modules, { q: entry.id, lang }, catalog, now)[0].id, entry.id);
+    assert.equal(engine.search([entry], { q: entry.id, lang, adoption: 'case-study' }, catalog, now).length, 0);
+    assert.equal(engine.search([entry], { q: entry.id, lang, adoption: 'unknown' }, catalog, now).length, 0);
+  }
+  const exported = engine.evidenceSnapshot([entry], catalog, now, 'https://cpan-rescue.com/discovery/');
+  assert.deepEqual(exported.modules[0].adoption.dependencyEvidence, [edge]);
 });

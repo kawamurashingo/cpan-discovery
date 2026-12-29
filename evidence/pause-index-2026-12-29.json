@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "source": "https://www.cpan.org/modules/02packages.details.txt.gz",
+  "indexUpdatedAt": "2026-12-28T23:17:02+00:00",
+  "retrievedAt": "2026-12-29T00:00:18.243023+00:00",
+  "compressedSha256": "ddd004315f59f89f6ab173cea6c404d96ced3100611213b0ca291b88893478b8",
+  "compressedBytes": 2668153,
+  "indexedPackages": 278025,
+  "undefinedPackageVersions": 79493,
+  "distinctArchivePaths": 45310,
+  "analysisPendingArchives": 45310,
+  "detailedReviewedCount": null,
+  "scope": "Current PAUSE package-to-archive mappings, not all historic CPAN releases, unique distribution names, security checks or detailed reviews.",
+  "packagesSha256": "e9b4c538c5eb4a60dec286bbc49bc6044fed87c8e3a2dfbcb8f320ba5f8c0c62",
+  "archivesSha256": "a1ec399159eff1d6f46aa3df49d0de652fc83823ae1883e11878decef784de38"
+}

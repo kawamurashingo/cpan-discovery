@@ -4,6 +4,51 @@
 
 優先するのは、特定の版について「何が確認できたか」「何が分からないか」「どこで再確認できるか」に答えること。作者自身の作品にも同じ基準を適用する。古い環境での成功例も残し、今の版に当てはまるかを区別する。
 
+## 人とAIが同じ根拠を確かめられる選定基盤 / Evidence for people and AI
+
+AIを使って、人間がAIに依存しすぎずにソフトウェアを選び、使い、保守できる基盤を作る。AIの提案を検証する人が、対象のPerl・OS・依存関係、実行例、版ごとの履歴と一次資料を自分で確認できるようにする。コードと証拠を手元に保存し、外部サービスが使えない環境でも判断できるようにする。
+
+Use AI to help people remain independent of it. A developer should be able to verify an AI suggestion, compare environments and alternatives, run an example, and keep the evidence offline. Tools should consume the same dated, version-specific observations a reader can inspect.
+
+[目標と進捗](https://cpan-rescue.com/discovery/?lang=ja#goals-ja) · [Live progress](https://cpan-rescue.com/discovery/?lang=en#goals-en) · [Weekly tracker #33](https://github.com/kawamurashingo/cpan-discovery/issues/33)
+
+| 指標 / Measure | 初期目標 / Target | Count only |
+| --- | --- | --- |
+| 重点掲載 / Reviewed catalogue | 3,000 (interim 1,000) | Unique published module names, separate from recipes (#30) |
+| 掲載例の実行 / Example checks | 100% | Current card snippet with matching source hash and verified output on a recorded environment. Also report exact listed module versions separately. |
+| テスト取得 / Test coverage | ≥95% | Listed distribution versions with a nonempty CPAN Testers result retrieved within 90 days, including failures |
+| 脆弱性照合 / Advisory coverage | 100% | Version-specific CPANSA checks with both check and database within 30 days, including affected releases. Unknown and expired checks do not count. |
+| OSの広がり / OS breadth | ≥10 | Distinct normalized OS families with a sourced PASS in the above test sample across the catalogue. Exclude ambiguous labels. |
+| 今週の発見 / Weekly discoveries | 140 per week | Unique, newly published, sourced write-ups with examples. Count translations once, Monday–Sunday JST. |
+| APIの外部利用 / External integrations | 10 | Independent projects with public evidence of API use. Exclude self-use and raw hits (#11). |
+
+2026年12月29日から毎日0時・6時・12時・18時（日本時間）に調査を開始する。1回5件を目安に、50件（2026年12月30日）と100件（2027年1月2日）は途中経過とし、重点掲載3,000件を目標とし、1,000件は中間目標とする。1日20件の純増なら掲載22件から1,000件まで約49日、3,000件まで約149日が目安。実際の到達時期は検証・公開の結果による。各回で未取得の根拠を再調査し、既存の誤りや脆弱性情報を優先して訂正する。具体的な用途、動く例、注意点を添えて新しい発見を紹介する。件数を満たすために根拠の薄い候補を掲載しない。前週差、分母、確認日、未確認項目と次の対応を報告する。
+
+Starting 29 December 2026, reviews begin every six hours at 00:00, 06:00, 12:00 and 18:00 JST. At five additions per review, the interim checkpoints are 50 modules by 30 December 2026 and 100 by 2 January 2027; the reviewed catalogue target is 3,000 unique modules, with 1,000 as an interim milestone. At 20 net additions per day from a 22-module baseline, reaching 1,000 takes about 49 days and 3,000 about 149 days, subject to verification and publication. Each time, refresh missing evidence, review advisories and corrections, and select useful discoveries. Publish denominators, dates, gaps, changes since the previous review and the next action. Keep prior observations when a release changes (#17). Missing evidence is not a failure. These are coverage goals, not quality scores or security guarantees.
+
+## Software Longevity — 発見・分析・長期利用の判断 / Discovery, analysis and long-term use
+
+Ruby Toolbox の用途別発見性、deps.dev の版別依存分析を参考にし、Perl特有の長期互換性の根拠を集約する。人気度のみのランキングではなく、同じ用途の候補を比較し、古い環境での実測、現在の維持状況、将来の移行判断に必要な証拠を提示する。重点掲載3,000件（1,000件は中間目標）とCPAN全体の自動分析を最終目標とする。[実装課題 #36](https://github.com/kawamurashingo/cpan-discovery/issues/36)。
+
+- **発見 / Discovery:** 用途・検索条件から掲載候補を比較し、新着や知られていない有用なものも公平に発見できるようにする。
+- **分析 / Analysis:** 配布版の最低Perl、実測、OS、保守、CPANSA、依存元数、標準同梱と出典を比較する。次段階では正確な版の実行時直接依存と推移的依存、版制約、core/非core、XSの根拠を収集し、同じデータをAPIに追加する。
+- **長期利用 / Longevity:** 過去と現在の証拠を版・環境別に保存し、長期的な移植・保守判断に使えるようにする。宣言最低要件は動作保証ではない。古さは低品質とは限らず、既知の脆弱性、未確認、期限切れは区別する。将来の安全・保守を保証しない。
+
+Compare alternatives for the same task using verifiable release-specific evidence, not popularity alone. Preserve historical and current observations by exact version and environment, and progressively add resolved runtime dependencies and advisory coverage with explicit unknowns. Integrate maintenance candidates with Open Steward according to the existing evidence rules. The first comparison UI uses existing catalogue evidence; forward and transitive runtime dependencies remain a separate collection milestone.
+
+## 最終目標 / Long-term coverage architecture — #39
+
+[CPAN全体の自動分析基盤 #39](https://github.com/kawamurashingo/cpan-discovery/issues/39)
+
+| レイヤー / Layer | 到達目標 / Milestone |
+| --- | --- |
+| 重点詳細調査 / Reviewed bilingual catalogue | 100 → 1,000 → 3,000 |
+| 自動索引・分析 / Automated index and analysis | 1,000 → 10,000 → all in-scope CPAN distributions |
+
+自動分析は現行CPAN/PAUSE索引またはMetaCPANの配布物を重複排除した母集団に基づく。対象版・出典・確認日・フィールド別収集率・未確認・失敗を記録し、差分更新・キャッシュ・再試行・レート制御で拡張する。版別の直接/推移的依存、逆依存、Perl/OS互換性、CPANSA、テストと保守の根拠を順次追加する。検索・比較・APIは自動収録と詳細レビューを区別し、7指標は重点掲載レイヤーで維持する。全件分析は全件検証済みや安全の保証ではない。
+
+Use a deduplicated, dated current-distribution inventory as the automated coverage denominator. Collect incremental, release-scoped evidence with explicit field coverage, failures and freshness. Separate indexed distributions from reviewed module pages in search and APIs; preserve the seven reviewed-catalogue KPIs. Benchmark search and comparison at 1,000, 10,000 and full inventory scale. Full index coverage is not a safety or runtime compatibility guarantee.
+
 ## Development priorities
 
 1. **P0 — Share evidence.** Keep the same version, sources, observation dates and gaps in the bilingual UI and downloadable search results. Check that no private query text is exported.
