@@ -14,14 +14,16 @@
     {
       "module": "Config::Tiny",
       "topic": "ファイル・設定 / Files and configuration",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Config::Tiny"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Config::Tiny",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "File::Which",
       "topic": "ファイル・設定 / Files and configuration",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/File::Which"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/File::Which",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "File::HomeDir",
@@ -44,8 +46,9 @@
     {
       "module": "Capture::Tiny",
       "topic": "プロセス・CLI / Processes and CLI",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Capture::Tiny"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Capture::Tiny",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "IPC::Run",
@@ -56,8 +59,9 @@
     {
       "module": "IPC::System::Simple",
       "topic": "プロセス・CLI / Processes and CLI",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/IPC::System::Simple"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/IPC::System::Simple",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "Term::ReadKey",
@@ -74,32 +78,37 @@
     {
       "module": "Text::CSV_XS",
       "topic": "データ形式 / Data formats",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Text::CSV_XS"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Text::CSV_XS",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "JSON::MaybeXS",
       "topic": "データ形式 / Data formats",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/JSON::MaybeXS"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/JSON::MaybeXS",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "Cpanel::JSON::XS",
       "topic": "データ形式 / Data formats",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Cpanel::JSON::XS"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Cpanel::JSON::XS",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "YAML::Tiny",
       "topic": "データ形式 / Data formats",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/YAML::Tiny"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/YAML::Tiny",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "YAML::PP",
       "topic": "データ形式 / Data formats",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/YAML::PP"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/YAML::PP",
+      "evidence": "evidence/discovery-evening-2026-12-29.json"
     },
     {
       "module": "Moo",
