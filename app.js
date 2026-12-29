@@ -407,6 +407,7 @@ if (typeof document !== "undefined") (() => {
         security.dataset.verdict = DiscoverySearch.securityStatus(entry, catalog);
         grid.append(card);
       }
+      section.showChoices?.(result, state);
       const active = section.querySelector("[data-active-search]"); active.replaceChildren();
       for (const key of activeKeys()) {
         const value = key === "q" ? state.q : fieldLabel(section, key);

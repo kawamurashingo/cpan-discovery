@@ -23,6 +23,57 @@ const DiscoveryComparison = (() => {
       core:m.adoption?.core?.source && m.adoption.core.perl ? {perl:m.adoption.core.perl,source:m.adoption.core.source}:null
     };
   }
+  // Task descriptions are editorial guidance, independent of report counts.
+  const tasks = new Map([
+    ["JSON::PP","JSONを読み書きする。Perl 5.14以降に標準同梱","Read and write JSON with the module bundled since Perl 5.14"],
+    ["JSON::MaybeXS","環境ごとに利用できるJSON実装を自動で選ぶ","Automatically select an available JSON backend"],
+    ["Cpanel::JSON::XS","コンパイル済みのJSON実装を指定して使う","Use a specific compiled JSON backend"],
+    ["JQ::Lite","jq風の式で必要な値だけを抽出する","Extract values with jq-style filters"],
+    ["Text::CSV_PP","追加のCコンパイラなしでCSVを読み書きする","Read and write CSV using pure Perl"],
+    ["Text::CSV_XS","大量のCSV処理で速度を重視し、XSを導入できる","Try a compiled parser for high-volume CSV workloads"],
+    ["HTTP::Tiny","URLからページやAPIの応答を取得する","Fetch a page or make a simple API request"],
+    ["URI","通信せずにURLやクエリ文字列を組み立てる","Build URLs and query strings without sending a request"],
+    ["HTTP::API::Core","APIの再試行やページ送りをまとめて扱う","Manage API retries and pagination"],
+    ["Time::Piece","ログの日付を読み取り、表示形式を変える","Parse log timestamps and change their format"],
+    ["DateTime","夏時間を考慮して地域間で時刻を変換する","Convert between named time zones with daylight saving rules"],
+    ["Path::Tiny","パスの組み立てからファイルの読み書きまで扱う","Build paths and read or write files"],
+    ["File::Slurper","文字コードを指定してファイル全体を一度に読む","Read a whole text file with an explicit encoding"],
+    ["File::Path","複数階層のディレクトリをまとめて作る","Create a nested directory tree"],
+    ["Archive::Tar","tarファイルの中身を一覧する","List the contents of a tar archive"],
+    ["File::Temp","一時ファイルや一時ディレクトリを作る","Create temporary files or directories"],
+    ["Getopt::Long","自作コマンドの引数やオプションを解析する","Parse options for your command"],
+    ["File::Which","コマンドがPATH上にあるか調べる","Locate an executable on PATH"],
+    ["Capture::Tiny","既存処理の標準出力と標準エラーを別々に取得する","Capture standard output and errors separately"],
+    ["IPC::System::Simple","外部コマンドの異常終了を例外として扱う","Treat unexpected command exit codes as exceptions"],
+    ["YAML::Tiny","単純なキーと値だけのYAML設定を読む","Read simple YAML settings using a limited subset"],
+    ["YAML::PP","YAMLのスキーマやタグの扱いを指定する","Choose how YAML schemas and tags are handled"],
+    ["Config::Tiny","INI形式の設定をセクションごとに読む","Read settings from INI sections"],
+    ["Text::Trim","文字列の両端だけから空白を取り除く","Trim whitespace at the edges only"],
+    ["String::Util","文中の連続する空白も一つにまとめる","Also collapse repeated whitespace within text"],
+    ["Encode","バイト列と文字列の間で文字コードを変換する","Decode bytes or encode characters"],
+    ["Unicode::Normalize","同じ文字の異なるUnicode表現をそろえる","Normalize equivalent Unicode sequences"],
+    ["Text::Unidecode","元の表記を失ってもよい場合にASCIIへ近似変換する","Approximate Unicode as ASCII when information loss is acceptable"],
+    ["Text::Diff","変更前後のテキストを行ごとに比較する","Compare two texts line by line"],
+    ["List::Util","配列の合計や最大値を求める","Find the sum or maximum of a list"],
+    ["MIME::Base64","バイナリをBase64に変換する","Encode binary data as Base64"],
+    ["Spreadsheet::Read","表計算のセル名と行・列番号を変換する","Convert spreadsheet cell labels to coordinates"],
+    ["Data::Printer","入れ子のデータを見やすく表示する","Inspect nested data"],
+    ["DBI","ドライバーを通してSQLを実行する","Run SQL through a database driver"],
+    ["Try::Tiny","例外を捕捉してエラー処理を行う","Catch exceptions and handle errors"]
+  ].map(([id,ja,en])=>[id,[ja,en]]));
+  const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);
+  function choices(entries, state, verdict) {
+    if(entries.length<2 || (!state.q && state.purpose==="all"))return [];
+    const groups=new Set(entries.map(m=>m.purpose));
+    const term=state.q?.trim().toLowerCase();
+    const group=term || entries[0].purpose;
+    const simple=term ? starters.has(term) : groups.size===1;
+    const rows=entries.map(m=>{
+      const status=verdict(m);
+      return {m,status,first:simple && m.purpose===group && starters.get(group)===m.id && status==="no-listed" && !m.maintenance?.archived && !m.editorialConflict};
+    });
+    return rows.sort((a,b)=>Number(b.first)-Number(a.first)||Number(a.status==="affected")-Number(b.status==="affected"));
+  }
   function install({catalog, sections, search}) {
     const chosen = new Set(), controls = [];
     const limit = 3;
@@ -89,10 +140,45 @@ const DiscoveryComparison = (() => {
         const id=card.dataset.module,b=make("button","","compare-button");b.type="button";b.setAttribute("aria-label",t("比較対象を切り替え: ","Toggle comparison: ")+id);
         b.onclick=()=>toggle(id);card.append(b);buttons.set(id,b);
       }
+      const picker=make("div","","task-picker");
+      picker.hidden=true;
+      panel.before(picker);
+      const cards=new Map([...section.querySelectorAll("article[data-module]")].map(c=>[c.dataset.module,c]));
+      section.showChoices=(entries,state)=>{
+        const rows=choices(entries,state,m=>search.securityStatus(m,catalog));
+        picker.replaceChildren();
+        picker.hidden=!rows.length;
+        if(!rows.length)return;
+        picker.append(make("h3",t("どれを選ぶ？","Which module fits?")));
+        const extra=make("details");
+        extra.append(make("summary",t("ほかの用途を見る","More tasks")));
+        const cutoff=rows.length>5?3:5;
+        rows.forEach(({m,first,status},i)=>{
+          const card=cards.get(m.id);
+          const task=tasks.has(m.id)?t(...tasks.get(m.id)):card.querySelector(".task")?.textContent;
+          const button=make("button","","task-option");
+          button.type="button";
+          const label=make("span",task||m.id);
+          if(first)label.prepend(make("strong",t("迷ったらまず","Start here")));
+          if(m.editorialConflict)label.append(make("small",t("運営者のモジュール","Owner-authored")));
+          if(status==="affected")label.prepend(make("strong",t("掲載版に脆弱性あり","Advisory affects this release"),"task-alert"));
+          else if(status!=="no-listed")label.append(make("small",t("脆弱性照合は未確認","Advisory check unconfirmed")));
+          button.append(label,make("b",m.id+" →"));
+          button.onclick=()=>{
+            const details=card.querySelector(".module-more");
+            if(details)details.open=true;
+            card.tabIndex=-1;
+            card.focus({preventScroll:true});
+            card.scrollIntoView({block:"center"});
+          };
+          (i<cutoff?picker:extra).append(button);
+        });
+        if(rows.length>cutoff)picker.append(extra);
+      };
       controls.push({t,panel,heading,status,body,clear,buttons});
     }
     refresh();
   }
-  return {profile,install};
+  return {profile,install,choices,tasks};
 })();
 if(typeof module!=="undefined" && module.exports)module.exports=DiscoveryComparison;

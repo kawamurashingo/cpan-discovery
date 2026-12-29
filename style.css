@@ -19,3 +19,16 @@
 .catalogue-provenance table { border-collapse: collapse; font-size: .875rem; width: 100%; }
 .catalogue-provenance th, .catalogue-provenance td { padding: .65rem; text-align: left; border-bottom: 1px solid var(--border, #44535b); vertical-align: top; }
 .catalogue-provenance td:last-child { min-width: 7rem; }
+
+.task-picker{margin:1rem 0;background:white;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem}
+.task-picker h3{margin:0 0 .45rem;font-size:1.1rem}
+.task-picker button.task-option{display:flex;justify-content:space-between;align-items:baseline;gap:.75rem;width:100%;border:0;border-top:1px solid var(--line);background:transparent;border-radius:0;padding:.7rem .35rem;text-align:left;font:inherit;font-size:.95rem;color:var(--ink);cursor:pointer}
+.task-picker button.task-option:hover,.task-picker button.task-option:focus-visible{background:var(--soft)}
+.task-option b,.task-picker summary{color:var(--accent);cursor:pointer}
+.task-option b{overflow-wrap:anywhere;flex-shrink:0;max-width:48%}
+.task-option strong{display:inline-block;color:var(--accent);background:var(--soft);margin-right:.6rem;border-radius:4px;padding:.1rem .4rem;font-size:.8rem}
+.task-option strong.task-alert{color:#903919;background:#fff0e4}
+.task-option small{margin-left:.6rem;color:var(--muted)}
+.task-picker summary{padding:.45rem .35rem;font-size:.9rem}
+.grid article:focus{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:640px){.task-picker{padding:.8rem}.task-picker button.task-option{display:grid;gap:.2rem}.task-option b{max-width:100%}}
