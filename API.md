@@ -15,7 +15,11 @@ The registry makes the same task recipes and dated observations available to dev
 | /downloads/get_page.pl | The exact HTTP script shown on the site |
 | /downloads/inspect_data.pl | The exact data-inspection script shown on the site |
 
-The base URL is https://cpan-discovery.pannakoota.chatgpt.site. For example, request https://cpan-discovery.pannakoota.chatgpt.site/api/v1/registry.json using an HTTP client and parse its JSON. Recipe paths are also listed in each record's links object, relative to the Site root.
+The canonical publication base URL is https://cpan-rescue.com/discovery/. For example, request https://cpan-rescue.com/discovery/api/v1/registry.json using an HTTP client and parse its JSON. Recipe paths are also listed in each record's links object, relative to the publication base. Resolve relative links against that base, including the `/discovery/` directory.
+
+The historical standalone Site at https://cpan-discovery.pannakoota.chatgpt.site/ remains available for existing links but is not the current catalogue. Do not combine its records with the canonical registry or use it to measure current catalogue growth. On 2026-12-30 JST both registry URLs returned HTTP 200 and valid schema 1.0.0 JSON; the embedded registry contained 35 distinct module IDs (source revision `7c34d5fa6da5589efaedadec300006a7bd60a138`), while the standalone registry contained 3 (revision `68834722141ddc2505bacd10e9dc9d5c458b3329`). These are dated observations, not fixed catalogue sizes. Verify the returned `sourceRevision` and distinct IDs when comparing new snapshots.
+
+日本語: 現行の公開APIは CPAN Rescue 内の `/discovery/` を基準にしてください。旧独立サイトは既存リンク用であり、現在の掲載数・増加件数の集計には使用しません。
 
 ## Contract and provenance
 
