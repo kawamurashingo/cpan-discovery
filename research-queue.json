@@ -40,8 +40,9 @@
     {
       "module": "File::Copy::Recursive",
       "topic": "ファイル・設定 / Files and configuration",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/File::Copy::Recursive"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/File::Copy::Recursive",
+      "evidence": "evidence/candidate-five-2026-12-30.json"
     },
     {
       "module": "Capture::Tiny",
@@ -125,8 +126,9 @@
     {
       "module": "Role::Tiny",
       "topic": "オブジェクト・型 / Objects and types",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Role::Tiny"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Role::Tiny",
+      "evidence": "evidence/candidate-five-2026-12-30.json"
     },
     {
       "module": "Type::Tiny",
@@ -137,14 +139,16 @@
     {
       "module": "Module::Runtime",
       "topic": "オブジェクト・型 / Objects and types",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Module::Runtime"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Module::Runtime",
+      "evidence": "evidence/candidate-five-2026-12-30.json"
     },
     {
       "module": "Log::Any",
       "topic": "ログ・検証 / Logging and validation",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Log::Any"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Log::Any",
+      "evidence": "evidence/candidate-logging-testing-2026-12-30.json"
     },
     {
       "module": "Log::Log4perl",
@@ -185,8 +189,9 @@
     {
       "module": "HTTP::Date",
       "topic": "ネットワーク / Networking",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/HTTP::Date"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/HTTP::Date",
+      "evidence": "evidence/candidate-five-2026-12-30.json"
     },
     {
       "module": "IO::Socket::SSL",
@@ -203,20 +208,23 @@
     {
       "module": "Test::Deep",
       "topic": "テスト / Testing",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Test::Deep"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Test::Deep",
+      "evidence": "evidence/candidate-five-2026-12-30.json"
     },
     {
       "module": "Test::Exception",
       "topic": "テスト / Testing",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Test::Exception"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Test::Exception",
+      "evidence": "evidence/candidate-logging-testing-2026-12-30.json"
     },
     {
       "module": "Test::Fatal",
       "topic": "テスト / Testing",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Test::Fatal"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Test::Fatal",
+      "evidence": "evidence/candidate-logging-testing-2026-12-30.json"
     },
     {
       "module": "Test::MockModule",
@@ -227,8 +235,9 @@
     {
       "module": "Test::Differences",
       "topic": "テスト / Testing",
-      "state": "candidate",
-      "lookup": "https://metacpan.org/pod/Test::Differences"
+      "state": "reviewed",
+      "lookup": "https://metacpan.org/pod/Test::Differences",
+      "evidence": "evidence/candidate-logging-testing-2026-12-30.json"
     },
     {
       "module": "Text::Template",

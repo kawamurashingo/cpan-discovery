@@ -3,7 +3,7 @@
 const DiscoverySearch = (() => {
   const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", match: "all", sort: "relevance", lang: "en" });
   const choices = {
-    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli"], perlMode: ["minimum", "tested"],
+    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli", "objects", "testing"], perlMode: ["minimum", "tested"],
     security: ["all", "no-listed", "affected", "history", "unknown", "stale"],
     maintenance: ["all", "release-year", "commit-year", "release-older", "archived", "unknown"],
     adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
@@ -16,10 +16,12 @@ const DiscoverySearch = (() => {
     encoding: {parent:"data", ja:"文字コード・変換", en:"Encoding & Unicode", ids:["Encode","Unicode::Normalize","Text::Unidecode","MIME::Base64"]},
     tables: {parent:"data", ja:"集計・表計算", en:"Lists & spreadsheets", ids:["List::Util","Spreadsheet::Read"]},
     files: {parent:"filesystem", ja:"読み書き・パス", en:"File I/O & paths", ids:["Path::Tiny","File::Slurper"]},
-    directories: {parent:"filesystem", ja:"階層・一時ファイル", en:"Directories & temp files", ids:["File::Path","File::Temp"]},
+    directories: {parent:"filesystem", ja:"階層・一時ファイル", en:"Directories & temp files", ids:["File::Path","File::Temp","File::Copy::Recursive"]},
     archives: {parent:"filesystem", ja:"アーカイブ", en:"Archives", ids:["Archive::Tar"]},
     options: {parent:"cli", ja:"引数・PATH", en:"Options & lookup", ids:["Getopt::Long","File::Which"]},
-    processes: {parent:"cli", ja:"実行・出力", en:"Execution & output", ids:["Capture::Tiny","IPC::System::Simple"]}
+    processes: {parent:"cli", ja:"実行・出力", en:"Execution & output", ids:["Capture::Tiny","IPC::System::Simple"]},
+    structures: {parent:"testing", ja:"構造・文字列", en:"Structures & text", ids:["Test::Deep","Test::Differences"]},
+    exceptions: {parent:"testing", ja:"例外・警告", en:"Exceptions & warnings", ids:["Test::Fatal","Test::Warnings","Test::Exception"]}
   };
   choices.purpose.push(...Object.keys(topics));
   const fold = value => String(value || "").normalize("NFKC").toLowerCase();
@@ -487,7 +489,7 @@ if (typeof document !== "undefined") (() => {
       }
       section.querySelector("[data-share]").href = DiscoverySearch.toURL(location.href, state);
       const meta = new URL("https://metacpan.org/search");
-      const query = state.q.trim() || topics[state.purpose]?.en || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", all: "" }[state.purpose];
+      const query = state.q.trim() || topics[state.purpose]?.en || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", objects: "module object role", testing: "test assertion comparison", all: "" }[state.purpose];
       if (query) meta.searchParams.set("q", query);
       section.querySelector("[data-metacpan]").href = meta.href;
     }

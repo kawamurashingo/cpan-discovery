@@ -59,7 +59,17 @@ const DiscoveryComparison = (() => {
     ["Spreadsheet::Read","表計算のセル名と行・列番号を変換する","Convert spreadsheet cell labels to coordinates"],
     ["Data::Printer","入れ子のデータを見やすく表示する","Inspect nested data"],
     ["DBI","ドライバーを通してSQLを実行する","Run SQL through a database driver"],
-    ["Try::Tiny","例外を捕捉してエラー処理を行う","Catch exceptions and handle errors"]
+    ["Try::Tiny","例外を捕捉してエラー処理を行う","Catch exceptions and handle errors"],
+    ["File::Copy::Recursive","ディレクトリ階層をコピーする","Copy a directory tree"],
+    ["Module::Runtime","実行時に既知のモジュールを読み込む","Load a known module at runtime"],
+    ["Role::Tiny","クラス間で役割を共有する","Share roles between classes"],
+    ["HTTP::Date","HTTPヘッダーの日付を変換する","Convert HTTP header dates"],
+    ["Test::Deep","入れ子のデータをテストで比較する","Test nested data structures"],
+    ["Log::Any","出力先を選べるログAPIを使う","Log using a selectable adapter"],
+    ["Test::Fatal","例外を捕捉して内容を確認する","Capture an exception and inspect it"],
+    ["Test::Warnings","警告を捕捉して期待値と比較する","Capture and assert warnings"],
+    ["Test::Exception","例外発生をパターンで検証する","Assert that an exception matches a pattern"],
+    ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"]
   ].map(([id,ja,en])=>[id,[ja,en]]));
   const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);
   function choices(entries, state, verdict) {
