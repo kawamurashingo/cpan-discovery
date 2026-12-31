@@ -1,0 +1,152 @@
+diff --git a/app.js b/app.js
+index 572c19e..dce79c2 100644
+--- a/app.js
++++ b/app.js
+@@ -17,9 +17,13 @@ const DiscoverySearch = (() => {
+     tables: {parent:"data", ja:"集計・表計算", en:"Lists & spreadsheets", ids:["List::Util","Spreadsheet::Read"]},
+     files: {parent:"filesystem", ja:"読み書き・パス", en:"File I/O & paths", ids:["Path::Tiny","File::Slurper"]},
+     directories: {parent:"filesystem", ja:"階層・一時ファイル", en:"Directories & temp files", ids:["File::Path","File::Temp","File::Copy::Recursive"]},
++    locations: {parent:"filesystem", ja:"ホーム・付属データ", en:"Home & shared data", ids:["File::HomeDir","File::ShareDir"]},
+     archives: {parent:"filesystem", ja:"アーカイブ", en:"Archives", ids:["Archive::Tar"]},
+     options: {parent:"cli", ja:"引数・PATH", en:"Options & lookup", ids:["Getopt::Long","File::Which"]},
++    terminal: {parent:"cli", ja:"端末操作", en:"Terminal", ids:["Term::ReadKey"]},
+     processes: {parent:"cli", ja:"実行・出力", en:"Execution & output", ids:["Capture::Tiny","IPC::System::Simple"]},
++    loading: {parent:"objects", ja:"モジュール読込", en:"Module loading", ids:["Module::Runtime","Module::Load"]},
++    roles: {parent:"objects", ja:"ロール", en:"Roles", ids:["Role::Tiny"]},
+     structures: {parent:"testing", ja:"構造・文字列", en:"Structures & text", ids:["Test::Deep","Test::Differences"]},
+     exceptions: {parent:"testing", ja:"例外・警告", en:"Exceptions & warnings", ids:["Test::Fatal","Test::Warnings","Test::Exception"]}
+   };
+diff --git a/index.html b/index.html
+index 854d7b6..83139fc 100644
+--- a/index.html
++++ b/index.html
+@@ -176,7 +176,26 @@ throws_ok { die &quot;bad input\n&quot; } qr/bad input/, &#x27;throws on invalid
+ </code></pre><p><small>Use specific patterns to avoid accepting unrelated exceptions.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Test::Exception" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="Test::Differences" data-usecase="testing" data-keywords="Compare text with diff diagnostics 差分付きでテキストを比較する"><div class="tag">Task candidate</div><h3>Test::Differences</h3><p class="evidence"><strong>Documentation and example checked</strong><br>Distribution: <a href="https://metacpan.org/release/DCANTRELL/Test-Differences-0.73" target="_blank" rel="noopener noreferrer">Test-Differences 0.73</a><br><code>cpanm Test::Differences</code><br><small>Checked: 2026-12-30 · scoped example only</small></p><p>Compare strings and display a diff when they differ.</p><pre><code>use Test::More tests =&gt; 1;
+ use Test::Differences;
+ eq_or_diff(&quot;hello\n&quot;, &quot;hello\n&quot;, &#x27;matching text&#x27;);
+-</code></pre><p><small>Avoid placing secrets in test fixtures or failure output. Repository status unconfirmed.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Test::Differences" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article></div><div class="wider-search"><h3>Need a wider search?</h3><p>This page searches the published research candidates. For the wider catalogue, continue on MetaCPAN.</p><a data-metacpan href="https://metacpan.org/search" target="_blank" rel="noopener noreferrer">Search all CPAN on MetaCPAN</a></div><div class="section global-project"><h2>Build the case for choosing Perl.</h2><p>Help turn practical Perl knowledge into a shared resource for developers everywhere. Contribute a reproducible solution, improve the evidence, or use the same task records in your own tools.</p><div class="project-links"><a href="https://github.com/kawamurashingo/cpan-discovery/issues/3" target="_blank" rel="noopener noreferrer">Global roadmap</a><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute a solution</a><a href="api/v1/registry.json">Public registry JSON</a><a href="https://github.com/kawamurashingo/cpan-discovery/actions/workflows/verify.yml" target="_blank" rel="noopener noreferrer">Automated recipe checks</a></div><details><summary>For tools and integrations</summary><p>Use the versioned task records, source links and scoped checks from the <a href="api/v1/registry.json">registry</a>. See the <a href="api/v1/contract.json">entry contract</a> and <a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/API.md" target="_blank" rel="noopener noreferrer">API guide</a>. A checked example covers its recorded input and environment.</p></details></div><div class="section"><h2>How we select modules</h2><p>We consider reliability, simplicity, usefulness, compatibility and maintenance independently. Popularity and update frequency alone do not define quality. We publish evidence and correct mistakes.</p><p><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/EDITORIAL.md" target="_blank" rel="noopener noreferrer">Editorial policy</a></p></div></section><section data-lang="ja" hidden><div class="hero"><div class="eyebrow">人とAIのためのCPAN調査記録</div><h1>自分の環境に合うPerlモジュールは？</h1><p class="lead">作者が示すPerlの要件と、実際にテストが通った環境を見比べられます。出典と確認日を含む検索結果を、チームやAIと共有できます。</p><div class="hero-actions"><a class="primary-link" href="#start-ja">Perlのレシピを試す</a><a href="#find-ja">モジュールを探す</a></div><details class="research-note"><summary>掲載候補と調査状況について</summary><p class="note">プレビュー：以下は公式文書をもとにした調査候補です。確認日は各項目の出典をご覧ください。最低Perl要件・更新状況・依存利用・CPANSAの限定的な照合結果を掲載しています。包括的なセキュリティ調査・互換性検証は未完了です。レシピの実行確認範囲は各レシピに記載しています。公式CPAN認定ではありません。</p></details></div>
++</code></pre><p><small>Avoid placing secrets in test fixtures or failure output. Repository status unconfirmed.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Test::Differences" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="File::HomeDir" data-usecase="filesystem" data-keywords="Find the user&#x27;s home directory ホームディレクトリを取得する"><div class="tag">Task candidate</div><h3>File::HomeDir</h3><p class="evidence"><strong>Documentation and example checked</strong><br>Distribution: <a href="https://metacpan.org/release/REHSACK/File-HomeDir-1.006" target="_blank" rel="noopener noreferrer">File-HomeDir 1.006</a><br><code>cpanm File::HomeDir</code><br><small>Checked: 2026-12-31 · scoped example only</small></p><p>Use a platform-oriented interface to locate a home directory.</p><pre><code>use File::HomeDir;
++use File::Temp qw(tempdir);
++my $home = tempdir(CLEANUP =&gt; 1);
++local $ENV{HOME} = $home;
++print File::HomeDir-&gt;my_home eq $home ? &quot;home found\n&quot; : &quot;not found\n&quot;;
++</code></pre><p><small>The example uses a synthetic Unix HOME; other operating systems have different rules. Repository status not verified. Two CPAN Testers FAIL reports have not been classified.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/File::HomeDir" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="File::ShareDir" data-usecase="filesystem" data-keywords="Locate installed shared data 配布物の付属データを探す"><div class="tag">Task candidate</div><h3>File::ShareDir</h3><p class="evidence"><strong>Documentation and example checked</strong><br>Distribution: <a href="https://metacpan.org/release/REHSACK/File-ShareDir-1.118" target="_blank" rel="noopener noreferrer">File-ShareDir 1.118</a><br><code>cpanm File::ShareDir</code><br><small>Checked: 2026-12-31 · scoped example only</small></p><p>Locate data files in a distribution&#x27;s shared directory.</p><pre><code>use File::ShareDir qw(dist_dir);
++use File::Temp qw(tempdir);
++use File::Path qw(make_path);
++my $root = tempdir(CLEANUP =&gt; 1);
++my $dir = &quot;$root/auto/share/dist/Fixture&quot;;
++make_path($dir);
++local @INC = ($root, @INC);
++print dist_dir(&#x27;Fixture&#x27;) eq $dir ? &quot;shared data found\n&quot; : &quot;not found\n&quot;;
++</code></pre><p><small>This example creates a synthetic share layout; actual installations must provide readable data. Repository status not verified.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/File::ShareDir" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="Term::ReadKey" data-usecase="cli" data-keywords="Read a terminal&#x27;s dimensions 端末の画面サイズを取得する"><div class="tag">Task candidate</div><h3>Term::ReadKey</h3><p class="evidence"><strong>Documentation and example checked</strong><br>Distribution: <a href="https://metacpan.org/release/JSTOWE/TermReadKey-2.38" target="_blank" rel="noopener noreferrer">TermReadKey 2.38</a><br><code>cpanm Term::ReadKey</code><br><small>Checked: 2026-12-31 · scoped example only</small></p><p>Get columns and rows from a terminal handle.</p><pre><code>use Term::ReadKey qw(GetTerminalSize);
++my ($cols, $rows) = GetTerminalSize(*STDIN);
++print &quot;$cols x $rows\n&quot;;
++</code></pre><p><small>Requires a terminal handle; the test uses a synthetic PTY, not a real terminal or Windows. Repository status not verified.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Term::ReadKey" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="Module::Load" data-usecase="objects" data-keywords="Load a known module at runtime 実行時に既知のモジュールをロードする"><div class="tag">Task candidate</div><h3>Module::Load</h3><p class="evidence"><strong>Documentation and example checked</strong><br>Distribution: <a href="https://metacpan.org/release/BINGOS/Module-Load-0.40" target="_blank" rel="noopener noreferrer">Module-Load 0.40</a><br><code>cpanm Module::Load</code><br><small>Checked: 2026-12-31 · scoped example only</small></p><p>Load a trusted module name and use its API.</p><pre><code>use Module::Load;
++load &#x27;File::Spec&#x27;;
++print File::Spec-&gt;catfile(&#x27;a&#x27;, &#x27;b&#x27;), &quot;\n&quot;;
++</code></pre><p><small>Do not pass untrusted module names; path separators vary by OS. Repository status not verified.</small></p><details class="candidate-evidence"><summary>Compatibility &amp; maintenance evidence</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Module::Load" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article></div><div class="wider-search"><h3>Need a wider search?</h3><p>This page searches the published research candidates. For the wider catalogue, continue on MetaCPAN.</p><a data-metacpan href="https://metacpan.org/search" target="_blank" rel="noopener noreferrer">Search all CPAN on MetaCPAN</a></div><div class="section global-project"><h2>Build the case for choosing Perl.</h2><p>Help turn practical Perl knowledge into a shared resource for developers everywhere. Contribute a reproducible solution, improve the evidence, or use the same task records in your own tools.</p><div class="project-links"><a href="https://github.com/kawamurashingo/cpan-discovery/issues/3" target="_blank" rel="noopener noreferrer">Global roadmap</a><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribute a solution</a><a href="api/v1/registry.json">Public registry JSON</a><a href="https://github.com/kawamurashingo/cpan-discovery/actions/workflows/verify.yml" target="_blank" rel="noopener noreferrer">Automated recipe checks</a></div><details><summary>For tools and integrations</summary><p>Use the versioned task records, source links and scoped checks from the <a href="api/v1/registry.json">registry</a>. See the <a href="api/v1/contract.json">entry contract</a> and <a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/API.md" target="_blank" rel="noopener noreferrer">API guide</a>. A checked example covers its recorded input and environment.</p></details></div><div class="section"><h2>How we select modules</h2><p>We consider reliability, simplicity, usefulness, compatibility and maintenance independently. Popularity and update frequency alone do not define quality. We publish evidence and correct mistakes.</p><p><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/EDITORIAL.md" target="_blank" rel="noopener noreferrer">Editorial policy</a></p></div></section><section data-lang="ja" hidden><div class="hero"><div class="eyebrow">人とAIのためのCPAN調査記録</div><h1>自分の環境に合うPerlモジュールは？</h1><p class="lead">作者が示すPerlの要件と、実際にテストが通った環境を見比べられます。出典と確認日を含む検索結果を、チームやAIと共有できます。</p><div class="hero-actions"><a class="primary-link" href="#start-ja">Perlのレシピを試す</a><a href="#find-ja">モジュールを探す</a></div><details class="research-note"><summary>掲載候補と調査状況について</summary><p class="note">プレビュー：以下は公式文書をもとにした調査候補です。確認日は各項目の出典をご覧ください。最低Perl要件・更新状況・依存利用・CPANSAの限定的な照合結果を掲載しています。包括的なセキュリティ調査・互換性検証は未完了です。レシピの実行確認範囲は各レシピに記載しています。公式CPAN認定ではありません。</p></details></div>
+ <div class="start-heading" id="start-ja"><p class="eyebrow">やりたい作業から、動くスクリプトへ</p><h2>探して、コピーして、自分の処理へ。</h2><p>日々の作業に使える3つの入口。コード全文・実行コマンド・出力例をまとめました。</p></div><div class="onramp" data-onramp="ja"></div><noscript><p>レシピの切り替えにはJavaScriptを有効にしてください。<a href="https://perldoc.perl.org/Data::Dumper">Data::Dumper</a>・<a href="https://metacpan.org/pod/Text::CSV_PP">Text::CSV_PP</a>・<a href="https://metacpan.org/pod/HTTP::Tiny">HTTP::Tiny</a>の文書も参照できます。</p></noscript>
+ <h2 id="find-ja">自分の環境に合うモジュールを探す</h2>
+ <form class="search-panel" role="search" aria-labelledby="find-ja" data-search-form>
+@@ -353,4 +372,23 @@ throws_ok { die &quot;bad input\n&quot; } qr/bad input/, &#x27;throws on invalid
+ </code></pre><p><small>無関係な例外を誤って許容しないようパターンを限定する。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Test::Exception" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="Test::Differences" data-usecase="testing" data-keywords="Compare text with diff diagnostics 差分付きでテキストを比較する"><div class="tag">用途別候補</div><h3>Test::Differences</h3><p class="evidence"><strong>文書・実行例確認済み</strong><br>配布: <a href="https://metacpan.org/release/DCANTRELL/Test-Differences-0.73" target="_blank" rel="noopener noreferrer">Test-Differences 0.73</a><br><code>cpanm Test::Differences</code><br><small>確認日：2026-12-30。例のみ検証。</small></p><p>文字列を比較し、異なる場合は差分を表示する。</p><pre><code>use Test::More tests =&gt; 1;
+ use Test::Differences;
+ eq_or_diff(&quot;hello\n&quot;, &quot;hello\n&quot;, &#x27;matching text&#x27;);
+-</code></pre><p><small>テストデータや失敗出力に機密情報を含めない。 リポジトリ状況未確認。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Test::Differences" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article></div><div class="wider-search"><h3>ほかのモジュールも探す</h3><p>ここでは掲載済みの調査候補を検索します。CPAN全体はMetaCPANで探せます。</p><a data-metacpan href="https://metacpan.org/search" target="_blank" rel="noopener noreferrer">MetaCPANでCPAN全体を検索</a></div><div class="section global-project"><h2>Perlが選ばれる根拠を、世界へ。</h2><p>実用的なPerlの知識を、世界の開発者が使える共有資源へ。再現できる実用例を投稿し、根拠を充実させ、同じデータを自分のツールからも活用できます。</p><div class="project-links"><a href="https://github.com/kawamurashingo/cpan-discovery/issues/3" target="_blank" rel="noopener noreferrer">世界に向けた目標と計画</a><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">実用例を投稿する</a><a href="api/v1/registry.json">公開レジストリJSON</a><a href="https://github.com/kawamurashingo/cpan-discovery/actions/workflows/verify.yml" target="_blank" rel="noopener noreferrer">レシピの自動検証</a></div><details><summary>ツールやサービスから利用する</summary><p><a href="api/v1/registry.json">公開レジストリ</a>には、用途・参照元・確認範囲を持つデータを収録しています。<a href="api/v1/contract.json">データの仕様</a>と<a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/API.md" target="_blank" rel="noopener noreferrer">APIガイド</a>を参照できます。実行確認は、記録された入力と環境を対象にしています。</p></details></div><div class="section"><h2>編集方針</h2><p>信頼性、簡潔さ、用途、互換性、保守状況を個別に調査します。人気や更新頻度だけで品質を判断しません。評価根拠を公開し、誤りは訂正します。</p><p><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/EDITORIAL.md" target="_blank" rel="noopener noreferrer">編集方針の詳細</a></p></div></section></main><footer>CPAN Discovery · v0.8 preview · <a href="https://github.com/kawamurashingo/cpan-discovery" target="_blank" rel="noopener noreferrer">GitHub</a> · Sister project: <a href="https://cpan-rescue.com/" target="_blank" rel="noopener noreferrer">CPAN Rescue</a></footer></body></html>
+\ No newline at end of file
++</code></pre><p><small>テストデータや失敗出力に機密情報を含めない。 リポジトリ状況未確認。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Test::Differences" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="File::HomeDir" data-usecase="filesystem" data-keywords="Find the user&#x27;s home directory ホームディレクトリを取得する"><div class="tag">用途別候補</div><h3>File::HomeDir</h3><p class="evidence"><strong>文書・実行例確認済み</strong><br>配布: <a href="https://metacpan.org/release/REHSACK/File-HomeDir-1.006" target="_blank" rel="noopener noreferrer">File-HomeDir 1.006</a><br><code>cpanm File::HomeDir</code><br><small>確認日：2026-12-31。例のみ検証。</small></p><p>OSに応じたAPIでホームディレクトリを取得する。</p><pre><code>use File::HomeDir;
++use File::Temp qw(tempdir);
++my $home = tempdir(CLEANUP =&gt; 1);
++local $ENV{HOME} = $home;
++print File::HomeDir-&gt;my_home eq $home ? &quot;home found\n&quot; : &quot;not found\n&quot;;
++</code></pre><p><small>合成したUnixのHOMEで確認。他OSでは取得方法が異なる。 リポジトリ状況未確認。 CPAN Testersの失敗報告2件の原因は未確認。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/File::HomeDir" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="File::ShareDir" data-usecase="filesystem" data-keywords="Locate installed shared data 配布物の付属データを探す"><div class="tag">用途別候補</div><h3>File::ShareDir</h3><p class="evidence"><strong>文書・実行例確認済み</strong><br>配布: <a href="https://metacpan.org/release/REHSACK/File-ShareDir-1.118" target="_blank" rel="noopener noreferrer">File-ShareDir 1.118</a><br><code>cpanm File::ShareDir</code><br><small>確認日：2026-12-31。例のみ検証。</small></p><p>配布物に付属するデータの格納先を探す。</p><pre><code>use File::ShareDir qw(dist_dir);
++use File::Temp qw(tempdir);
++use File::Path qw(make_path);
++my $root = tempdir(CLEANUP =&gt; 1);
++my $dir = &quot;$root/auto/share/dist/Fixture&quot;;
++make_path($dir);
++local @INC = ($root, @INC);
++print dist_dir(&#x27;Fixture&#x27;) eq $dir ? &quot;shared data found\n&quot; : &quot;not found\n&quot;;
++</code></pre><p><small>合成した共有ディレクトリで検証。実際の配布物には読み取り可能なデータが必要。 リポジトリ状況未確認。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/File::ShareDir" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="Term::ReadKey" data-usecase="cli" data-keywords="Read a terminal&#x27;s dimensions 端末の画面サイズを取得する"><div class="tag">用途別候補</div><h3>Term::ReadKey</h3><p class="evidence"><strong>文書・実行例確認済み</strong><br>配布: <a href="https://metacpan.org/release/JSTOWE/TermReadKey-2.38" target="_blank" rel="noopener noreferrer">TermReadKey 2.38</a><br><code>cpanm Term::ReadKey</code><br><small>確認日：2026-12-31。例のみ検証。</small></p><p>端末ハンドルから列数・行数を取得する。</p><pre><code>use Term::ReadKey qw(GetTerminalSize);
++my ($cols, $rows) = GetTerminalSize(*STDIN);
++print &quot;$cols x $rows\n&quot;;
++</code></pre><p><small>端末ハンドルが必要。合成PTYで検証し、実端末・Windowsは未確認。 リポジトリ状況未確認。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Term::ReadKey" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article><article data-module="Module::Load" data-usecase="objects" data-keywords="Load a known module at runtime 実行時に既知のモジュールをロードする"><div class="tag">用途別候補</div><h3>Module::Load</h3><p class="evidence"><strong>文書・実行例確認済み</strong><br>配布: <a href="https://metacpan.org/release/BINGOS/Module-Load-0.40" target="_blank" rel="noopener noreferrer">Module-Load 0.40</a><br><code>cpanm Module::Load</code><br><small>確認日：2026-12-31。例のみ検証。</small></p><p>信頼できる既知のモジュール名を実行時に読み込む。</p><pre><code>use Module::Load;
++load &#x27;File::Spec&#x27;;
++print File::Spec-&gt;catfile(&#x27;a&#x27;, &#x27;b&#x27;), &quot;\n&quot;;
++</code></pre><p><small>信頼できないモジュール名を渡さない。パス区切りはOSに依存する。 リポジトリ状況未確認。</small></p><details class="candidate-evidence"><summary>対応環境・保守状況の根拠</summary><div class="module-facts" data-facts></div></details><a href="https://metacpan.org/pod/Module::Load" target="_blank" rel="noopener noreferrer">MetaCPAN</a></article></div><div class="wider-search"><h3>ほかのモジュールも探す</h3><p>ここでは掲載済みの調査候補を検索します。CPAN全体はMetaCPANで探せます。</p><a data-metacpan href="https://metacpan.org/search" target="_blank" rel="noopener noreferrer">MetaCPANでCPAN全体を検索</a></div><div class="section global-project"><h2>Perlが選ばれる根拠を、世界へ。</h2><p>実用的なPerlの知識を、世界の開発者が使える共有資源へ。再現できる実用例を投稿し、根拠を充実させ、同じデータを自分のツールからも活用できます。</p><div class="project-links"><a href="https://github.com/kawamurashingo/cpan-discovery/issues/3" target="_blank" rel="noopener noreferrer">世界に向けた目標と計画</a><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">実用例を投稿する</a><a href="api/v1/registry.json">公開レジストリJSON</a><a href="https://github.com/kawamurashingo/cpan-discovery/actions/workflows/verify.yml" target="_blank" rel="noopener noreferrer">レシピの自動検証</a></div><details><summary>ツールやサービスから利用する</summary><p><a href="api/v1/registry.json">公開レジストリ</a>には、用途・参照元・確認範囲を持つデータを収録しています。<a href="api/v1/contract.json">データの仕様</a>と<a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/API.md" target="_blank" rel="noopener noreferrer">APIガイド</a>を参照できます。実行確認は、記録された入力と環境を対象にしています。</p></details></div><div class="section"><h2>編集方針</h2><p>信頼性、簡潔さ、用途、互換性、保守状況を個別に調査します。人気や更新頻度だけで品質を判断しません。評価根拠を公開し、誤りは訂正します。</p><p><a href="https://github.com/kawamurashingo/cpan-discovery/blob/main/EDITORIAL.md" target="_blank" rel="noopener noreferrer">編集方針の詳細</a></p></div></section></main><footer>CPAN Discovery · v0.8 preview · <a href="https://github.com/kawamurashingo/cpan-discovery" target="_blank" rel="noopener noreferrer">GitHub</a> · Sister project: <a href="https://cpan-rescue.com/" target="_blank" rel="noopener noreferrer">CPAN Rescue</a></footer></body></html>
+\ No newline at end of file
+diff --git a/tests/candidate-files-terminal.test.cjs b/tests/candidate-files-terminal.test.cjs
+new file mode 100644
+index 0000000..57f92e1
+--- /dev/null
++++ b/tests/candidate-files-terminal.test.cjs
+@@ -0,0 +1,38 @@
++'use strict';
++const test = require('node:test');
++const assert = require('node:assert/strict');
++const fs = require('node:fs');
++const crypto = require('node:crypto');
++const catalog = require('../catalog.js');
++const evidence = require('../catalogue-evidence.json');
++const search = require('../app.js');
++const bundle = require('../evidence/candidate-files-terminal-2026-12-31.json');
++const html = fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
++const hash = code => crypto.createHash('sha256').update(code).digest('hex');
++const decode = s => s.replace(/&(?:amp|lt|gt|quot|#x27);/g, v => ({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&#x27;':"'"}[v]));
++test('candidate examples are exact and bilingual, and observations remain version scoped', () => {
++  for (const r of bundle.reviews) {
++    const entry = catalog.modules.find(m => m.id === r.module);
++    assert.equal(entry.version, r.version);
++    for (const lang of ['en','ja']) {
++      const section = html.split('<section data-lang="'+lang+'"')[1].split('</section>')[0];
++      const card = section.split('<article data-module="'+r.module+'"')[1].split('</article>')[0];
++      const code = decode(card.split('<pre><code>')[1].split('</code></pre>')[0]);
++      assert.equal(code, r.example.code);
++      assert.equal(hash(code), r.example.codeSha256);
++    }
++    for (const o of bundle.observations.filter(o => o.candidate===r.module)) {
++      assert.ok(evidence.observations.some(saved => saved.id===o.id));
++      assert.equal(entry.provenance[o.kind].id,o.id);
++    }
++  }
++});
++test('four modules have distinct purpose filters, and repository unknowns remain unknown', () => {
++  const ids = purpose => search.search(catalog.modules,{purpose},catalog).map(m=>m.id).sort();
++  assert.deepEqual(ids('locations'),['File::HomeDir','File::ShareDir']);
++  assert.deepEqual(ids('terminal'),['Term::ReadKey']);
++  assert.deepEqual(ids('loading'),['Module::Load','Module::Runtime']);
++  assert.deepEqual(ids('roles'),['Role::Tiny']);
++  for(const purpose of ['locations','terminal','loading','roles'])assert.equal(search.fromURL(search.toURL('https://example.org/discovery/',{purpose,lang:'ja'})).purpose,purpose);
++  for(const r of bundle.reviews)assert.equal(catalog.modules.find(m=>m.id===r.module).provenance.repository.status,'unavailable');
++});
+diff --git a/tests/candidate-five.test.cjs b/tests/candidate-five.test.cjs
+index 5f20deb..35c128b 100644
+--- a/tests/candidate-five.test.cjs
++++ b/tests/candidate-five.test.cjs
+@@ -29,7 +29,8 @@ test('candidate examples are exact and bilingual, and observations remain versio
+ });
+ test('new object and testing groups are reachable and existing directory topic includes copy', () => {
+   const ids = purpose => search.search(catalog.modules,{purpose},catalog).map(m=>m.id).sort();
+-  assert.deepEqual(ids('objects'),['Module::Runtime','Role::Tiny']);
++  assert.ok(ids('objects').includes('Module::Runtime'));
++  assert.ok(ids('objects').includes('Role::Tiny'));
+   assert.ok(ids('testing').includes('Test::Deep'));
+   assert.ok(ids('directories').includes('File::Copy::Recursive'));
+   for (const purpose of ['objects','testing']) {
+diff --git a/ui/module-comparison.js b/ui/module-comparison.js
+index 4490f71..37e535b 100644
+--- a/ui/module-comparison.js
++++ b/ui/module-comparison.js
+@@ -69,7 +69,11 @@ const DiscoveryComparison = (() => {
+     ["Test::Fatal","例外を捕捉して内容を確認する","Capture an exception and inspect it"],
+     ["Test::Warnings","警告を捕捉して期待値と比較する","Capture and assert warnings"],
+     ["Test::Exception","例外発生をパターンで検証する","Assert that an exception matches a pattern"],
+-    ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"]
++    ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"],
++    ["File::HomeDir","OSに応じたユーザーのホームディレクトリを取得する","Find the user’s home directory across supported operating systems"],
++    ["File::ShareDir","インストール済みの配布物に付属するデータを探す","Find data shipped with an installed distribution"],
++    ["Term::ReadKey","対話型CLIの端末サイズやキー入力を扱う","Work with terminal dimensions and input"],
++    ["Module::Load","モジュール名から読み込む。クラスの返却が不要な場合","Load a known module by name when a returned class name is unnecessary"]
+   ].map(([id,ja,en])=>[id,[ja,en]]));
+   const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);
+   function choices(entries, state, verdict) {
