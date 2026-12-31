@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Getopt::Long",
+    "distribution": "Getopt-Long",
+    "version": "2.58",
+    "retrievedAt": "2026-12-24T22:22:48.466Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/sciurius/perl-Getopt-Long",
+        "retrievedAt": "2026-12-24T22:22:46.805Z",
+        "sha256": "01d2d99774d7550ff65b4024d725229d21275c8b9f963627711b5179a9826ec6",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/sciurius/perl-Getopt-Long/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:22:48.466Z",
+        "sha256": "e35b6645072d85965fb68f3f74b03e0100d61609167f19aa0f4657da7ab4479f",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/sciurius/perl-Getopt-Long",
+      "archived": false,
+      "commit": "7dd2993de2f5d1334434a9d3a4b42a733955a502",
+      "committedAt": "2026-08-20T17:59:31Z"
+    },
+    "dataSha256": "010348f8c088f847d80d5009a439dc247e86c9584cb2a56adef4b22788f40d85",
+    "id": "41d47c88c9a0f34bf515105aa27e7dd2ffd840e6d3a9d97101b49e2e56b50b8e"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Spreadsheet::Read",
+    "distribution": "Spreadsheet-Read",
+    "version": "0.95",
+    "retrievedAt": "2026-12-29T09:24:32.459Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/HMBRAND/Spreadsheet-Read-0.95",
+        "retrievedAt": "2026-12-29T09:24:32.459Z",
+        "sha256": "b58cfeb7f23577baa5014acf97331b68edd5bc866e88977a3a20715d75c76be5",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Spreadsheet-Read",
+      "version": "0.95",
+      "name": "Spreadsheet-Read-0.95",
+      "releasedAt": "2026-01-25T12:39:53Z",
+      "declaredPerl": "5.008001",
+      "minimumPerl": "5.8.1"
+    },
+    "dataSha256": "3f874f6822edfff98c3b8427e9f400b2d9a1edbc3e8fd23527fb57acfd08af8e",
+    "id": "0b9464adb08f49d094cfb1b376b3262f30af86b83182ddf744d6cf1c639629b1"
+  }
+}

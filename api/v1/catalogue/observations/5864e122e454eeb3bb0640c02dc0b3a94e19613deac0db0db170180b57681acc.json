@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::Path",
+    "distribution": "File-Path",
+    "version": "2.24",
+    "retrievedAt": "2026-12-28T21:34:43.157Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/JKEENAN/File-Path-2.24",
+        "retrievedAt": "2026-12-28T21:34:43.157Z",
+        "sha256": "4e950fe2a17dd611d87721a51916dea7af2e0ab528d928873dbca2a4b0de5dbb",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "File-Path",
+      "version": "2.24",
+      "name": "File-Path-2.24",
+      "releasedAt": "2026-12-19T11:32:00Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "110c63c055c8d48bf8949bcc850330749a23287b73510a7cc5fd4fe6327058c8",
+    "id": "5864e122e454eeb3bb0640c02dc0b3a94e19613deac0db0db170180b57681acc"
+  }
+}

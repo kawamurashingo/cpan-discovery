@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Getopt::Long",
+    "distribution": "Getopt-Long",
+    "version": "2.58",
+    "retrievedAt": "2026-12-28T21:34:17.686Z",
+    "options": {
+      "since": "2026-09-29T21:33:49.268Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Getopt-Long/2.58?since=2026-09-29T21%3A33%3A49.268Z",
+        "retrievedAt": "2026-12-28T21:34:17.686Z",
+        "sha256": "335bb5cc4b6849a1e9b7fd99c860dc05bd111681230e874548f8f525aef7cc8a",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-29T21:33:49.268Z",
+      "total": 303,
+      "counts": {
+        "pass": 303,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "c8560374-02e1-11f2-a8b1-bc74306c8e79",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T17:11:00Z"
+        },
+        {
+          "guid": "a90e6324-02d9-11f2-a828-9e6a606b0016",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-28T16:13:00Z"
+        },
+        {
+          "guid": "c324d86e-02d5-11f2-b1e5-d74334e111bc",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T15:45:00Z"
+        },
+        {
+          "guid": "b2add908-02d1-11f2-ba8f-c3f4d82703f5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T15:16:00Z"
+        },
+        {
+          "guid": "dc8dfe1c-02ca-11f2-9643-8614fe164a9f",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T14:27:00Z"
+        },
+        {
+          "guid": "3865c7c6-02c4-11f2-8214-a1c0e7a3112e",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T13:40:00Z"
+        },
+        {
+          "guid": "0d993fba-0228-11f2-a90c-c99abf09ddfc",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T19:02:00Z"
+        },
+        {
+          "guid": "34ffb6fd-7295-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-26T19:30:00Z"
+        },
+        {
+          "guid": "0b06267b-7294-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-26T19:22:00Z"
+        },
+        {
+          "guid": "40cd5d48-727f-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-26T16:53:00Z"
+        },
+        {
+          "guid": "0db6b4ec-726e-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-26T14:50:00Z"
+        },
+        {
+          "guid": "dde08ea6-726a-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-26T14:27:00Z"
+        },
+        {
+          "guid": "b419950c-725f-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-26T13:07:00Z"
+        },
+        {
+          "guid": "660521d9-7253-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-26T11:39:00Z"
+        },
+        {
+          "guid": "1e48ceb8-724d-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-26T10:54:00Z"
+        },
+        {
+          "guid": "cd7aeda3-7246-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-26T10:09:00Z"
+        },
+        {
+          "guid": "29b88703-7246-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-26T10:04:00Z"
+        },
+        {
+          "guid": "c1946a21-7241-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-26T09:32:00Z"
+        },
+        {
+          "guid": "e62eb48a-7240-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-26T09:26:00Z"
+        },
+        {
+          "guid": "69f65621-723e-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-26T09:09:00Z"
+        },
+        {
+          "guid": "ff2a9a3c-723b-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-26T08:51:00Z"
+        },
+        {
+          "guid": "bc3570c3-722b-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-26T06:55:00Z"
+        },
+        {
+          "guid": "81fed598-0022-11f2-90ff-ef3d09530fd4",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T05:17:00Z"
+        },
+        {
+          "guid": "40ac0688-ff23-11f1-86be-be65dff0f42a",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-23T22:50:00Z"
+        },
+        {
+          "guid": "497e895a-fe58-11f1-8025-be42a8035b53",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-22T22:37:00Z"
+        },
+        {
+          "guid": "dff0af86-fe57-11f1-8e69-d1b264c56748",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-22T22:34:00Z"
+        },
+        {
+          "guid": "c1256f16-fe56-11f1-800d-fe443270e0d4",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-22T22:26:00Z"
+        },
+        {
+          "guid": "63a41a06-fde1-11f1-9ebd-cb55da8b5a9f",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.18.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-22T08:26:00Z"
+        },
+        {
+          "guid": "47066914-fd6c-11f1-919a-c1d84f300765",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-21T18:28:00Z"
+        },
+        {
+          "guid": "9b1839dc-fd68-11f1-acab-b654d45527e7",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-21T18:01:00Z"
+        },
+        {
+          "guid": "c09ebdba-fd5f-11f1-82e2-9c3bad659b29",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-21T16:58:00Z"
+        },
+        {
+          "guid": "4f010876-fd54-11f1-a484-da4829ca0e09",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-21T15:36:00Z"
+        },
+        {
+          "guid": "dd46a964-fd32-11f1-baa7-ced3a782d818",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-21T11:37:00Z"
+        },
+        {
+          "guid": "1f9e2620-fd24-11f1-a9f3-8a5152d147f8",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-21T09:51:00Z"
+        },
+        {
+          "guid": "8a5d7b68-fce4-11f1-8466-a5200ea58e05",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T02:16:00Z"
+        },
+        {
+          "guid": "09870974-fcde-11f1-b13e-fd5348ed20ed",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-21T01:29:00Z"
+        },
+        {
+          "guid": "e9533260-fcc7-11f1-b8f2-d166febae51f",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T22:51:00Z"
+        },
+        {
+          "guid": "8ca0db26-fc0e-11f1-afea-e0e64f705cd9",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T00:44:00Z"
+        },
+        {
+          "guid": "28ab0b2e-fc0d-11f1-9a2a-c71f8df2d62d",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T00:34:00Z"
+        },
+        {
+          "guid": "81da9c7e-fbcb-11f1-a969-85c8eae05890",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-19T16:44:00Z"
+        },
+        {
+          "guid": "2393a760-fbc0-11f1-bdc9-9039726b8764",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-19T15:23:00Z"
+        },
+        {
+          "guid": "831b1d38-fbb3-11f1-9d0f-8c53418f48d4",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-19T13:53:00Z"
+        },
+        {
+          "guid": "27503efe-fba7-11f1-b331-ea8c2bf06861",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-19T12:24:00Z"
+        },
+        {
+          "guid": "6c6f9a96-fb9a-11f1-804d-b9a84f6901bf",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-19T10:53:00Z"
+        },
+        {
+          "guid": "2fb62b0c-fb8f-11f1-91d1-c3ce9ce05447",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-19T09:33:00Z"
+        },
+        {
+          "guid": "001f9b9c-fb37-11f1-842e-e36cb405889a",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-18T23:01:00Z"
+        },
+        {
+          "guid": "6137ad60-fb2e-11f1-998a-f24839a3be48",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-18T22:00:00Z"
+        },
+        {
+          "guid": "3d860d56-fb26-11f1-a2ff-ebe5864049b8",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-18T21:01:00Z"
+        },
+        {
+          "guid": "796fe6d6-fb1f-11f1-aa3a-8ee9a13c358c",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-18T20:13:00Z"
+        },
+        {
+          "guid": "5b36abde-fb18-11f1-bec8-a135de554efc",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-18T19:22:00Z"
+        },
+        {
+          "guid": "21302020-fb11-11f1-8930-8ced4c0cd94d",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-18T18:30:00Z"
+        },
+        {
+          "guid": "03343e3f-7035-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T23:29:00Z"
+        },
+        {
+          "guid": "4f55b348-7032-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T23:10:00Z"
+        },
+        {
+          "guid": "b33e2a66-7031-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T23:05:00Z"
+        },
+        {
+          "guid": "875c121e-7030-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-17T22:57:00Z"
+        },
+        {
+          "guid": "af1550fb-702a-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T22:15:00Z"
+        },
+        {
+          "guid": "e0f13f8a-7028-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T22:02:00Z"
+        },
+        {
+          "guid": "c19d9a1e-7027-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T21:54:00Z"
+        },
+        {
+          "guid": "5ab87754-7026-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T21:44:00Z"
+        },
+        {
+          "guid": "336fd7bb-7026-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Getopt-Long",
+          "version": "2.58",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T21:43:00Z"
+        }
+      ]
+    },
+    "dataSha256": "04dc732c3000996a62de16021b54d77d2fe8e6e582cb511f79ba61a6002b4c6c",
+    "id": "d397d810e44dfe735e7cb0f885fe46ec4c1c3b0292e0c290105c7463bb4525b7"
+  }
+}

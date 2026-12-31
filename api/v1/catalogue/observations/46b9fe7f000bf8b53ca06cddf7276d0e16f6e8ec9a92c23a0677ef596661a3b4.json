@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Data::Printer",
+    "distribution": "Data-Printer",
+    "version": "1.002001",
+    "retrievedAt": "2026-12-06T04:47:32.449Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/garu/Data-Printer",
+        "retrievedAt": "2026-12-06T04:47:32.130Z",
+        "sha256": "81310d02e6084bcb645d117134ce027e90e8c840e2758cd06625c33fdbdf8a09",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/garu/Data-Printer/commits?per_page=1",
+        "retrievedAt": "2026-12-06T04:47:32.449Z",
+        "sha256": "cf7c17e5887a73033535c3bc1242a7b382e83a837301b940dd402802735a092e",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/garu/Data-Printer",
+      "archived": false,
+      "commit": "379f0cecc3c1ec0bfb10b38b780f940bb2865c66",
+      "committedAt": "2024-07-30T15:54:07Z"
+    },
+    "dataSha256": "dd35de1a4bf499727205063213d0fa15f9e5eb99eed344abb2017a96d8f02dd2",
+    "id": "46b9fe7f000bf8b53ca06cddf7276d0e16f6e8ec9a92c23a0677ef596661a3b4"
+  }
+}

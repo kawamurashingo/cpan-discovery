@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Encode",
+    "distribution": "Encode",
+    "version": "3.25",
+    "retrievedAt": "2026-12-28T21:34:48.533Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DANKOGAI/Encode-3.25",
+        "retrievedAt": "2026-12-28T21:34:48.533Z",
+        "sha256": "d1bbc2a1d67a4dd8909a2f2fdaa97714717976d90e8feac130a405d4caf29597",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Encode",
+      "version": "3.25",
+      "name": "Encode-3.25",
+      "releasedAt": "2026-10-26T02:05:59Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "26138acf0ddd8444ff7878c579d973b96a888e89f03630c6183047ee760ca026",
+    "id": "5aeea7e8c1d4455132d1c712b38da442cfeee8069b28ad7a2d8110df477fb8dc"
+  }
+}

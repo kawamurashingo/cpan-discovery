@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Time::Piece",
+    "distribution": "Time-Piece",
+    "version": "1.41",
+    "retrievedAt": "2026-12-24T22:23:20.745Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ESAYM/Time-Piece-1.41",
+        "retrievedAt": "2026-12-24T22:23:20.745Z",
+        "sha256": "596d3bac334f94dbf46908631581c078999cca9ea534c9d5617425908e27541e",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Time-Piece",
+      "version": "1.41",
+      "name": "Time-Piece-1.41",
+      "releasedAt": "2025-11-12T22:41:26Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "467a9c0430663fbf9eb5e93ad863f7af71ff5f8cfc36bf47ec7e1c6845e0f236",
+    "id": "43a20999bcb1985d441e73aa23cf0d31ea517b3c7fdce2e88da331a00dbf7d4e"
+  }
+}

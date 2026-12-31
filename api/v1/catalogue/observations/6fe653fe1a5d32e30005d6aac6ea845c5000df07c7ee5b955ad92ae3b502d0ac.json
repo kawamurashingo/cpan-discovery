@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Text::CSV_XS",
+    "distribution": "Text-CSV_XS",
+    "version": "1.65",
+    "retrievedAt": "2026-12-29T09:04:33.529Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/HMBRAND/Text-CSV_XS-1.65",
+        "retrievedAt": "2026-12-29T09:04:33.529Z",
+        "sha256": "712ac10b19dc91437157093b07e2613ff35cf87eae178461e5d584f734a6e972",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Text-CSV_XS",
+      "version": "1.65",
+      "name": "Text-CSV_XS-1.65",
+      "releasedAt": "2026-10-15T08:02:41Z",
+      "declaredPerl": "5.008001",
+      "minimumPerl": "5.8.1"
+    },
+    "dataSha256": "350883da157f7f5f9ac76c5f29d33f274d6c1e193f20352c56e760e8ac13d00a",
+    "id": "6fe653fe1a5d32e30005d6aac6ea845c5000df07c7ee5b955ad92ae3b502d0ac"
+  }
+}

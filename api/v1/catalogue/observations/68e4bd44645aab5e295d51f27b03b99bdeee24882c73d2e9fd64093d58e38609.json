@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Data::Printer",
+    "distribution": "Data-Printer",
+    "version": "1.002001",
+    "retrievedAt": "2026-12-06T04:47:40.113Z",
+    "options": {
+      "since": "2026-09-07T04:47:18.136Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Data-Printer/1.002001?since=2026-09-07T04%3A47%3A18.136Z",
+        "retrievedAt": "2026-12-06T04:47:40.113Z",
+        "sha256": "44c7b064253b47bca21de1be1792f4b5d39c839d523163b04b35e988f4cc5d83",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-07T04:47:18.136Z",
+      "total": 237,
+      "counts": {
+        "pass": 236,
+        "fail": 1,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "a5c7c314-ef9b-11f1-8893-a28a067ea948",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-04T04:32:00Z"
+        },
+        {
+          "guid": "de27564a-ef8a-11f1-a6cb-e4aecaf5a204",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-12-04T02:31:00Z"
+        },
+        {
+          "guid": "5e9062d2-ef8a-11f1-9708-983174b1cecd",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-04T02:28:00Z"
+        },
+        {
+          "guid": "dc368912-ef6e-11f1-8b71-d12c37fb90e9",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-03T23:11:00Z"
+        },
+        {
+          "guid": "e7b657ec-edd7-11f1-8007-922fb44819cd",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-01T22:38:00Z"
+        },
+        {
+          "guid": "0d203526-ecdd-11f1-a73a-904e9344787a",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-30T16:42:00Z"
+        },
+        {
+          "guid": "c254acac-ecdc-11f1-bfb0-a156498bbb5c",
+          "grade": "fail",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.44.0",
+          "os": "gnu",
+          "architecture": "x86_64-gnu-thread-multi",
+          "reportedAt": "2026-11-30T16:40:00Z"
+        },
+        {
+          "guid": "1cddf670-ec3c-11f1-ab9a-af53926201d5",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-11-29T21:30:00Z"
+        },
+        {
+          "guid": "2ad25f0c-eab4-11f1-af2f-a668b85f2aae",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-27T22:44:00Z"
+        },
+        {
+          "guid": "7d654ad2-eaae-11f1-b8a1-b5743dc62aec",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-11-27T22:04:00Z"
+        },
+        {
+          "guid": "741b8428-eaa9-11f1-a152-c9320e2e72a8",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-11-27T21:28:00Z"
+        },
+        {
+          "guid": "7f9b419a-eaa3-11f1-83be-fb07dba0f1e8",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-11-27T20:45:00Z"
+        },
+        {
+          "guid": "77670186-ea9d-11f1-99ac-ff6753224457",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-11-27T20:02:00Z"
+        },
+        {
+          "guid": "db6455d6-ea97-11f1-9515-b461d8ef5780",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-27T19:22:00Z"
+        },
+        {
+          "guid": "a77bd2df-730c-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-11-27T18:18:00Z"
+        },
+        {
+          "guid": "22d49b9c-730c-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-11-27T18:15:00Z"
+        },
+        {
+          "guid": "2a9b4222-730c-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-11-27T18:15:00Z"
+        },
+        {
+          "guid": "04475403-730c-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-11-27T18:14:00Z"
+        },
+        {
+          "guid": "1aec19eb-730c-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-11-27T18:14:00Z"
+        },
+        {
+          "guid": "9e9c86c9-730b-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-27T18:11:00Z"
+        },
+        {
+          "guid": "ac901a59-730b-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-11-27T18:11:00Z"
+        },
+        {
+          "guid": "6ef523e9-730b-1014-a0dc-b8a72b1fa8d0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.4",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-11-27T18:09:00Z"
+        },
+        {
+          "guid": "c3c2e6e0-e90c-11f1-8743-b443ea3120df",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-25T20:14:00Z"
+        },
+        {
+          "guid": "0571d25c-e90a-11f1-84ad-935d9853dda7",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-11-25T19:54:00Z"
+        },
+        {
+          "guid": "1ba9f3c4-7181-1014-ae5e-df2684886864",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.4",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-25T19:07:00Z"
+        },
+        {
+          "guid": "3301886b-7181-1014-ae5e-df2684886864",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.4",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-11-25T19:07:00Z"
+        },
+        {
+          "guid": "8cb19a20-e8ee-11f1-8682-9654d7611d2a",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-11-25T16:37:00Z"
+        },
+        {
+          "guid": "d8346d60-e6c3-11f1-957a-d43eef808624",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-22T22:27:00Z"
+        },
+        {
+          "guid": "3d5b3f96-e699-11f1-8849-1bf66d8775ea",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T17:22:00Z"
+        },
+        {
+          "guid": "556984e7-6efd-1014-9264-8b04cff52709",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-11-22T14:19:00Z"
+        },
+        {
+          "guid": "dcb04396-e5d3-11f1-86b9-c1e8951faa3c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-21T17:49:00Z"
+        },
+        {
+          "guid": "760b409e-e530-11f1-b94d-65276e8775ea",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T22:19:00Z"
+        },
+        {
+          "guid": "7a638e80-e530-11f1-b94d-65276e8775ea",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T22:19:00Z"
+        },
+        {
+          "guid": "42189da8-e4e6-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.10.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T13:28:00Z"
+        },
+        {
+          "guid": "9c359c9e-e4e3-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T13:09:00Z"
+        },
+        {
+          "guid": "6a659446-e4e1-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.14.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T12:53:00Z"
+        },
+        {
+          "guid": "411f09f8-e461-11f1-8523-e17296918b89",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-19T21:36:00Z"
+        },
+        {
+          "guid": "f39855ea-e456-11f1-b39e-8124cf6cfe26",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-11-19T20:22:00Z"
+        },
+        {
+          "guid": "c91403c0-e445-11f1-b87a-cf1a51f0b673",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-11-19T18:19:00Z"
+        },
+        {
+          "guid": "cd7c0d36-e43b-11f1-98db-b9a73b36334d",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-11-19T17:08:00Z"
+        },
+        {
+          "guid": "8194f186-e435-11f1-9ac4-8b288c4c99ec",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-19T16:23:00Z"
+        },
+        {
+          "guid": "94d53958-e431-11f1-9ad2-a25cbab64aa4",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-11-19T15:55:00Z"
+        },
+        {
+          "guid": "e5e42d20-e429-11f1-abbf-87bc067bb642",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-19T15:00:00Z"
+        },
+        {
+          "guid": "452195be-e427-11f1-8483-9a410b9d511f",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-19T14:41:00Z"
+        },
+        {
+          "guid": "23b211bc-e394-11f1-b1b8-f1b08e4cff3d",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-18T21:08:00Z"
+        },
+        {
+          "guid": "49a28f9c-e2bc-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.8.9",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-17T19:22:00Z"
+        },
+        {
+          "guid": "8256ac70-e248-11f1-acb0-bde3028e5cea",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-17T05:34:00Z"
+        },
+        {
+          "guid": "fa935848-e237-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.16.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-17T03:35:00Z"
+        },
+        {
+          "guid": "8f07c596-e147-11f1-91d2-8c8c8910e0a5",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-15T22:54:00Z"
+        },
+        {
+          "guid": "6ad253c4-e0e5-11f1-9fa4-8d8a72a70ce0",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-15T11:12:00Z"
+        },
+        {
+          "guid": "ef443bbe-dfe5-11f1-a517-a5e435bceb3e",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T04:43:00Z"
+        },
+        {
+          "guid": "4ed83e3c-dfe5-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.18.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T04:38:00Z"
+        },
+        {
+          "guid": "c90bbfe4-dfd6-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T02:55:00Z"
+        },
+        {
+          "guid": "8f6a89c4-dfd0-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T02:10:00Z"
+        },
+        {
+          "guid": "e9b792ca-dfc9-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.26.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T01:22:00Z"
+        },
+        {
+          "guid": "b56e39ac-dfc3-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T00:38:00Z"
+        },
+        {
+          "guid": "b4eac1fe-dfbd-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-13T23:55:00Z"
+        },
+        {
+          "guid": "402108ec-dfb8-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-13T23:16:00Z"
+        },
+        {
+          "guid": "e589a468-dfb0-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-13T22:23:00Z"
+        },
+        {
+          "guid": "2d01ec6c-dfaa-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Data-Printer",
+          "version": "1.002001",
+          "perl": "5.36.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-13T21:35:00Z"
+        }
+      ]
+    },
+    "dataSha256": "09041475b6b7480c5ab50244a8e2aba3fb6cf260af9cfd14a7d546c63a0712c9",
+    "id": "68e4bd44645aab5e295d51f27b03b99bdeee24882c73d2e9fd64093d58e38609"
+  }
+}

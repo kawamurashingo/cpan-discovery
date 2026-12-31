@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Text::Unidecode",
+    "distribution": "Text-Unidecode",
+    "version": "1.30",
+    "retrievedAt": "2026-12-29T09:24:19.092Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/SBURKE/Text-Unidecode-1.30",
+        "retrievedAt": "2026-12-29T09:24:19.092Z",
+        "sha256": "b8913f0b55b578439e7f2ec7188f3e1f797e136442ba730049ceb258d475e123",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Text-Unidecode",
+      "version": "1.30",
+      "name": "Text-Unidecode-1.30",
+      "releasedAt": "2016-11-26T12:14:32Z",
+      "declaredPerl": "5.008",
+      "minimumPerl": "5.8.0"
+    },
+    "dataSha256": "adb87db56bfdf7e76b04efbe0ff51600596aac8b90497d0a11463e3c5f5374f0",
+    "id": "68a42a5fd90ee3739b3e82164dd347e6d90d36bf376a81aa74af3c9f9357ac39"
+  }
+}

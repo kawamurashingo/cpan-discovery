@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Test::Deep",
+    "distribution": "Test-Deep",
+    "version": "1.205",
+    "retrievedAt": "2026-12-30T06:03:28.312Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/RJBS/Test-Deep-1.205",
+        "retrievedAt": "2026-12-30T06:03:28.312Z",
+        "sha256": "be807fd745a1dc22e85cc11c3467516eaefdd552758b4e659f69236382abed1d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Test-Deep",
+      "version": "1.205",
+      "name": "Test-Deep-1.205",
+      "releasedAt": "2025-04-01T15:02:44Z",
+      "declaredPerl": "5.012",
+      "minimumPerl": "5.12.0"
+    },
+    "dataSha256": "5de4490f94240e484ceec32da77bbc82c2d233e6a96c636712b601a6d6a1b095",
+    "id": "fef309b29a7ef4a2176cacc9e64c429fd9598ec78b6a3c86ac5cabc1e8b5f224"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "HTTP::API::Core",
+    "distribution": "HTTP-API-Core",
+    "version": "1.20",
+    "retrievedAt": "2026-12-28T23:14:44.778Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/kawamurashingo/HTTP-API-Core",
+        "retrievedAt": "2026-12-28T23:14:41.372Z",
+        "sha256": "a29537c2b8a9ef1fd55331c287803f93c7316922cf6abd14e75cb398a51c4cef",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/kawamurashingo/HTTP-API-Core/commits?per_page=1",
+        "retrievedAt": "2026-12-28T23:14:44.778Z",
+        "sha256": "623e16532255f47f6b6c98a7459a8cfa6df91e483b4bb56ebf07865facee241a",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/kawamurashingo/HTTP-API-Core",
+      "archived": false,
+      "commit": "1389cc36a94f83d70d23192e98fdde1164e238f5",
+      "committedAt": "2026-12-26T01:05:39Z"
+    },
+    "dataSha256": "358842ed3d8a47c4c065062d1880e73f739f444893f21616f8c0e7455499de79",
+    "id": "6d8f6c2f67fb5a9c7f377cd6416e55019f1cef951d6569d847d8612706e8a8f5"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "cpan-discovery-execution-report",
+  "checkedAt": "2026-12-05T23:39:00.062Z",
+  "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+  "result": "passed",
+  "environment": {
+    "architecture": "x86_64-linux",
+    "modules": {
+      "Data::Dumper": "2.189",
+      "HTTP::Tiny": "0.096",
+      "Text::CSV_PP": "2.06"
+    },
+    "os": "linux",
+    "perl": "v5.40.5"
+  },
+  "testExitCode": 0,
+  "signal": null,
+  "scope": "Published recipe examples and registry/search tests; HTTP uses loopback fixtures. No public HTTPS, full distribution matrix or production workload claim.",
+  "recipes": [
+    {
+      "id": "csv",
+      "module": "Text::CSV_PP",
+      "codeSha256": "257fe0f4aabb05b50e1f1b3b05f1f14d4c6ff99e21a31e8695f8e26ec479fb84",
+      "protocol": "script-output-v1",
+      "result": "passed"
+    },
+    {
+      "id": "http",
+      "module": "HTTP::Tiny",
+      "codeSha256": "2980c184f4a1820e7ac51d0b671610dec18807609033bf7acfece05ed6ddf0e4",
+      "protocol": "http-fixture-v1",
+      "result": "passed"
+    },
+    {
+      "id": "inspect",
+      "module": "Data::Dumper",
+      "codeSha256": "78aa7f339d9c351260dc52ced8937fdbd4b789c19df5d1da80b30d68e5b6e6d9",
+      "protocol": "script-output-v1",
+      "result": "passed"
+    }
+  ]
+}

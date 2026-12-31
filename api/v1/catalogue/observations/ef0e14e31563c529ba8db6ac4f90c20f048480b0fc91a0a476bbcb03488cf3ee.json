@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Module::Runtime",
+    "distribution": "Module-Runtime",
+    "version": "0.018",
+    "retrievedAt": "2026-12-30T06:03:19.926Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/haarg/Module-Runtime",
+        "retrievedAt": "2026-12-30T06:03:19.413Z",
+        "sha256": "cbf5d26fbb0baa0107e3e6bae421a1bca2491d1b7ea3c8a38f32b96f0b14424b",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/haarg/Module-Runtime/commits?per_page=1",
+        "retrievedAt": "2026-12-30T06:03:19.926Z",
+        "sha256": "370db8b6ea3f4f800ccd877b64d3b1a8596e51b07c6f3ce98379e20cee92ab52",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/haarg/Module-Runtime",
+      "archived": false,
+      "commit": "5cd6e48acb59c29af10fa56a6ab4c201ebeb4c18",
+      "committedAt": "2025-04-21T12:13:00Z"
+    },
+    "dataSha256": "40d0238a4bea34b3469c9b47cd374d5b56941f28935bb0285ff7f5b858e6f80c",
+    "id": "ef0e14e31563c529ba8db6ac4f90c20f048480b0fc91a0a476bbcb03488cf3ee"
+  }
+}

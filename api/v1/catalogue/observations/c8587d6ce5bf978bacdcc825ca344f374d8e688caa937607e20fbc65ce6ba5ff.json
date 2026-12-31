@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Test::Exception",
+    "distribution": "Test-Exception",
+    "version": "0.43",
+    "retrievedAt": "2026-12-30T12:00:56.782Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/EXODIST/Test-Exception-0.43",
+        "retrievedAt": "2026-12-30T12:00:56.782Z",
+        "sha256": "6f8840a6ac53cd79b2480fec71fe3dd72d168866e746b6581457144e4286957d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Test-Exception",
+      "version": "0.43",
+      "name": "Test-Exception-0.43",
+      "releasedAt": "2015-12-29T19:55:14Z",
+      "declaredPerl": "5.006001",
+      "minimumPerl": "5.6.1"
+    },
+    "dataSha256": "a4c1ff97a17c665b824f81ad806c611f3a3bbd65d7552ffd959ee333f25000a4",
+    "id": "c8587d6ce5bf978bacdcc825ca344f374d8e688caa937607e20fbc65ce6ba5ff"
+  }
+}

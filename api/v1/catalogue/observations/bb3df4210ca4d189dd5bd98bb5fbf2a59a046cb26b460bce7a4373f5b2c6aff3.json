@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "HTTP::API::Core",
+    "distribution": "HTTP-API-Core",
+    "version": "1.20",
+    "retrievedAt": "2026-12-28T23:14:37.357Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/SHINGO/HTTP-API-Core-1.20",
+        "retrievedAt": "2026-12-28T23:14:37.357Z",
+        "sha256": "b0eb86c390e40678d93985c9486063d7dbe56404a73903d82d3214538c69f6ab",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "HTTP-API-Core",
+      "version": "1.20",
+      "name": "HTTP-API-Core-1.20",
+      "releasedAt": "2026-12-26T00:59:03Z",
+      "declaredPerl": "5.008008",
+      "minimumPerl": "5.8.8"
+    },
+    "dataSha256": "95424694ff6c7abbc81f4f9b780c2601f0d92264a45b031bf17c284d17da5b7e",
+    "id": "bb3df4210ca4d189dd5bd98bb5fbf2a59a046cb26b460bce7a4373f5b2c6aff3"
+  }
+}

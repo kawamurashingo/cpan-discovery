@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Test::Exception",
+    "distribution": "Test-Exception",
+    "version": "0.43",
+    "retrievedAt": "2026-12-30T12:01:11.670Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/Test-More/test-exception",
+        "retrievedAt": "2026-12-30T12:01:11.223Z",
+        "sha256": "baef5a29c2f5ff52e28e453a0ac3b7572eeca464cceba559d53c39219f65f7a0",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/Test-More/test-exception/commits?per_page=1",
+        "retrievedAt": "2026-12-30T12:01:11.670Z",
+        "sha256": "0f892e65d6d76b8d0dd0cec0c9b5f65f55d2ef73f08d722bf904d627dc5ef78f",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/Test-More/test-exception",
+      "archived": false,
+      "commit": "d7484b96cd352518945585ced54d4453e1389192",
+      "committedAt": "2016-04-13T19:52:51Z"
+    },
+    "dataSha256": "ca3e6541c174d8585be3fd4f8aa77f0abbd94bae6489881b6bb0b79ce86981b9",
+    "id": "73d17b6f5807d1c95573ad82a020348d0a25745f1c8c706f8a0a4ad852e7fb8c"
+  }
+}

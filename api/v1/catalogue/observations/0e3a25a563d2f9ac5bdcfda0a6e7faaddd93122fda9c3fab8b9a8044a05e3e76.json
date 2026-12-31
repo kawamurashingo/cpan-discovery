@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "JQ::Lite",
+    "distribution": "JQ-Lite",
+    "version": "3.03",
+    "retrievedAt": "2026-12-28T23:14:18.998Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/SHINGO/JQ-Lite-3.03",
+        "retrievedAt": "2026-12-28T23:14:18.998Z",
+        "sha256": "7aafcd6bda002f1a799dae33a7b4af0a48edf21c3771fe5bac4f0c1c5b2a64dc",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "JQ-Lite",
+      "version": "3.03",
+      "name": "JQ-Lite-3.03",
+      "releasedAt": "2026-12-19T00:13:47Z",
+      "declaredPerl": "5.014",
+      "minimumPerl": "5.14.0"
+    },
+    "dataSha256": "2db5d194262b56b634652d0d8e2136b375dc0d92c71cf4a0af93cdf14ec782c0",
+    "id": "0e3a25a563d2f9ac5bdcfda0a6e7faaddd93122fda9c3fab8b9a8044a05e3e76"
+  }
+}

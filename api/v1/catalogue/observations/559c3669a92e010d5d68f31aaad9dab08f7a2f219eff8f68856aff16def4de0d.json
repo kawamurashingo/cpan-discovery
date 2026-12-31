@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "URI",
+    "distribution": "URI",
+    "version": "5.40",
+    "retrievedAt": "2026-12-24T22:22:27.501Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/libwww-perl/URI",
+        "retrievedAt": "2026-12-24T22:22:25.359Z",
+        "sha256": "54355f9036e902f4985f182ccedd009a56455ed865ae16d59d2aae5b7a0a8bb2",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/libwww-perl/URI/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:22:27.501Z",
+        "sha256": "02c26db901494309ffb47790b2d605992516d73e185e741a71aee98db53d13fc",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/libwww-perl/URI",
+      "archived": false,
+      "commit": "6a350b3473b032c2ef61cdbedd6966f74f7e985f",
+      "committedAt": "2026-10-19T19:57:30Z"
+    },
+    "dataSha256": "5d091a0c098f82d0703f92a7652561c6f45271b28b4162697d0066b1510b2be8",
+    "id": "559c3669a92e010d5d68f31aaad9dab08f7a2f219eff8f68856aff16def4de0d"
+  }
+}

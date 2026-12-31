@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Text::CSV_PP",
+    "distribution": "Text-CSV",
+    "version": "2.06",
+    "retrievedAt": "2026-12-06T04:47:49.136Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/makamaka/Text-CSV",
+        "retrievedAt": "2026-12-06T04:47:48.839Z",
+        "sha256": "44fb2167e887687a1693eecd635ce55c51a39bc70820644c6dc38f39cf8b71a5",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/makamaka/Text-CSV/commits?per_page=1",
+        "retrievedAt": "2026-12-06T04:47:49.136Z",
+        "sha256": "592f68f2c2322bb8f9e25c4b80a8ed2086f73eb35c9a1d54c53ef05ba73267ef",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/makamaka/Text-CSV",
+      "archived": false,
+      "commit": "d34affb754f0a059306c761b076b5580c5d2f887",
+      "committedAt": "2026-08-03T04:59:56Z"
+    },
+    "dataSha256": "ff5f7412bb8bb5d0ed1bda132609b5d42fbbe7c50399669dc1a0272a6c009d7d",
+    "id": "9a0b575caaa965088555676fb7c21911b34b17a40f064796e1de0ddaff1f9cd6"
+  }
+}

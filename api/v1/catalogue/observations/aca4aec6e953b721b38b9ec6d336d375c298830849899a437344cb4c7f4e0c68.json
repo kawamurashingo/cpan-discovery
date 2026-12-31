@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "HTTP::Tiny",
+    "distribution": "HTTP-Tiny",
+    "version": "0.096",
+    "retrievedAt": "2026-12-06T04:47:59.603Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/HAARG/HTTP-Tiny-0.096",
+        "retrievedAt": "2026-12-06T04:47:59.603Z",
+        "sha256": "e51f5506beee2b45a75f03b42e8327e79e784f1dcb22869b16aef6ba306ead44",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "HTTP-Tiny",
+      "version": "0.096",
+      "name": "HTTP-Tiny-0.096",
+      "releasedAt": "2026-06-08T09:23:25Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "8bb6d1359923ec176395267ca820a5a486b68d4c1d368ef9fd3112b2c6c4442d",
+    "id": "aca4aec6e953b721b38b9ec6d336d375c298830849899a437344cb4c7f4e0c68"
+  }
+}

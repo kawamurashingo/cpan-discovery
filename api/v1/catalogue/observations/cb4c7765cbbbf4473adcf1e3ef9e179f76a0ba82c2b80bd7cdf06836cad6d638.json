@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Config::Tiny",
+    "distribution": "Config-Tiny",
+    "version": "2.30",
+    "retrievedAt": "2026-12-29T09:24:12.707Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/RSAVAGE/Config-Tiny-2.30",
+        "retrievedAt": "2026-12-29T09:24:12.707Z",
+        "sha256": "e3bd5858ab8d5873f3215429ade9c2042ffc178bb15fc9ec8bb343073e81e899",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Config-Tiny",
+      "version": "2.30",
+      "name": "Config-Tiny-2.30",
+      "releasedAt": "2023-10-12T23:47:12Z",
+      "declaredPerl": "5.008001",
+      "minimumPerl": "5.8.1"
+    },
+    "dataSha256": "6443b87e898fb32df39d09c09d14200b1eb64f2884bcf69e80df76f09c47e9a2",
+    "id": "cb4c7765cbbbf4473adcf1e3ef9e179f76a0ba82c2b80bd7cdf06836cad6d638"
+  }
+}

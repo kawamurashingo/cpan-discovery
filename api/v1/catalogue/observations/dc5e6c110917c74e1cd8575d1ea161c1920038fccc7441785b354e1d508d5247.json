@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Text::Trim",
+    "distribution": "Text-Trim",
+    "version": "1.04",
+    "retrievedAt": "2026-12-29T09:26:16.302Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/rjt-pl/Text-Trim",
+        "retrievedAt": "2026-12-29T09:26:13.859Z",
+        "sha256": "bca19a973089cab6f5ac4ba70861269d8d70931bafb4ea52207ff511fb048960",
+        "httpStatus": 403
+      },
+      {
+        "url": "https://api.github.com/repos/rjt-pl/Text-Trim/commits?per_page=1",
+        "retrievedAt": "2026-12-29T09:26:16.302Z",
+        "sha256": "bca19a973089cab6f5ac4ba70861269d8d70931bafb4ea52207ff511fb048960",
+        "httpStatus": 403
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-403",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "dc5e6c110917c74e1cd8575d1ea161c1920038fccc7441785b354e1d508d5247"
+  }
+}

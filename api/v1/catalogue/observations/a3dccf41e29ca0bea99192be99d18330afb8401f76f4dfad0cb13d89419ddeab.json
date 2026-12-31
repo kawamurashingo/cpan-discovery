@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "MIME::Base64",
+    "distribution": "MIME-Base64",
+    "version": "3.16",
+    "retrievedAt": "2026-12-24T22:23:22.572Z",
+    "options": {
+      "since": "2026-09-25T22:22:01.529Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/MIME-Base64/3.16?since=2026-09-25T22%3A22%3A01.529Z",
+        "retrievedAt": "2026-12-24T22:23:22.572Z",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "httpStatus": null
+      }
+    ],
+    "status": "unavailable",
+    "error": "fetch-unavailable",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "a3dccf41e29ca0bea99192be99d18330afb8401f76f4dfad0cb13d89419ddeab"
+  }
+}

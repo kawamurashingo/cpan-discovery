@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Text::Diff",
+    "distribution": "Text-Diff",
+    "version": "1.46",
+    "retrievedAt": "2026-12-24T22:22:40.771Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/neilbowers/Text-Diff",
+        "retrievedAt": "2026-12-24T22:22:38.077Z",
+        "sha256": "b80e9040d1f34ec253115bbdc952f573d34665220baf675dad0e139e9dcd98dd",
+        "httpStatus": 301
+      },
+      {
+        "url": "https://api.github.com/repos/neilbowers/Text-Diff/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:22:40.771Z",
+        "sha256": "65643caf42e7766207156ffed1c69aa60d547be27d7049adbb29e24ee6c27985",
+        "httpStatus": 301
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-301",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "9103fa1fc3d7ea716f57039822cfd647ab719c7574dbfac68164fe144c9d7c58"
+  }
+}

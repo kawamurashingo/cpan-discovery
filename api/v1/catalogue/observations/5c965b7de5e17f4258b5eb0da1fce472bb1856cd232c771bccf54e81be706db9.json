@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "File::Temp",
+    "distribution": "File-Temp",
+    "version": "0.2312",
+    "retrievedAt": "2026-12-28T21:34:41.624Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/Perl-Toolchain-Gang/File-Temp",
+        "retrievedAt": "2026-12-28T21:34:39.451Z",
+        "sha256": "037e7fb96ed0cb61a84ff125598968761dedabb449b4747a707b29f2d92e5d7c",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/Perl-Toolchain-Gang/File-Temp/commits?per_page=1",
+        "retrievedAt": "2026-12-28T21:34:41.624Z",
+        "sha256": "23858c9064e73da06463a9e44102c060520d438009b9dfdd2e3dee2f843a6f34",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/Perl-Toolchain-Gang/File-Temp",
+      "archived": false,
+      "commit": "8654e01ea7990c66f3246415abcc244030d80c38",
+      "committedAt": "2025-09-01T19:29:49Z"
+    },
+    "dataSha256": "10cdd197442a2361561c6c9694a521422a32583f1d8bde9349a249b445888391",
+    "id": "5c965b7de5e17f4258b5eb0da1fce472bb1856cd232c771bccf54e81be706db9"
+  }
+}

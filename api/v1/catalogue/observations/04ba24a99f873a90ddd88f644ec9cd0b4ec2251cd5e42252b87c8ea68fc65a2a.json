@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "DBI",
+    "distribution": "DBI",
+    "version": "1.656",
+    "retrievedAt": "2026-12-24T22:22:08.412Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/HMBRAND/DBI-1.656",
+        "retrievedAt": "2026-12-24T22:22:08.412Z",
+        "sha256": "16134320207e5e77515689eb23662d888b6386a69971523ebd3ad88d38b2606d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "DBI",
+      "version": "1.656",
+      "name": "DBI-1.656",
+      "releasedAt": "2026-10-18T11:21:21Z",
+      "declaredPerl": "5.012000",
+      "minimumPerl": "5.12.0"
+    },
+    "dataSha256": "4e203fa7ae58d3cdc5eb3302e343806a47de3c3774521ee7d1789d330edf0d97",
+    "id": "04ba24a99f873a90ddd88f644ec9cd0b4ec2251cd5e42252b87c8ea68fc65a2a"
+  }
+}

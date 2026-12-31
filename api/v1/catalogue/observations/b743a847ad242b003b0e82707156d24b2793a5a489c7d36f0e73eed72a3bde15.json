@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "File::Copy::Recursive",
+    "distribution": "File-Copy-Recursive",
+    "version": "0.45",
+    "retrievedAt": "2026-12-30T06:03:16.042Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/drmuey/p5-File-Copy-Recursive",
+        "retrievedAt": "2026-12-30T06:03:15.547Z",
+        "sha256": "587b6ee58d1ddfa2b74fa64db7b679ac2239cab7ef41cef178dca326e49f007c",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/drmuey/p5-File-Copy-Recursive/commits?per_page=1",
+        "retrievedAt": "2026-12-30T06:03:16.042Z",
+        "sha256": "3a0458bed4f05e367b9958fda8e0c0e9f5c31a6cbbbb93117ec2016ecb6af1ee",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/drmuey/p5-File-Copy-Recursive",
+      "archived": false,
+      "commit": "2fda9ad72f7880119131f5abe5644c883416e01b",
+      "committedAt": "2019-07-23T14:34:18Z"
+    },
+    "dataSha256": "a2d2aae9144497bd7c3f44cf683b10654d2284aad2da9f7d303ac414d60ea425",
+    "id": "b743a847ad242b003b0e82707156d24b2793a5a489c7d36f0e73eed72a3bde15"
+  }
+}

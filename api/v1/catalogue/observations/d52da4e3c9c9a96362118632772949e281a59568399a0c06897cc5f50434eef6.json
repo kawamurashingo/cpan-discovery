@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::Copy::Recursive",
+    "distribution": "File-Copy-Recursive",
+    "version": "0.45",
+    "retrievedAt": "2026-12-30T06:02:58.461Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DMUEY/File-Copy-Recursive-0.45",
+        "retrievedAt": "2026-12-30T06:02:58.461Z",
+        "sha256": "390921aebc32e1c328758018ba5d183a7c392d6260c3c817faf611d0048eb89b",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "File-Copy-Recursive",
+      "version": "0.45",
+      "name": "File-Copy-Recursive-0.45",
+      "releasedAt": "2019-07-23T14:38:13Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "ac1f912b0042ae69a01d4d54e05a255d88b0b0b6a403243d3279c13c6afabf84",
+    "id": "d52da4e3c9c9a96362118632772949e281a59568399a0c06897cc5f50434eef6"
+  }
+}

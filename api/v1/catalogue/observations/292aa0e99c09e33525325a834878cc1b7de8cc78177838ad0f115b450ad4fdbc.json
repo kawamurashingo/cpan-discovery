@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "JSON::PP",
+    "distribution": "JSON-PP",
+    "version": "4.19",
+    "retrievedAt": "2026-12-29T09:25:31.284Z",
+    "options": {
+      "since": "2026-09-30T09:24:08.542Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/JSON-PP/4.19?since=2026-09-30T09%3A24%3A08.542Z",
+        "retrievedAt": "2026-12-29T09:25:31.284Z",
+        "sha256": "af5f844852711840f9f9223a2d407e68a3d74c02334e2e2cdff8254a151a1692",
+        "httpStatus": 200
+      }
+    ],
+    "status": "unavailable",
+    "error": "missing exact report environment",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "292aa0e99c09e33525325a834878cc1b7de8cc78177838ad0f115b450ad4fdbc"
+  }
+}

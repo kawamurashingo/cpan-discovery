@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "JQ::Lite",
+    "distribution": "JQ-Lite",
+    "version": "3.03",
+    "retrievedAt": "2026-12-28T23:14:28.842Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/kawamurashingo/JQ-Lite",
+        "retrievedAt": "2026-12-28T23:14:25.406Z",
+        "sha256": "22fd26f54cd7efb6c0940f073886910b1fadd1af2a444812d9f1a103c9e79bc9",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/kawamurashingo/JQ-Lite/commits?per_page=1",
+        "retrievedAt": "2026-12-28T23:14:28.842Z",
+        "sha256": "6bf5951d42f16aa43b58f6df40a17b22a1938eff2bf51bba67b036c9d77cff08",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/kawamurashingo/JQ-Lite",
+      "archived": false,
+      "commit": "7e9b663a468c2f5c8af5c5586c324bb761085c87",
+      "committedAt": "2026-12-28T01:06:02Z"
+    },
+    "dataSha256": "5aee98678eccbb54cbb29eb20c0dfd8daed9ab8119f7af8ff92f7c716afd9011",
+    "id": "12a80038ed94bc4fe5a87444e7b519353d8c9d42656fb7ff5da85d6feca06372"
+  }
+}

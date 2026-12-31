@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Archive::Tar",
+    "distribution": "Archive-Tar",
+    "version": "3.14",
+    "retrievedAt": "2026-12-24T22:23:06.344Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/BINGOS/Archive-Tar-3.14",
+        "retrievedAt": "2026-12-24T22:23:06.344Z",
+        "sha256": "55a4a25e3b740305d5fee0ace95c078ac1e245dc2d1628cf6999860d3d827ea0",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Archive-Tar",
+      "version": "3.14",
+      "name": "Archive-Tar-3.14",
+      "releasedAt": "2026-10-01T23:11:53Z",
+      "declaredPerl": "5.005030",
+      "minimumPerl": "5.5.30"
+    },
+    "dataSha256": "ed6c0e47fae264050182de26d6ab4cfe8737422e340b93a8ec61df2c1f7e6dfc",
+    "id": "22a80a90e5cb8c483f090073581d5c7f6463e408aca5c9520f6261c00f0e6ea7"
+  }
+}

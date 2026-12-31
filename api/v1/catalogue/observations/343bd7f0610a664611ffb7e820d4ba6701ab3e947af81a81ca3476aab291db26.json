@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Test::Fatal",
+    "distribution": "Test-Fatal",
+    "version": "0.019",
+    "retrievedAt": "2026-12-30T12:00:53.438Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/rjbs/Test-Fatal",
+        "retrievedAt": "2026-12-30T12:00:53.052Z",
+        "sha256": "b36562d569d0f26fff989c4f4fbbb5ef13dd67190b0c6a06f61a708fa2052bc8",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/rjbs/Test-Fatal/commits?per_page=1",
+        "retrievedAt": "2026-12-30T12:00:53.438Z",
+        "sha256": "b47b1895d632b75b05d3cad5c33bcd5d32c26c95ec0f672145f50cd6befca52d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/rjbs/Test-Fatal",
+      "archived": false,
+      "commit": "c43600010eb989ba000dffeea3c89cbe12563b3d",
+      "committedAt": "2026-09-13T06:07:57Z"
+    },
+    "dataSha256": "6f8d0660f047f26246d5929205f56d3add1f4d9e0fd573ee5b25a5dc158fcf27",
+    "id": "343bd7f0610a664611ffb7e820d4ba6701ab3e947af81a81ca3476aab291db26"
+  }
+}

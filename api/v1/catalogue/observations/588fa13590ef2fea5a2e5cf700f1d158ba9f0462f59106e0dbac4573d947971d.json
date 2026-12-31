@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "YAML::Tiny",
+    "distribution": "YAML-Tiny",
+    "version": "1.78",
+    "retrievedAt": "2026-12-29T09:26:02.581Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/Perl-Toolchain-Gang/YAML-Tiny",
+        "retrievedAt": "2026-12-29T09:26:00.232Z",
+        "sha256": "bca19a973089cab6f5ac4ba70861269d8d70931bafb4ea52207ff511fb048960",
+        "httpStatus": 403
+      },
+      {
+        "url": "https://api.github.com/repos/Perl-Toolchain-Gang/YAML-Tiny/commits?per_page=1",
+        "retrievedAt": "2026-12-29T09:26:02.581Z",
+        "sha256": "bca19a973089cab6f5ac4ba70861269d8d70931bafb4ea52207ff511fb048960",
+        "httpStatus": 403
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-403",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "588fa13590ef2fea5a2e5cf700f1d158ba9f0462f59106e0dbac4573d947971d"
+  }
+}

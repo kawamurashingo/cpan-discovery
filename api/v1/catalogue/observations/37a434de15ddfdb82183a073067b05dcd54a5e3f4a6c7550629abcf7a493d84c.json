@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Unicode::Normalize",
+    "distribution": "Unicode-Normalize",
+    "version": "1.26",
+    "retrievedAt": "2026-12-28T21:34:58.955Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/khwilliamson/Unicode-Normalize",
+        "retrievedAt": "2026-12-28T21:34:56.841Z",
+        "sha256": "acd415299ec717dacf0be85d66a2419f87dd15efc0e7febd29f10bfd05266b51",
+        "httpStatus": 301
+      },
+      {
+        "url": "https://api.github.com/repos/khwilliamson/Unicode-Normalize/commits?per_page=1",
+        "retrievedAt": "2026-12-28T21:34:58.955Z",
+        "sha256": "8d26970c0b0887ba38daa9d4506db93e224e7931ff5d8b69f081a086e82c6c35",
+        "httpStatus": 301
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-301",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "37a434de15ddfdb82183a073067b05dcd54a5e3f4a6c7550629abcf7a493d84c"
+  }
+}

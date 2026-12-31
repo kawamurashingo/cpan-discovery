@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "MIME::Base64",
+    "distribution": "MIME-Base64",
+    "version": "3.16",
+    "retrievedAt": "2026-12-24T22:23:03.926Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/Dual-Life/mime-base64",
+        "retrievedAt": "2026-12-24T22:23:01.499Z",
+        "sha256": "1c8e8912c2976bf8ba2899044b7af33135e5e42d6aae6526be0f8588ddea88b3",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/Dual-Life/mime-base64/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:23:03.926Z",
+        "sha256": "7b943a05840b597dfe4aa3a4f25c09bb0fd224c02c904d4250bb2eaa3685bba6",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/Dual-Life/mime-base64",
+      "archived": false,
+      "commit": "3c57e5916d30e1c251a27f0f9658598363d0ef73",
+      "committedAt": "2026-11-11T17:57:41Z"
+    },
+    "dataSha256": "80e04d8f897f84cd760cc0be1f3e3f3fda5536c1bc9ea80b8e94dc2e9e42ee51",
+    "id": "c5779df842f1b255f36d8b9fad99809600033634c471c5ef8bf15b301dc0430a"
+  }
+}

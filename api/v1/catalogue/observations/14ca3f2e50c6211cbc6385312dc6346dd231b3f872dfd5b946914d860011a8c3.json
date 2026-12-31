@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Text::CSV_PP",
+    "distribution": "Text-CSV",
+    "version": "2.06",
+    "retrievedAt": "2026-12-06T04:47:44.271Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ISHIGAKI/Text-CSV-2.06",
+        "retrievedAt": "2026-12-06T04:47:44.271Z",
+        "sha256": "4a352c87c7364a882cff1b47ff5647bce9e2598b9c0df3a602392584e0021cee",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Text-CSV",
+      "version": "2.06",
+      "name": "Text-CSV-2.06",
+      "releasedAt": "2025-03-02T18:21:20Z",
+      "declaredPerl": "5.006001",
+      "minimumPerl": "5.6.1"
+    },
+    "dataSha256": "7997874fc7888f3d7ede132e4a6462b5f2a9f8547768a9fddd51521f5e8c09a2",
+    "id": "14ca3f2e50c6211cbc6385312dc6346dd231b3f872dfd5b946914d860011a8c3"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "YAML::PP",
+    "distribution": "YAML-PP",
+    "version": "v0.43.0",
+    "retrievedAt": "2026-12-29T09:04:52.828Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/TINITA/YAML-PP-v0.43.0",
+        "retrievedAt": "2026-12-29T09:04:52.828Z",
+        "sha256": "cfa0c34db2d1ae94cffc6c18dc7d4e28d152ef952b35162367eafef57675e511",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "YAML-PP",
+      "version": "v0.43.0",
+      "name": "YAML-PP-v0.43.0",
+      "releasedAt": "2026-10-13T09:18:15Z",
+      "declaredPerl": "v5.8.0",
+      "minimumPerl": "5.8.0"
+    },
+    "dataSha256": "862dc3a8e62e25021e60d4dd8971a1ebb91ba37b28a188846a46a1df443a75e2",
+    "id": "bce38707eca8ac3b990ef9f5cdf8dca634f8301a3b21e2fda6a824518c613388"
+  }
+}

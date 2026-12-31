@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Unicode::Normalize",
+    "distribution": "Unicode-Normalize",
+    "version": "1.26",
+    "retrievedAt": "2026-12-28T21:34:56.068Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/KHW/Unicode-Normalize-1.26",
+        "retrievedAt": "2026-12-28T21:34:56.068Z",
+        "sha256": "b828f70da35b771748a313a6040d070c2f20f458fc3ac1d8e89a8dee73ced7dc",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Unicode-Normalize",
+      "version": "1.26",
+      "name": "Unicode-Normalize-1.26",
+      "releasedAt": "2018-12-18T05:25:33Z",
+      "declaredPerl": "5.006000",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "ad857e9e74c31d8ce4ed12839641a9e4a99fd09da0963369fed79e84db3de36b",
+    "id": "90ea9743ae6df8718004853564749d48a884a550df6eb248ad4ba9da497ecd7d"
+  }
+}

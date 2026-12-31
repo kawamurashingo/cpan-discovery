@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::Slurper",
+    "distribution": "File-Slurper",
+    "version": "0.014",
+    "retrievedAt": "2026-12-28T21:34:29.043Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/LEONT/File-Slurper-0.014",
+        "retrievedAt": "2026-12-28T21:34:29.043Z",
+        "sha256": "ed14159da65918b16d6a2974606f9d273875b2d7fae431e3a726022688e1649d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "File-Slurper",
+      "version": "0.014",
+      "name": "File-Slurper-0.014",
+      "releasedAt": "2022-12-16T15:09:28Z",
+      "declaredPerl": "5.008",
+      "minimumPerl": "5.8.0"
+    },
+    "dataSha256": "7c6307dc3a144909afe852df4c12e53785023ae0c38ed3df1239d18404e46923",
+    "id": "26a0324779ccad48c3be56ea11d80b4d47e76180ac894a55b44ba4898df967bb"
+  }
+}

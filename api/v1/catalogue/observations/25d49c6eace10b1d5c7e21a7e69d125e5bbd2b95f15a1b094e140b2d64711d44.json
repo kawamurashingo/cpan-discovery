@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "JSON::PP",
+    "distribution": "JSON-PP",
+    "version": "4.19",
+    "retrievedAt": "2026-12-24T22:22:03.278Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ISHIGAKI/JSON-PP-4.19",
+        "retrievedAt": "2026-12-24T22:22:03.278Z",
+        "sha256": "5099951ca11c058ff9ea819441f68077a0a262826538a3dde7f82e6c7feb0530",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "JSON-PP",
+      "version": "4.19",
+      "name": "JSON-PP-4.19",
+      "releasedAt": "2026-12-07T10:05:59Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "ae72211e2334f70417831d5c3f7a86b3d52fd292662b1a3e1dcb1866d3d3199c",
+    "id": "25d49c6eace10b1d5c7e21a7e69d125e5bbd2b95f15a1b094e140b2d64711d44"
+  }
+}

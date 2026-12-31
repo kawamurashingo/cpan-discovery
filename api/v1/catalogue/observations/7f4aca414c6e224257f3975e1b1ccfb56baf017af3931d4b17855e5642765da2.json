@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "File::Path",
+    "distribution": "File-Path",
+    "version": "2.24",
+    "retrievedAt": "2026-12-28T21:34:47.011Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/jkeenan/File-Path",
+        "retrievedAt": "2026-12-28T21:34:44.579Z",
+        "sha256": "db8334e5db6af7f7271fd74e421678e79dffd89789c4c94bbfff80a93436c9b0",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/jkeenan/File-Path/commits?per_page=1",
+        "retrievedAt": "2026-12-28T21:34:47.011Z",
+        "sha256": "4a9cd037b5eeb45400e9b0af884f9c9a55852090495b5ed1a874427012258191",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/jkeenan/File-Path",
+      "archived": false,
+      "commit": "f83cfe0f7b034b6ece5af6425c66924c79a69f5c",
+      "committedAt": "2026-12-25T12:30:24Z"
+    },
+    "dataSha256": "dfafb21e6b7e4e49d77cb6f99bac0adf7bd630977c4ac0bbeb386147d0575003",
+    "id": "7f4aca414c6e224257f3975e1b1ccfb56baf017af3931d4b17855e5642765da2"
+  }
+}

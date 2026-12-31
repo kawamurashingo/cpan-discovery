@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Cpanel::JSON::XS",
+    "distribution": "Cpanel-JSON-XS",
+    "version": "4.86",
+    "retrievedAt": "2026-12-31T07:35:56.229Z",
+    "options": {
+      "since": "2026-09-30T09:04:20.905Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Cpanel-JSON-XS/4.86?since=2026-09-30T09%3A04%3A20.905Z",
+        "retrievedAt": "2026-12-31T07:35:56.229Z",
+        "sha256": "4269c31e0f885da360490f309b392f4cdacc82969a4abbb04c6152dc5ea78700",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-30T09:04:20.905Z",
+      "total": 259,
+      "counts": {
+        "pass": 252,
+        "fail": 5,
+        "na": 0,
+        "unknown": 2
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "00c9295c-04ea-11f2-bf4a-b0e19856bbe1",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-31T07:15:00Z"
+        },
+        {
+          "guid": "bf016de6-04e8-11f2-b656-d20222df2d97",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-31T07:06:00Z"
+        },
+        {
+          "guid": "0421c39a-04e8-11f2-95e1-8dd1ee1e787d",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-31T07:01:00Z"
+        },
+        {
+          "guid": "5839e58a-04e7-11f2-87e5-f5ed6b895a04",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-31T06:56:00Z"
+        },
+        {
+          "guid": "a41fd9ec-04e6-11f2-9e00-d287c5ba4483",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-31T06:51:00Z"
+        },
+        {
+          "guid": "ddbd7872-04e5-11f2-ac20-aff952f7b18d",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.40.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-31T06:46:00Z"
+        },
+        {
+          "guid": "1d57475c-04e5-11f2-a5b0-a4cc75b698db",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-31T06:40:00Z"
+        },
+        {
+          "guid": "2bfedf0a-04e4-11f2-a5c7-8619d6256133",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-multi",
+          "reportedAt": "2026-12-31T06:34:00Z"
+        },
+        {
+          "guid": "b8ee8858-04e3-11f2-aca6-97858e8064ea",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.40.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-31T06:30:00Z"
+        },
+        {
+          "guid": "faa2448e-04e2-11f2-837f-f340045b9210",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-31T06:25:00Z"
+        },
+        {
+          "guid": "67e85bce-04e2-11f2-ad40-a38ff35e51ad",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-multi-ld",
+          "reportedAt": "2026-12-31T06:21:00Z"
+        },
+        {
+          "guid": "df7db838-04e1-11f2-a29d-a10ddf923236",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-multi",
+          "reportedAt": "2026-12-31T06:17:00Z"
+        },
+        {
+          "guid": "228e382e-04e1-11f2-83d8-ee743c1dedfd",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-31T06:12:00Z"
+        },
+        {
+          "guid": "8f2bbbd8-04e0-11f2-b0a2-bbad877c563c",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-31T06:08:00Z"
+        },
+        {
+          "guid": "00f3d72e-04e0-11f2-b68d-afc91e8c7ee4",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-multi",
+          "reportedAt": "2026-12-31T06:04:00Z"
+        },
+        {
+          "guid": "8a306662-04d9-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.18.1",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-31T05:17:00Z"
+        },
+        {
+          "guid": "7ed81b44-046a-11f2-80d0-9b7492b28e79",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.10.1",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T16:03:00Z"
+        },
+        {
+          "guid": "c6681d3e-0469-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-30T15:57:00Z"
+        },
+        {
+          "guid": "cfce4bee-0466-11f2-94fb-8fe458cce5ca",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.12.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T15:36:00Z"
+        },
+        {
+          "guid": "f0c18504-0462-11f2-bb7b-c6c9969f69b4",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.14.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T15:08:00Z"
+        },
+        {
+          "guid": "b069c9e2-045f-11f2-944b-8a79ce12c0b4",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.16.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T14:45:00Z"
+        },
+        {
+          "guid": "3e383cee-045c-11f2-b990-a1a3d79b394b",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.18.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T14:21:00Z"
+        },
+        {
+          "guid": "b7e56dfe-0458-11f2-a515-c410cd43f012",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.20.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T13:55:00Z"
+        },
+        {
+          "guid": "326f3d38-0455-11f2-a4e6-ad3adb068118",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.22.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T13:30:00Z"
+        },
+        {
+          "guid": "b659dd8c-0451-11f2-ba01-bd3bc456e270",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.24.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T13:05:00Z"
+        },
+        {
+          "guid": "2175cd00-044e-11f2-8b3a-8b8defe5d8d5",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.26.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T12:40:00Z"
+        },
+        {
+          "guid": "6da04fd8-044a-11f2-9fe2-8ce5d9fb97fc",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.28.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T12:13:00Z"
+        },
+        {
+          "guid": "d96b162a-0446-11f2-a77b-8e72fbd2e1b6",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T11:47:00Z"
+        },
+        {
+          "guid": "451ca22a-0443-11f2-a94c-f0613d1e11b2",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.32.1",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T11:22:00Z"
+        },
+        {
+          "guid": "b5fb8938-043f-11f2-9b11-d431a57d0912",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.34.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T10:56:00Z"
+        },
+        {
+          "guid": "2cc5854a-043c-11f2-8db1-9b1534a625a4",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.36.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T10:31:00Z"
+        },
+        {
+          "guid": "21034862-0439-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.22.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-30T10:09:00Z"
+        },
+        {
+          "guid": "86364528-0438-11f2-8a50-c9144a42d3fe",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T10:05:00Z"
+        },
+        {
+          "guid": "f121adc2-0434-11f2-be27-80132f0ed2a8",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.40.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T09:39:00Z"
+        },
+        {
+          "guid": "2fdea08c-0431-11f2-ab00-c558b9729547",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.42.2",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T09:12:00Z"
+        },
+        {
+          "guid": "6ecdeb6c-042d-11f2-a942-847c953a394b",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.44.0",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-30T08:45:00Z"
+        },
+        {
+          "guid": "8694dfe4-03f6-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.18.1",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-30T02:12:00Z"
+        },
+        {
+          "guid": "38080b90-03b4-11f2-adc0-cef331195fb3",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-29T18:18:00Z"
+        },
+        {
+          "guid": "31d135ee-03aa-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-29T17:06:00Z"
+        },
+        {
+          "guid": "b05665a8-036c-11f2-9680-94f5e3287ef3",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.8.9",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-29T09:46:00Z"
+        },
+        {
+          "guid": "890bce84-036c-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.22.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-29T09:45:00Z"
+        },
+        {
+          "guid": "96e95c0e-0314-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-28T23:15:00Z"
+        },
+        {
+          "guid": "e91de4dc-02ff-11f2-b538-a836eafce958",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T20:47:00Z"
+        },
+        {
+          "guid": "bba7bcfa-02e9-11f2-bb62-b6b12cf86f2e",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.45.6",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-28T18:08:00Z"
+        },
+        {
+          "guid": "001bdf7c-02e7-11f2-b0fe-cc186e8775ea",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T17:49:00Z"
+        },
+        {
+          "guid": "1bd78064-02e6-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T17:42:00Z"
+        },
+        {
+          "guid": "ff54717c-02e0-11f2-aafe-ecd478457201",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T17:06:00Z"
+        },
+        {
+          "guid": "575589ac-02bd-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.22.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T12:51:00Z"
+        },
+        {
+          "guid": "9439dea0-8d3f-1014-8975-9ce510c31c06",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.42.0",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-28T04:59:00Z"
+        },
+        {
+          "guid": "b4690892-024c-11f2-b929-e8e94ceccbc8",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-27T23:24:00Z"
+        },
+        {
+          "guid": "28c234a8-024c-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-27T23:20:00Z"
+        },
+        {
+          "guid": "eeab1698-0243-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T22:21:00Z"
+        },
+        {
+          "guid": "6c36652a-023c-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-27T21:28:00Z"
+        },
+        {
+          "guid": "4ce926ec-0234-11f2-96f6-a15d7c10ba53",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.40.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-27T20:30:00Z"
+        },
+        {
+          "guid": "156d37f4-0233-11f2-b126-c5969b6a7d48",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.42.0",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-27T20:21:00Z"
+        },
+        {
+          "guid": "8de0ce58-022e-11f2-8dd5-c388e42cf90c",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.16.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T19:48:00Z"
+        },
+        {
+          "guid": "5a11ccf6-021c-11f2-a0e8-6d47c9cd162d",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-27T17:38:00Z"
+        },
+        {
+          "guid": "93665a1e-021a-11f2-98d5-e363c8cd162d",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T17:25:00Z"
+        },
+        {
+          "guid": "561889d4-021a-11f2-aed9-8941c8cd162d",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.38.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T17:24:00Z"
+        },
+        {
+          "guid": "cb0f1f10-0219-11f2-beb7-abe5c7cd162d",
+          "grade": "pass",
+          "distribution": "Cpanel-JSON-XS",
+          "version": "4.86",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T17:20:00Z"
+        }
+      ]
+    },
+    "dataSha256": "21af57cdf50d4c02f1cd362dd874630b256d6e96a4e35b9ea23c211b0d79972b",
+    "id": "a3cfaed4d712f0af006c987856b42d15e1591ec148c5c63aa344ea031f4f0fc1"
+  }
+}

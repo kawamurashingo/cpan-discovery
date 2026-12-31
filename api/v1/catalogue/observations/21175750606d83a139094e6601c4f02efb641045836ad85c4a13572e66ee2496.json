@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "JSON::MaybeXS",
+    "distribution": "JSON-MaybeXS",
+    "version": "1.004008",
+    "retrievedAt": "2026-12-29T09:04:43.408Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ETHER/JSON-MaybeXS-1.004008",
+        "retrievedAt": "2026-12-29T09:04:43.408Z",
+        "sha256": "c0c5cd3e11f0deb5eb90bd85a7524763d867d8805b8d30a96f6c8eb283d834bd",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "JSON-MaybeXS",
+      "version": "1.004008",
+      "name": "JSON-MaybeXS-1.004008",
+      "releasedAt": "2024-08-10T20:23:23Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "4660560b81a4c26c47c36111d53bb24ac62a1245ddec2a7924e9b3de3f9ae2f7",
+    "id": "21175750606d83a139094e6601c4f02efb641045836ad85c4a13572e66ee2496"
+  }
+}

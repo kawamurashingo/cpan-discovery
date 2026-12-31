@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Test::Warnings",
+    "distribution": "Test-Warnings",
+    "version": "0.038",
+    "retrievedAt": "2026-12-30T12:00:56.782Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/karenetheridge/Test-Warnings",
+        "retrievedAt": "2026-12-30T12:00:56.286Z",
+        "sha256": "91087023fa548b078545c1db377eb37fc065e6acc7c0002c0408051e085f63a0",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/karenetheridge/Test-Warnings/commits?per_page=1",
+        "retrievedAt": "2026-12-30T12:00:56.782Z",
+        "sha256": "0c15476afa91b32f2b5e791221d9558518554380e8e5c8a7cff5306290436d3b",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/karenetheridge/Test-Warnings",
+      "archived": false,
+      "commit": "926c2a3853e50784f9c9f93e6a6324d5d9ec4925",
+      "committedAt": "2025-02-02T00:27:28Z"
+    },
+    "dataSha256": "4c7bd577e10967a0181b3e02328250cba682fbcecbd44e40c292cd5f67e9a3f6",
+    "id": "d373cd6206ffceebe1faf89f3e1cc47edcc7200a6f52c67a1d2d5b516e45035a"
+  }
+}

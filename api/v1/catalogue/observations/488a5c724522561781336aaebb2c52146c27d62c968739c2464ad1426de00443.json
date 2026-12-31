@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Encode",
+    "distribution": "Encode",
+    "version": "3.25",
+    "retrievedAt": "2026-12-28T21:34:50.203Z",
+    "options": {
+      "since": "2026-09-29T21:33:49.268Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Encode/3.25?since=2026-09-29T21%3A33%3A49.268Z",
+        "retrievedAt": "2026-12-28T21:34:50.203Z",
+        "sha256": "1e089210b6927144dbaf9c60a7312ada3293e1f80948452453de8f43f4086a6b",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-29T21:33:49.268Z",
+      "total": 789,
+      "counts": {
+        "pass": 789,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "ffbfbce2-02fa-11f2-94a4-885e551fdbc9",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T20:12:00Z"
+        },
+        {
+          "guid": "a7392f92-02f8-11f2-ba72-f4292aa6bbe3",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T19:55:00Z"
+        },
+        {
+          "guid": "96ef5246-02f4-11f2-90d6-a6b577b6d4cb",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T19:26:00Z"
+        },
+        {
+          "guid": "561989de-02f0-11f2-adad-ce79075565e0",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-28T18:56:00Z"
+        },
+        {
+          "guid": "14331c28-02ec-11f2-972e-d13106306fb8",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-28T18:25:00Z"
+        },
+        {
+          "guid": "572cd68e-02e9-11f2-aea5-935edf5bee24",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-28T18:06:00Z"
+        },
+        {
+          "guid": "57474dac-02e9-11f2-8632-c122f769ba0e",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T18:06:00Z"
+        },
+        {
+          "guid": "0eaad738-02e6-11f2-b75a-84c8594d0942",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T17:42:00Z"
+        },
+        {
+          "guid": "d4a61b3a-02e3-11f2-8dde-e3d09bba743f",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T17:26:00Z"
+        },
+        {
+          "guid": "c7e5f074-02e2-11f2-8b13-97b7e6068eb2",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T17:19:00Z"
+        },
+        {
+          "guid": "531a68ca-02e1-11f2-a8b1-bc74306c8e79",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T17:08:00Z"
+        },
+        {
+          "guid": "d42b6e1c-02de-11f2-8662-c123cdce82f9",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T16:50:00Z"
+        },
+        {
+          "guid": "b2ee27e6-02dc-11f2-a32c-b6d8d9931bd4",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T16:35:00Z"
+        },
+        {
+          "guid": "8b3d34d6-02db-11f2-9640-cf0c3003fd74",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T16:27:00Z"
+        },
+        {
+          "guid": "3413cdac-02d9-11f2-a828-9e6a606b0016",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-28T16:10:00Z"
+        },
+        {
+          "guid": "933ebef6-02d7-11f2-93ff-e0528b624a63",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T15:58:00Z"
+        },
+        {
+          "guid": "44c92424-02d6-11f2-b94e-dccacd216e51",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T15:49:00Z"
+        },
+        {
+          "guid": "3f5c1434-02d5-11f2-8db8-bd547701d976",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T15:42:00Z"
+        },
+        {
+          "guid": "277d6856-02d3-11f2-a1a6-a88f0ff63bfe",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T15:27:00Z"
+        },
+        {
+          "guid": "450ba092-02d1-11f2-ba8f-c3f4d82703f5",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T15:13:00Z"
+        },
+        {
+          "guid": "a684052c-02d0-11f2-92e8-84d375183269",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T15:09:00Z"
+        },
+        {
+          "guid": "4bc2810e-02d0-11f2-ac59-c7419a557da1",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T15:06:00Z"
+        },
+        {
+          "guid": "494c29e4-02cf-11f2-9d6b-9c616fc18f27",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T14:59:00Z"
+        },
+        {
+          "guid": "77ca5e28-02cd-11f2-bead-a00b3eccd3cc",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-28T14:46:00Z"
+        },
+        {
+          "guid": "90ab3604-02ca-11f2-91e7-e18c36fdb43f",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T14:25:00Z"
+        },
+        {
+          "guid": "64b0c24e-02ca-11f2-9643-8614fe164a9f",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T14:24:00Z"
+        },
+        {
+          "guid": "a6242a02-02c7-11f2-b78e-811bde857037",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T14:04:00Z"
+        },
+        {
+          "guid": "c5bf90b2-02c3-11f2-8214-a1c0e7a3112e",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T13:37:00Z"
+        },
+        {
+          "guid": "9d32114a-02c0-11f2-a51d-a959e699f4b4",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T13:14:00Z"
+        },
+        {
+          "guid": "7b6f8cbc-024e-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-27T23:37:00Z"
+        },
+        {
+          "guid": "cdc67ab0-0227-11f2-8ed8-e4da1219134d",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T19:00:00Z"
+        },
+        {
+          "guid": "998ceffc-0175-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.18.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-26T21:45:00Z"
+        },
+        {
+          "guid": "49bee0da-0098-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.18.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-25T19:20:00Z"
+        },
+        {
+          "guid": "8f9d2188-0021-11f2-abc5-bf769a9a5ea2",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T05:10:00Z"
+        },
+        {
+          "guid": "9033e65a-ffe9-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.18.4",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-24T22:30:00Z"
+        },
+        {
+          "guid": "b88651d2-ff6d-11f1-9fd9-8a03c791a383",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.40.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-24T07:43:00Z"
+        },
+        {
+          "guid": "e64bb800-ff63-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.18.4",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-24T06:33:00Z"
+        },
+        {
+          "guid": "e0d0b702-ff24-11f1-86be-be65dff0f42a",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-23T23:02:00Z"
+        },
+        {
+          "guid": "b1e573a0-fefd-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-23T18:21:00Z"
+        },
+        {
+          "guid": "d30a6f10-feb0-11f1-830f-cbc0812b92c2",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-23T09:11:00Z"
+        },
+        {
+          "guid": "3e144d7a-fead-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.20.0",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-23T08:45:00Z"
+        },
+        {
+          "guid": "1daae1aa-feaa-11f1-ba48-a08d5c4d7c9b",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.3",
+          "os": "darwin",
+          "architecture": "darwin-thread-multi-2level",
+          "reportedAt": "2026-12-23T08:23:00Z"
+        },
+        {
+          "guid": "4764bab8-fe8a-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-23T04:35:00Z"
+        },
+        {
+          "guid": "973497e0-fe60-11f1-8379-d878a8cf2932",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.44.0",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-22T23:37:00Z"
+        },
+        {
+          "guid": "170590f6-fe1f-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-22T15:48:00Z"
+        },
+        {
+          "guid": "e0765220-fe17-11f1-a914-a3d3e4f206c6",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-22T14:56:00Z"
+        },
+        {
+          "guid": "f36356b6-fdff-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.20.0",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-22T12:05:00Z"
+        },
+        {
+          "guid": "f50bc73c-fdb4-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.32.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-22T03:08:00Z"
+        },
+        {
+          "guid": "8dbc1a42-fd6d-11f1-919a-c1d84f300765",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-21T18:37:00Z"
+        },
+        {
+          "guid": "d7758fd2-fd69-11f1-acab-b654d45527e7",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-21T18:10:00Z"
+        },
+        {
+          "guid": "2122d9f4-fd61-11f1-82e2-9c3bad659b29",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-21T17:08:00Z"
+        },
+        {
+          "guid": "be7ecc46-fd55-11f1-a484-da4829ca0e09",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-21T15:46:00Z"
+        },
+        {
+          "guid": "d10c3748-fd34-11f1-baa7-ced3a782d818",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-21T11:51:00Z"
+        },
+        {
+          "guid": "92a07d48-fd25-11f1-a9f3-8a5152d147f8",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-21T10:02:00Z"
+        },
+        {
+          "guid": "2f1c140c-fd12-11f1-b706-e219d8a6760f",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.26.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-21T07:43:00Z"
+        },
+        {
+          "guid": "518e4c88-fcec-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.32.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-21T03:12:00Z"
+        },
+        {
+          "guid": "9a610af0-fcdc-11f1-9db6-8fa7688451fa",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T01:19:00Z"
+        },
+        {
+          "guid": "6664a850-fcd8-11f1-8cf9-fed457965318",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-21T00:49:00Z"
+        },
+        {
+          "guid": "9aaaef26-fcc8-11f1-97f6-85d87332a7e9",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T22:56:00Z"
+        },
+        {
+          "guid": "94625586-725b-1014-afea-9c224aba56fe",
+          "grade": "pass",
+          "distribution": "Encode",
+          "version": "3.25",
+          "perl": "5.32.1",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-20T20:49:00Z"
+        }
+      ]
+    },
+    "dataSha256": "12284e2227e3a01b2726d82f7ebffccc98f8e87634ef4bd3275d70b3572e5a24",
+    "id": "488a5c724522561781336aaebb2c52146c27d62c968739c2464ad1426de00443"
+  }
+}

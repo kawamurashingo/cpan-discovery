@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "MIME::Base64",
+    "distribution": "MIME-Base64",
+    "version": "3.16",
+    "retrievedAt": "2026-12-24T22:22:56.955Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/CAPOEIRAB/MIME-Base64-3.16",
+        "retrievedAt": "2026-12-24T22:22:56.955Z",
+        "sha256": "e027817d7c540c441b762c0abf6e4cb73dcc83c6497b5590ebb96ad1a6f0dc65",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "MIME-Base64",
+      "version": "3.16",
+      "name": "MIME-Base64-3.16",
+      "releasedAt": "2020-09-27T00:13:31Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "059d04d2154ada8cb9da46b481d17d3a99ae56a8788f68ccdfc76f2b957a2263",
+    "id": "893e8c92441c9d6d8ea972642db7315c9b3e24e35696dcc264b73839cc421e39"
+  }
+}

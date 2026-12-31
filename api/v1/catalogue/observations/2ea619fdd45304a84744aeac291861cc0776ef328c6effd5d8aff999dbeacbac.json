@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Text::Diff",
+    "distribution": "Text-Diff",
+    "version": "1.46",
+    "retrievedAt": "2026-12-24T22:22:36.345Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/NEILB/Text-Diff-1.46",
+        "retrievedAt": "2026-12-24T22:22:36.345Z",
+        "sha256": "11c312141a5b0e1bb9f935ad683a5b9212d450f3e2bff7ad27021f213a3b6e33",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Text-Diff",
+      "version": "1.46",
+      "name": "Text-Diff-1.46",
+      "releasedAt": "2026-09-13T16:59:47Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "d87181fe09b191385d96ad5a45a1ed76d71d8f76bd6aeeaf7db6be3e694d7cad",
+    "id": "2ea619fdd45304a84744aeac291861cc0776ef328c6effd5d8aff999dbeacbac"
+  }
+}

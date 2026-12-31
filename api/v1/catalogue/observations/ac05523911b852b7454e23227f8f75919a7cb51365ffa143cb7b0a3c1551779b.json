@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "String::Util",
+    "distribution": "String-Util",
+    "version": "1.36",
+    "retrievedAt": "2026-12-29T09:24:21.504Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/BAKERSCOT/String-Util-1.36",
+        "retrievedAt": "2026-12-29T09:24:21.504Z",
+        "sha256": "c648baa64318731d4054bb33a4cb19c39db98791a896c1468f05fa09cb378987",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "String-Util",
+      "version": "1.36",
+      "name": "String-Util-1.36",
+      "releasedAt": "2026-07-06T20:52:55Z",
+      "declaredPerl": "5.014",
+      "minimumPerl": "5.14.0"
+    },
+    "dataSha256": "511dac08b47f6279031e934f9755f002073fd016f84c957a940cdf5c76f1c209",
+    "id": "ac05523911b852b7454e23227f8f75919a7cb51365ffa143cb7b0a3c1551779b"
+  }
+}

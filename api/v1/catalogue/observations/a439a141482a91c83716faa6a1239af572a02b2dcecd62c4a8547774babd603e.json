@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Data::Printer",
+    "distribution": "Data-Printer",
+    "version": "1.002001",
+    "retrievedAt": "2026-12-06T04:47:27.679Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/GARU/Data-Printer-1.002001",
+        "retrievedAt": "2026-12-06T04:47:27.679Z",
+        "sha256": "be3ac9a4052bc2d6b84c722e7770677475a752cd529e8535e0b2cc2cccd2815a",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Data-Printer",
+      "version": "1.002001",
+      "name": "Data-Printer-1.002001",
+      "releasedAt": "2024-01-22T03:32:20Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "eafb03d485d0c951d6b9550263887dc65aa7c9d628e70094596e374b3160b39e",
+    "id": "a439a141482a91c83716faa6a1239af572a02b2dcecd62c4a8547774babd603e"
+  }
+}

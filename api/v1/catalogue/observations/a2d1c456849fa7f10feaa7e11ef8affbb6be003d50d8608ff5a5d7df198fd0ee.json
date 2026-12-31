@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Test::Fatal",
+    "distribution": "Test-Fatal",
+    "version": "0.019",
+    "retrievedAt": "2026-12-30T12:00:41.504Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/RJBS/Test-Fatal-0.019",
+        "retrievedAt": "2026-12-30T12:00:41.504Z",
+        "sha256": "188ae008f4abf0c1c8ef9074f2220afe4c7e75192efa6db6cb465430cc43530b",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Test-Fatal",
+      "version": "0.019",
+      "name": "Test-Fatal-0.019",
+      "releasedAt": "2026-09-13T06:08:39Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "796d7b19b55d076e4e887eb9d7775714d6fd06b85faabaec29903ef177082666",
+    "id": "a2d1c456849fa7f10feaa7e11ef8affbb6be003d50d8608ff5a5d7df198fd0ee"
+  }
+}

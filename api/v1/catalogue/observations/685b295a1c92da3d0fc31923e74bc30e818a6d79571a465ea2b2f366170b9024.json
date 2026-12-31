@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Log::Any",
+    "distribution": "Log-Any",
+    "version": "1.720",
+    "retrievedAt": "2026-12-30T12:00:16.190Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/PREACTION/Log-Any-1.720",
+        "retrievedAt": "2026-12-30T12:00:16.190Z",
+        "sha256": "09158a4456cb3b52c2911d574e7467eb9e7f3e3330b18832aff519fc7e2afaa5",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Log-Any",
+      "version": "1.720",
+      "name": "Log-Any-1.720",
+      "releasedAt": "2026-04-25T10:58:38Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "980b7af56d0ab1cea251994141a7fe79bd5d524c23aa67d52c10f39cc33706bc",
+    "id": "685b295a1c92da3d0fc31923e74bc30e818a6d79571a465ea2b2f366170b9024"
+  }
+}

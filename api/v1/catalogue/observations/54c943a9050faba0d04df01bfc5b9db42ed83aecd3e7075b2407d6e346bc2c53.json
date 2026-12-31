@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Getopt::Long",
+    "distribution": "Getopt-Long",
+    "version": "2.58",
+    "retrievedAt": "2026-12-24T22:22:42.945Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/JV/Getopt-Long-2.58",
+        "retrievedAt": "2026-12-24T22:22:42.945Z",
+        "sha256": "d423090792f7d4de67aa8ec44d9532940e64e7979c40297656bdf49628c0dbc3",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Getopt-Long",
+      "version": "2.58",
+      "name": "Getopt-Long-2.58",
+      "releasedAt": "2024-06-11T11:20:58Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "edbf26f0768c691c7acbb0edf31a0fb07d9c4f1ee60d70d38fd2332f26b92667",
+    "id": "54c943a9050faba0d04df01bfc5b9db42ed83aecd3e7075b2407d6e346bc2c53"
+  }
+}

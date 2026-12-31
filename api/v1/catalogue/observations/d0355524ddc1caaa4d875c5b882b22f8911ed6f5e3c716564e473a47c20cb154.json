@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Log::Any",
+    "distribution": "Log-Any",
+    "version": "1.720",
+    "retrievedAt": "2026-12-30T12:00:41.501Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/preaction/Log-Any",
+        "retrievedAt": "2026-12-30T12:00:41.068Z",
+        "sha256": "8abaabd8c6917ec413d9eb4cbd9e74a98d80fb59944f5b593bbbf9e2d3c2909c",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/preaction/Log-Any/commits?per_page=1",
+        "retrievedAt": "2026-12-30T12:00:41.501Z",
+        "sha256": "b2eea565e188817bfd1eceb6ad579e44bf865c1d89400bfc11b0a9179dac45ce",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/preaction/Log-Any",
+      "archived": false,
+      "commit": "776b4ec47cd3ec14e3a54348b3eb8c53c7aff77f",
+      "committedAt": "2026-04-25T10:58:14Z"
+    },
+    "dataSha256": "e699dc224af50c954ae865b9b77f3c3645b832ac81b5a6a11b0e982218e89ef5",
+    "id": "d0355524ddc1caaa4d875c5b882b22f8911ed6f5e3c716564e473a47c20cb154"
+  }
+}

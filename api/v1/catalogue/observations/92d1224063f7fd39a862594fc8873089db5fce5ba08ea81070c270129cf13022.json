@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Try::Tiny",
+    "distribution": "Try-Tiny",
+    "version": "0.32",
+    "retrievedAt": "2026-12-24T22:22:14.808Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ETHER/Try-Tiny-0.32",
+        "retrievedAt": "2026-12-24T22:22:14.808Z",
+        "sha256": "1394b8a7faab7f7391e454a9d836ff3affedd8a3d41a655a4b013af66a7b12fa",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Try-Tiny",
+      "version": "0.32",
+      "name": "Try-Tiny-0.32",
+      "releasedAt": "2024-08-16T22:25:06Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "903a6585e6a5c8424c11e46141689f465c3af8e6f2bd026194ea42486ae8c4e9",
+    "id": "92d1224063f7fd39a862594fc8873089db5fce5ba08ea81070c270129cf13022"
+  }
+}

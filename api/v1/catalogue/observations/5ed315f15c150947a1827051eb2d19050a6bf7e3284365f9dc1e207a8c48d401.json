@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "YAML::Tiny",
+    "distribution": "YAML-Tiny",
+    "version": "1.78",
+    "retrievedAt": "2026-12-29T09:04:46.260Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ETHER/YAML-Tiny-1.78",
+        "retrievedAt": "2026-12-29T09:04:46.260Z",
+        "sha256": "74e145a475ea0c620a9f2b35bbec36ee72d80ab2f7a0a3be59284a78b41a06d2",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "YAML-Tiny",
+      "version": "1.78",
+      "name": "YAML-Tiny-1.78",
+      "releasedAt": "2026-12-10T21:16:05Z",
+      "declaredPerl": "5.008001",
+      "minimumPerl": "5.8.1"
+    },
+    "dataSha256": "193a720321504ceab59e7b20dbe85349302226123def09d87e12e33eadb6b918",
+    "id": "5ed315f15c150947a1827051eb2d19050a6bf7e3284365f9dc1e207a8c48d401"
+  }
+}

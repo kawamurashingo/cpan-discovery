@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Try::Tiny",
+    "distribution": "Try-Tiny",
+    "version": "0.32",
+    "retrievedAt": "2026-12-24T22:22:36.452Z",
+    "options": {
+      "since": "2026-09-25T22:22:01.529Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Try-Tiny/0.32?since=2026-09-25T22%3A22%3A01.529Z",
+        "retrievedAt": "2026-12-24T22:22:36.452Z",
+        "sha256": "1937b894867aeffe480065d78b6c593ce1bd90fca812910216a1a90eeea760fe",
+        "httpStatus": 503
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-503",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "903cb11279d4a46d885708bdbaa467fe6b67c3baadff50e1eced97d845c11391"
+  }
+}

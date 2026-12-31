@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Role::Tiny",
+    "distribution": "Role-Tiny",
+    "version": "2.002005",
+    "retrievedAt": "2026-12-30T06:03:22.879Z",
+    "options": {
+      "since": "2026-10-01T06:02:58.461Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Role-Tiny/2.002005?since=2026-10-01T06%3A02%3A58.461Z",
+        "retrievedAt": "2026-12-30T06:03:22.879Z",
+        "sha256": "b243e0bd76ce7b77f79a24f14fc61dfe550f1597b4e873c843f214ff8a2f1386",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-01T06:02:58.461Z",
+      "total": 1144,
+      "counts": {
+        "pass": 1144,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "eedab072-0371-11f2-adb4-cdfa4c51124b",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.8.9",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-29T10:23:00Z"
+        },
+        {
+          "guid": "53315588-0306-11f2-b538-a836eafce958",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T21:33:00Z"
+        },
+        {
+          "guid": "a67058fe-02fa-11f2-b0fe-cc186e8775ea",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T20:09:00Z"
+        },
+        {
+          "guid": "0f054bd4-02d5-11f2-88a4-f63ee6a3c009",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T15:40:00Z"
+        },
+        {
+          "guid": "4f9dc6b8-02a7-11f2-acd8-d2f60e7440a3",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.32.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T10:13:00Z"
+        },
+        {
+          "guid": "44153170-02a5-11f2-a224-d7cef1ddd565",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.40.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-28T09:58:00Z"
+        },
+        {
+          "guid": "ebd79a02-02a4-11f2-aeb2-f502974bcbcc",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.42.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T09:56:00Z"
+        },
+        {
+          "guid": "82acfa5a-0285-11f2-8d00-b8f98ea7d6d6",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.2",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T06:11:00Z"
+        },
+        {
+          "guid": "2e276bac-0283-11f2-b6e8-a2171fdea224",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T05:54:00Z"
+        },
+        {
+          "guid": "aca6578a-027f-11f2-902a-fbc7166a3ca1",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.2",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T05:29:00Z"
+        },
+        {
+          "guid": "c8f77026-027b-11f2-a505-fe4719da48fd",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.3",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T05:01:00Z"
+        },
+        {
+          "guid": "76955f24-027a-11f2-b2c4-cdf2f9d73c77",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.3",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T04:52:00Z"
+        },
+        {
+          "guid": "b44bd1f0-0279-11f2-858f-bb918419097c",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T04:46:00Z"
+        },
+        {
+          "guid": "d490ae84-0276-11f2-a67d-d76ae8e2f645",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T04:26:00Z"
+        },
+        {
+          "guid": "8a849f6c-0276-11f2-9659-896be38b449f",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.2",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T04:24:00Z"
+        },
+        {
+          "guid": "d7a66360-0272-11f2-bc1b-8db399db24e3",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.2",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T03:57:00Z"
+        },
+        {
+          "guid": "55372cdc-026f-11f2-9dbd-8258166271e5",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T03:32:00Z"
+        },
+        {
+          "guid": "a83eaea0-026a-11f2-87ec-95c80c72a624",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.4",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T02:59:00Z"
+        },
+        {
+          "guid": "482718e0-026a-11f2-b992-bcc83645ceb7",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.3",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T02:56:00Z"
+        },
+        {
+          "guid": "195802b8-026a-11f2-9deb-bed806f57e8e",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.4",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T02:55:00Z"
+        },
+        {
+          "guid": "d1228ebe-0269-11f2-bd9d-9a95fa7af943",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T02:53:00Z"
+        },
+        {
+          "guid": "0ee93c10-0266-11f2-a85c-cc1f114524db",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.4",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T02:26:00Z"
+        },
+        {
+          "guid": "4d554a5a-0263-11f2-82c2-d32138743d34",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.4",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T02:06:00Z"
+        },
+        {
+          "guid": "610bb148-0262-11f2-bb72-c63486a82501",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T01:59:00Z"
+        },
+        {
+          "guid": "c6f14b72-0261-11f2-ab2d-ce206aed61f7",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T01:55:00Z"
+        },
+        {
+          "guid": "1944a79c-025e-11f2-b3c6-90e4d31e6de2",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T01:29:00Z"
+        },
+        {
+          "guid": "605e0f84-025d-11f2-8ecd-a6f08a699fe4",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.5",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T01:24:00Z"
+        },
+        {
+          "guid": "2cf51200-025d-11f2-bdc6-8d393fa895cb",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.5",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T01:22:00Z"
+        },
+        {
+          "guid": "720ffb3c-025a-11f2-9cdf-8d15efe0d98c",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.5",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T01:03:00Z"
+        },
+        {
+          "guid": "c66fc57a-0257-11f2-8264-ca4f96f908bb",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T00:44:00Z"
+        },
+        {
+          "guid": "adf42e1a-0256-11f2-a6e2-d44b15e00d96",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.5",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T00:36:00Z"
+        },
+        {
+          "guid": "0b634fda-0253-11f2-a6c3-e53d6c6f75e4",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T00:10:00Z"
+        },
+        {
+          "guid": "e00ff442-0251-11f2-bf5b-eca309aa9960",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T00:01:00Z"
+        },
+        {
+          "guid": "57c8fefe-0250-11f2-bae1-e96c002e315e",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T23:50:00Z"
+        },
+        {
+          "guid": "f8878016-024d-11f2-b219-967c3807be7d",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-27T23:33:00Z"
+        },
+        {
+          "guid": "181e8ca4-024d-11f2-9f41-8bd37dc99f48",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-27T23:27:00Z"
+        },
+        {
+          "guid": "73802324-024c-11f2-85dd-852d51fbbc67",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T23:22:00Z"
+        },
+        {
+          "guid": "ed650086-0244-11f2-aa84-f16314f27707",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-27T22:29:00Z"
+        },
+        {
+          "guid": "adae7da6-0243-11f2-ba6c-bd761ae22151",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-27T22:20:00Z"
+        },
+        {
+          "guid": "d980ea64-0242-11f2-803f-a5518a8e05f9",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-27T22:14:00Z"
+        },
+        {
+          "guid": "021a3ed6-0242-11f2-8c77-f990ef6d489b",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-27T22:08:00Z"
+        },
+        {
+          "guid": "d488203c-0241-11f2-9a4b-e26ffb50ce27",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T22:06:00Z"
+        },
+        {
+          "guid": "a94ddaba-0241-11f2-bf78-cf0cfeb265a4",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T22:05:00Z"
+        },
+        {
+          "guid": "9b5e0618-022e-11f2-a7af-3e1b6e8775ea",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "aarch64-freebsd",
+          "reportedAt": "2026-12-27T19:49:00Z"
+        },
+        {
+          "guid": "7c3b675a-0209-11f2-9b31-d084e3dd168c",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T15:23:00Z"
+        },
+        {
+          "guid": "ae1c2260-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-25T18:59:00Z"
+        },
+        {
+          "guid": "b2a90183-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-25T18:59:00Z"
+        },
+        {
+          "guid": "b6fc5db3-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-25T18:59:00Z"
+        },
+        {
+          "guid": "baf205aa-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-25T18:59:00Z"
+        },
+        {
+          "guid": "bedcb7b2-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-25T18:59:00Z"
+        },
+        {
+          "guid": "a37bda87-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-25T18:58:00Z"
+        },
+        {
+          "guid": "a83f6828-71c7-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-25T18:58:00Z"
+        },
+        {
+          "guid": "ba5520b4-002c-11f2-8f34-84d091c98efe",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T06:30:00Z"
+        },
+        {
+          "guid": "85fd2e98-000d-11f2-b978-bd6d569c7344",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.5",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-25T02:47:00Z"
+        },
+        {
+          "guid": "2deda0ac-000d-11f2-be01-cf0244d4cc91",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.5",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-25T02:45:00Z"
+        },
+        {
+          "guid": "78da553e-000c-11f2-aa4c-80fbe24a950a",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.5",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T02:39:00Z"
+        },
+        {
+          "guid": "fee9b8aa-000b-11f2-bf98-bcb7717e9b6c",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.6",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-25T02:36:00Z"
+        },
+        {
+          "guid": "a65a08d4-000b-11f2-af13-a92e76db8ca2",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-25T02:34:00Z"
+        },
+        {
+          "guid": "3a96f968-000b-11f2-9b0b-d23674090321",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.5",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-25T02:31:00Z"
+        },
+        {
+          "guid": "fad30dd0-000a-11f2-a81d-c56583ce1a32",
+          "grade": "pass",
+          "distribution": "Role-Tiny",
+          "version": "2.002005",
+          "perl": "5.43.6",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T02:29:00Z"
+        }
+      ]
+    },
+    "dataSha256": "df30cd9cb13805787a9b6495cf9eba53214c973895d0f6267636437edf657dd5",
+    "id": "312551d31fe6fe26bbd70d5af3b176d92b3bdbc258ee62bba862aac4de930cbc"
+  }
+}

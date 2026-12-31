@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "YAML::Tiny",
+    "distribution": "YAML-Tiny",
+    "version": "1.78",
+    "retrievedAt": "2026-12-29T09:04:39.348Z",
+    "options": {
+      "since": "2026-09-30T09:04:20.905Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/YAML-Tiny/1.78?since=2026-09-30T09%3A04%3A20.905Z",
+        "retrievedAt": "2026-12-29T09:04:39.348Z",
+        "sha256": "8047bfabdc2b7b98d686ba5ad29b262dce31ddae2fc1ee13c3913fc02695bbd1",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-30T09:04:20.905Z",
+      "total": 426,
+      "counts": {
+        "pass": 426,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "20cfb6be-0362-11f2-8895-f0c1bfce6b7d",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-12-29T08:30:00Z"
+        },
+        {
+          "guid": "9bce4ce0-0358-11f2-9111-ca57a7f0a200",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-29T07:22:00Z"
+        },
+        {
+          "guid": "fd14d9ea-0319-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-28T23:54:00Z"
+        },
+        {
+          "guid": "6f3d582e-02fe-11f2-9f43-f1eafecbb3c6",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T20:37:00Z"
+        },
+        {
+          "guid": "68d80826-02fe-11f2-b0fe-cc186e8775ea",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T20:36:00Z"
+        },
+        {
+          "guid": "b59ec800-02e7-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-28T17:54:00Z"
+        },
+        {
+          "guid": "f90d443c-02be-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.22.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T13:02:00Z"
+        },
+        {
+          "guid": "34573ba4-028a-11f2-80f4-a24d33f1db5e",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.2",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T06:45:00Z"
+        },
+        {
+          "guid": "f842dc88-0287-11f2-b6e8-9560d2b3e29d",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T06:29:00Z"
+        },
+        {
+          "guid": "5382a9ac-0283-11f2-ba1b-a6c556d0b8d6",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.2",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T05:55:00Z"
+        },
+        {
+          "guid": "91af83ba-0280-11f2-9ecd-cdc5f48765a0",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T05:36:00Z"
+        },
+        {
+          "guid": "1f0164b4-0280-11f2-a1c4-95769fa7ac0b",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T05:32:00Z"
+        },
+        {
+          "guid": "7e707ce6-027b-11f2-b5bd-85e2b8bf7f0f",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T04:59:00Z"
+        },
+        {
+          "guid": "731a19f8-0279-11f2-bb0a-d92c4dbe5905",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.2",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T04:45:00Z"
+        },
+        {
+          "guid": "342314c0-0279-11f2-b79a-c091c21cb62a",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T04:43:00Z"
+        },
+        {
+          "guid": "9e5fded4-0276-11f2-9144-a132b9f8776c",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.2",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T04:24:00Z"
+        },
+        {
+          "guid": "c98c636a-0272-11f2-9991-aa70c134be57",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T03:57:00Z"
+        },
+        {
+          "guid": "79d01110-0271-11f2-8269-d120ee6bcc19",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T03:48:00Z"
+        },
+        {
+          "guid": "63581ffe-0271-11f2-98e5-b7956e29272a",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.4",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T03:47:00Z"
+        },
+        {
+          "guid": "2efce962-026f-11f2-af40-a97c31cf07bf",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.4",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T03:31:00Z"
+        },
+        {
+          "guid": "3bd1f9f8-026e-11f2-ad47-9d689e18704e",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T03:24:00Z"
+        },
+        {
+          "guid": "eb6f54e2-026d-11f2-9e73-bc69549ebbee",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T03:22:00Z"
+        },
+        {
+          "guid": "8fb737ec-026c-11f2-926f-c4a0a9e95658",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.4",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T03:12:00Z"
+        },
+        {
+          "guid": "d03c6ffe-0266-11f2-9097-d0938a235cbf",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.4",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T02:31:00Z"
+        },
+        {
+          "guid": "aedead36-0266-11f2-ac00-d292975ab75b",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T02:30:00Z"
+        },
+        {
+          "guid": "83a83de4-0266-11f2-b523-e8b9118b025e",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T02:29:00Z"
+        },
+        {
+          "guid": "3a4fc89e-0264-11f2-a11d-e0b716452a3a",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.5",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T02:13:00Z"
+        },
+        {
+          "guid": "9f139d08-0261-11f2-bdc6-a2fb87463d16",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.5",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T01:54:00Z"
+        },
+        {
+          "guid": "8c3be1d4-025e-11f2-bd51-969c9fc7d658",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.5",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T01:32:00Z"
+        },
+        {
+          "guid": "171fc08e-025c-11f2-887a-cad7899d83bb",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T01:14:00Z"
+        },
+        {
+          "guid": "e1574dc4-025a-11f2-9a2d-a9f739ce08d5",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T01:06:00Z"
+        },
+        {
+          "guid": "e4d0b88c-025a-11f2-9d73-833fb31e7f83",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.5",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-28T01:06:00Z"
+        },
+        {
+          "guid": "14f08898-0257-11f2-95ac-d1c0eb9e6da3",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T00:39:00Z"
+        },
+        {
+          "guid": "1a02f87a-0257-11f2-a6c3-a1274ca01458",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T00:39:00Z"
+        },
+        {
+          "guid": "eaa00468-0253-11f2-b5a8-fb802c941ffc",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T00:16:00Z"
+        },
+        {
+          "guid": "fffe6846-0252-11f2-ae4b-e725c8683e73",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-28T00:09:00Z"
+        },
+        {
+          "guid": "8a4f5c00-0251-11f2-9f41-d4d1d21aee0b",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-27T23:59:00Z"
+        },
+        {
+          "guid": "6be17baa-0250-11f2-ada4-a6f0a6df1851",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T23:51:00Z"
+        },
+        {
+          "guid": "7005167e-0250-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-27T23:51:00Z"
+        },
+        {
+          "guid": "4beebec6-024a-11f2-aa84-8981ce3b77ad",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-27T23:07:00Z"
+        },
+        {
+          "guid": "36075618-024a-11f2-b36a-8a1fda924306",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-12-27T23:06:00Z"
+        },
+        {
+          "guid": "0433d4c8-0249-11f2-8efd-8d62ad3ad5e0",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-27T22:58:00Z"
+        },
+        {
+          "guid": "ebbc5052-0246-11f2-ad34-bdeaa4a628ac",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T22:43:00Z"
+        },
+        {
+          "guid": "1a0f0a5e-0246-11f2-86d4-e4e23f6ed48e",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-27T22:37:00Z"
+        },
+        {
+          "guid": "deae52d0-0245-11f2-9f7d-f810ce18078a",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T22:35:00Z"
+        },
+        {
+          "guid": "b04f33dc-0245-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T22:34:00Z"
+        },
+        {
+          "guid": "d9f96dae-023d-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-27T21:38:00Z"
+        },
+        {
+          "guid": "bc0c669c-0211-11f2-afc6-c6120ffe5a23",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T16:22:00Z"
+        },
+        {
+          "guid": "262d5078-01cb-11f2-ab7d-b5edad90d69c",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.22.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-27T07:57:00Z"
+        },
+        {
+          "guid": "d96f6a66-01a5-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T03:30:00Z"
+        },
+        {
+          "guid": "04ee0f32-018b-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T00:18:00Z"
+        },
+        {
+          "guid": "8daf9bce-0177-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.18.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-26T21:58:00Z"
+        },
+        {
+          "guid": "6ac16428-00f3-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-26T06:13:00Z"
+        },
+        {
+          "guid": "4b4eaf14-00e0-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T03:56:00Z"
+        },
+        {
+          "guid": "3455cf0e-71e2-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-25T22:09:00Z"
+        },
+        {
+          "guid": "c6730f41-71e0-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-25T21:58:00Z"
+        },
+        {
+          "guid": "cdc3b7fc-71e0-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-25T21:58:00Z"
+        },
+        {
+          "guid": "983cde92-71d0-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-25T20:02:00Z"
+        },
+        {
+          "guid": "68e7d1b0-71d0-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-25T20:01:00Z"
+        },
+        {
+          "guid": "f3cce94f-71cf-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "YAML-Tiny",
+          "version": "1.78",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-25T19:58:00Z"
+        }
+      ]
+    },
+    "dataSha256": "5e40e0d9c68dafd2c0fca5bc6b6318afdee7741cfd3a04c09499e6eb772cb805",
+    "id": "d1e52a482db33a161ec21d96c0f1cc72ecd5b6b3d653fbcd8662eb2465c6c70b"
+  }
+}

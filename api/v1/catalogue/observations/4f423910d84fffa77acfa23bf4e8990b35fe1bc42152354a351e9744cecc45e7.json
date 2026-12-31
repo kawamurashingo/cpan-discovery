@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "DBI",
+    "distribution": "DBI",
+    "version": "1.656",
+    "retrievedAt": "2026-12-24T22:22:12.247Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/perl5-dbi/dbi",
+        "retrievedAt": "2026-12-24T22:22:10.634Z",
+        "sha256": "567eaa5db31e3ade6aed622e94c2cadcdb822900bbdd9b85d2b7d70277124f61",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/perl5-dbi/dbi/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:22:12.247Z",
+        "sha256": "337ab44b4d39904f42d05488e0e250759603a35bd3f2fe359b8fc4bba8d4b3e1",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/perl5-dbi/dbi",
+      "archived": false,
+      "commit": "dd2c386c6d9d1e6bfdb97807f26f7c87c717de4e",
+      "committedAt": "2026-11-10T07:52:59Z"
+    },
+    "dataSha256": "1c004a06c511dfe1c2cc29281faa7db7ac2659c0db2afbfc88cda5417925a833",
+    "id": "4f423910d84fffa77acfa23bf4e8990b35fe1bc42152354a351e9744cecc45e7"
+  }
+}

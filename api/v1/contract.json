@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "cpan-discovery-contract",
+  "description": "Validated entry contract; this document is not a general JSON Schema.",
+  "stableRecipeId": "lowercase letter followed by lowercase letters, digits or hyphens",
+  "requiredLanguages": [
+    "en",
+    "ja"
+  ],
+  "requiredLocalizedFields": [
+    "title",
+    "summary",
+    "fit",
+    "benefit",
+    "boundary",
+    "task",
+    "outputLabel",
+    "verification",
+    "runNote"
+  ],
+  "executionProtocols": [
+    "script-output-v1",
+    "http-fixture-v1"
+  ],
+  "verificationStatuses": [
+    "checked-example",
+    "unverified"
+  ],
+  "runtimeDependencyOrigins": [
+    "cpan",
+    "perl-core"
+  ],
+  "executionAssessmentStatuses": [
+    "checked-example",
+    "historical-only",
+    "not-confirmed",
+    "mixed",
+    "unverified"
+  ],
+  "catalogueObservationStatuses": [
+    "observed",
+    "unavailable"
+  ],
+  "catalogueSourceKinds": [
+    "release",
+    "repository",
+    "security",
+    "tests"
+  ],
+  "catalogueHeaderScope": "Legacy catalogue header values are retained for v1 compatibility; they do not date every entry. Use per-record provenance, checkedAt and security.database.",
+  "catalogueCoverageScope": "Selected entries; retained per-record source statuses, not complete attempt history, freshness, PASS counts, advisory verdicts or safety certification.",
+  "catalogueFreshness": "Facts have independent retrieval times. Security negatives require both retrieval and database generation within the review window. Exact Perl patch queries require the same recorded numeric patch; a series query selects reported numeric patches. Explicit RC labels are preserved in counts and samples but do not qualify as numeric patch PASS evidence. Failed refreshes never renew confirmation.",
+  "executionFreshness": "Assessments are dated snapshots. Re-evaluate the original observations at consumer time; a series query only selects the actual observed patch versions.",
+  "checkedExampleRequirements": [
+    "dated HTTPS evidence source",
+    "actual environment",
+    "matching codeSha256",
+    "matching execution scope"
+  ],
+  "versioning": "Additive fields may appear within v1. Breaking changes require another API major version.",
+  "validator": "https://github.com/kawamurashingo/cpan-discovery/blob/main/lib/registry.cjs",
+  "documentation": "https://github.com/kawamurashingo/cpan-discovery/blob/main/API.md"
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "URI",
+    "distribution": "URI",
+    "version": "5.40",
+    "retrievedAt": "2026-12-24T22:22:22.420Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/OALDERS/URI-5.40",
+        "retrievedAt": "2026-12-24T22:22:22.420Z",
+        "sha256": "cfb010ef65f52839b8e32dfc4da08bfac321f7190f342289df98e13635e32001",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "URI",
+      "version": "5.40",
+      "name": "URI-5.40",
+      "releasedAt": "2026-10-19T19:58:31Z",
+      "declaredPerl": "5.008001",
+      "minimumPerl": "5.8.1"
+    },
+    "dataSha256": "0dfdf00b83cb393c909769c0534f04b0022dfe38a6c8b89d81eda542bb1edfd8",
+    "id": "adda9b4b9ea5b634d9b261fc65b1f78cbf16bcfc9ad2ebcac6661f61f45a5ed0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Path::Tiny",
+    "distribution": "Path-Tiny",
+    "version": "0.150",
+    "retrievedAt": "2026-12-24T22:22:03.320Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DAGOLDEN/Path-Tiny-0.150",
+        "retrievedAt": "2026-12-24T22:22:03.320Z",
+        "sha256": "d5c12935eee4481fddacfd0477c4411e7d110fb9a15c73556cc10cf8483acd9f",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Path-Tiny",
+      "version": "0.150",
+      "name": "Path-Tiny-0.150",
+      "releasedAt": "2025-07-21T14:59:51Z",
+      "declaredPerl": "5.008001",
+      "minimumPerl": "5.8.1"
+    },
+    "dataSha256": "e644d7663d0991c482d2c84f6b50b01d08ecc7063b6b72a9a9528e90a860aded",
+    "id": "711709da2648ad28286f3d88f9a27f0b675a5ae9faf5c3799b1e443ed73dd15b"
+  }
+}

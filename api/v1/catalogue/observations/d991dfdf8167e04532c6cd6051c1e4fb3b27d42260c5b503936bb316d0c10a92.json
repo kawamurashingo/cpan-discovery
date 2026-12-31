@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Role::Tiny",
+    "distribution": "Role-Tiny",
+    "version": "2.002005",
+    "retrievedAt": "2026-12-30T06:03:24.160Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/moose/Role-Tiny",
+        "retrievedAt": "2026-12-30T06:03:23.670Z",
+        "sha256": "e57a6cca08114f2f2bdc46b2ff63bf3d56abd160992044a67f34d1656faa0f67",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/moose/Role-Tiny/commits?per_page=1",
+        "retrievedAt": "2026-12-30T06:03:24.160Z",
+        "sha256": "154d174981b251dc62e6f4c31ae7d9eb4563359be5f3dd08cf268dd82d6a93ac",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/moose/Role-Tiny",
+      "archived": false,
+      "commit": "5997095d81a0f159c524960b05da3781b94556ca",
+      "committedAt": "2026-05-17T20:32:16Z"
+    },
+    "dataSha256": "08d0f436f9ee807e1b8157f6f284f4d248f31f8548b06edc86c8d2ea8b068360",
+    "id": "d991dfdf8167e04532c6cd6051c1e4fb3b27d42260c5b503936bb316d0c10a92"
+  }
+}

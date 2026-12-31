@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Text::Trim",
+    "distribution": "Text-Trim",
+    "version": "1.04",
+    "retrievedAt": "2026-12-29T09:24:15.861Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/RJT/Text-Trim-1.04",
+        "retrievedAt": "2026-12-29T09:24:15.861Z",
+        "sha256": "bbc5b50af44fcf48fe1c00537604261e6cdc5914e475154aa1cf49c4cc0a2dfe",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Text-Trim",
+      "version": "1.04",
+      "name": "Text-Trim-1.04",
+      "releasedAt": "2021-01-21T19:27:56Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "1ecbdb6a3f3a9ef1a19ccba370a138db775c9721998875527b1e25dcae702c7f",
+    "id": "6a8bf3a4370a7a2b84946de6d71248a9491a17ae61bbf93a6ac3b8b587557562"
+  }
+}

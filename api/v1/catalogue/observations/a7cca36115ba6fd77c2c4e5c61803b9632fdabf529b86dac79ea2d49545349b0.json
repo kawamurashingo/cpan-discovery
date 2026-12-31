@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Test::Warnings",
+    "distribution": "Test-Warnings",
+    "version": "0.038",
+    "retrievedAt": "2026-12-30T12:00:53.440Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ETHER/Test-Warnings-0.038",
+        "retrievedAt": "2026-12-30T12:00:53.440Z",
+        "sha256": "db9f7a26c43fe57fa040237851f5a50c0e74bbe322a9d400cced3355f7c45b5c",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Test-Warnings",
+      "version": "0.038",
+      "name": "Test-Warnings-0.038",
+      "releasedAt": "2025-02-02T00:28:11Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "6e3a65d2799795a8486cf14fc59d35efea1c6cf42c3b1b1dce462c53959b88df",
+    "id": "a7cca36115ba6fd77c2c4e5c61803b9632fdabf529b86dac79ea2d49545349b0"
+  }
+}

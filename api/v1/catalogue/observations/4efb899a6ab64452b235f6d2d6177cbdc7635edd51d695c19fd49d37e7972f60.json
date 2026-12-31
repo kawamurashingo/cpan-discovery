@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Time::Piece",
+    "distribution": "Time-Piece",
+    "version": "1.41",
+    "retrievedAt": "2026-12-24T22:23:23.627Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/Dual-Life/Time-Piece",
+        "retrievedAt": "2026-12-24T22:23:21.969Z",
+        "sha256": "28226bfc02b29dd70b53e83b71a7be90466bdf81430d893702fa92a56d3f6069",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/Dual-Life/Time-Piece/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:23:23.627Z",
+        "sha256": "7db58864706a1a25503e2912af8efb912a358eeb38a673e872473c753c387eff",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/Dual-Life/Time-Piece",
+      "archived": false,
+      "commit": "6d7c3324b77dc3553c55e05d6ead1ad2ece090d3",
+      "committedAt": "2025-11-12T22:38:34Z"
+    },
+    "dataSha256": "0505e410f1d804a8cfae1df111570062ce9cc2f9bde9719a28a2447aed72512f",
+    "id": "4efb899a6ab64452b235f6d2d6177cbdc7635edd51d695c19fd49d37e7972f60"
+  }
+}

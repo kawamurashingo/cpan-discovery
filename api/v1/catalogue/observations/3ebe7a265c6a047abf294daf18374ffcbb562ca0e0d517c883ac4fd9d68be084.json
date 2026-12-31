@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "File::Slurper",
+    "distribution": "File-Slurper",
+    "version": "0.014",
+    "retrievedAt": "2026-12-28T21:34:33.450Z",
+    "options": {
+      "since": "2026-09-29T21:33:49.268Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/File-Slurper/0.014?since=2026-09-29T21%3A33%3A49.268Z",
+        "retrievedAt": "2026-12-28T21:34:33.450Z",
+        "sha256": "663a5e409eb1e4c10a2023fa45a4855a9d3460c7e3fd2d6c3c57ae519e90a9cb",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-29T21:33:49.268Z",
+      "total": 228,
+      "counts": {
+        "pass": 227,
+        "fail": 0,
+        "na": 1,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "f5cc5838-0301-11f2-b538-a836eafce958",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T21:02:00Z"
+        },
+        {
+          "guid": "eacb9c0a-02ed-11f2-b0fe-cc186e8775ea",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T18:38:00Z"
+        },
+        {
+          "guid": "e09fc142-02df-11f2-a15c-c6c248ab9b10",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T16:58:00Z"
+        },
+        {
+          "guid": "3b3e419a-0223-11f2-9386-c025952a2c6d",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T18:27:00Z"
+        },
+        {
+          "guid": "b8b39a5c-01d4-11f2-ad2a-dc64056f1cd7",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.18.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-27T09:05:00Z"
+        },
+        {
+          "guid": "07c7c387-71ff-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-26T01:35:00Z"
+        },
+        {
+          "guid": "b3d2a83a-71ec-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-25T23:24:00Z"
+        },
+        {
+          "guid": "b9aec5d5-71ec-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-25T23:24:00Z"
+        },
+        {
+          "guid": "bd90e75b-71ec-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-25T23:24:00Z"
+        },
+        {
+          "guid": "827f03c3-71ec-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-25T23:22:00Z"
+        },
+        {
+          "guid": "f0bae38c-71ea-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-25T23:11:00Z"
+        },
+        {
+          "guid": "486aeb25-71ea-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-25T23:06:00Z"
+        },
+        {
+          "guid": "409f9ee1-71e0-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-25T21:55:00Z"
+        },
+        {
+          "guid": "2f96202c-71de-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-25T21:40:00Z"
+        },
+        {
+          "guid": "1e5aed84-0030-11f2-8da8-a78707c2e9e4",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T06:55:00Z"
+        },
+        {
+          "guid": "c8449c88-ff7b-11f1-9ec1-94342d6ede2b",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.36.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-24T09:24:00Z"
+        },
+        {
+          "guid": "ac51c270-ff72-11f1-a1f7-a8d3497cc1ba",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.40.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-24T08:19:00Z"
+        },
+        {
+          "guid": "11b0577c-ff5e-11f1-96da-a0d034919330",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "darwin",
+          "architecture": "darwin-thread-multi-2level",
+          "reportedAt": "2026-12-24T05:51:00Z"
+        },
+        {
+          "guid": "ba614d00-fe18-11f1-b840-e63bd97397b8",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-22T15:02:00Z"
+        },
+        {
+          "guid": "cb486c6a-fd7e-11f1-8775-81a6101a3aac",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.42.3",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T20:40:00Z"
+        },
+        {
+          "guid": "b03ecf4c-fd22-11f1-891d-fcd630d4cb43",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.22.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-21T09:41:00Z"
+        },
+        {
+          "guid": "841cc954-fd1e-11f1-8068-9a6222768ba4",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-12-21T09:11:00Z"
+        },
+        {
+          "guid": "00a89d2a-fd1c-11f1-a82d-c8774d7678e2",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.24.4",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-21T08:53:00Z"
+        },
+        {
+          "guid": "8b6396d2-fd1b-11f1-aa24-83d2e7b6b718",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-multi",
+          "reportedAt": "2026-12-21T08:50:00Z"
+        },
+        {
+          "guid": "6d0083a6-fd18-11f1-881b-bd8df8dd37b8",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-ld",
+          "reportedAt": "2026-12-21T08:27:00Z"
+        },
+        {
+          "guid": "03de7876-fd0c-11f1-a1c3-8ee7b5587b3d",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-21T06:59:00Z"
+        },
+        {
+          "guid": "0cfa241e-fcf8-11f1-a379-f980b8c6574e",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T04:36:00Z"
+        },
+        {
+          "guid": "d9f444c6-fcdb-11f1-a526-8884e024382d",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T01:14:00Z"
+        },
+        {
+          "guid": "9a46751a-fcdb-11f1-82a2-a7c7e56bd8c9",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-21T01:12:00Z"
+        },
+        {
+          "guid": "e30526b0-fcb9-11f1-861b-f562d629a97c",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T21:11:00Z"
+        },
+        {
+          "guid": "c1d4529c-fca3-11f1-86ab-8cfb6d8775ea",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-20T18:32:00Z"
+        },
+        {
+          "guid": "67ab1548-fc90-11f1-b560-840fc11a5c72",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-20T16:14:00Z"
+        },
+        {
+          "guid": "861f43d6-fc8c-11f1-8f29-bafd624703e4",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-20T15:46:00Z"
+        },
+        {
+          "guid": "179eb4c4-fc59-11f1-ba96-aa03eb59560b",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.28.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-20T09:38:00Z"
+        },
+        {
+          "guid": "c57c30da-fc4a-11f1-9c9b-bf702ce22006",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.32.1",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-20T07:55:00Z"
+        },
+        {
+          "guid": "ea203b3a-fc12-11f1-8d56-9a246ce1bf38",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T01:15:00Z"
+        },
+        {
+          "guid": "5ffc58a0-fb84-11f1-944b-bbd5f5a1dc76",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.38.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-19T08:15:00Z"
+        },
+        {
+          "guid": "7e89a56c-fb29-11f1-bbff-e10a66861b14",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-18T21:25:00Z"
+        },
+        {
+          "guid": "2746da10-fa32-11f1-be9b-7edddd40f755",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-17T15:54:00Z"
+        },
+        {
+          "guid": "0842e31a-f989-11f1-99ae-69a8d640f755",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-16T19:43:00Z"
+        },
+        {
+          "guid": "1ac2e368-f980-11f1-8c96-d0d871b813c0",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T18:40:00Z"
+        },
+        {
+          "guid": "ad4e6a40-f962-11f1-8d4e-ccb41fb90550",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T15:09:00Z"
+        },
+        {
+          "guid": "e17d2fde-f932-11f1-92c9-b4ca6df6506d",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.20.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-16T09:27:00Z"
+        },
+        {
+          "guid": "2bd930e4-f926-11f1-888e-90b6eb7c4874",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-16T07:56:00Z"
+        },
+        {
+          "guid": "b779418c-f86a-11f1-87b0-bcc5ad948b2e",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.26.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-15T09:34:00Z"
+        },
+        {
+          "guid": "9a6b5266-f85f-11f1-af28-b5aba20df6a9",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.30.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-15T08:14:00Z"
+        },
+        {
+          "guid": "e7b0332c-f858-11f1-b7c4-9a1a19ab1d20",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-15T07:26:00Z"
+        },
+        {
+          "guid": "6b057fea-f852-11f1-8c18-cb00ba282b4f",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.44.0",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-15T06:40:00Z"
+        },
+        {
+          "guid": "efa3cc1a-f70e-11f1-85b2-d52e62980104",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-13T16:04:00Z"
+        },
+        {
+          "guid": "5368be80-f5e4-11f1-aef5-74536e8775ea",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.42.3",
+          "os": "freebsd",
+          "architecture": "aarch64-freebsd-thread-multi",
+          "reportedAt": "2026-12-12T04:27:00Z"
+        },
+        {
+          "guid": "54ba4fee-f4a7-11f1-a2cb-9e5925060a3b",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-10T14:38:00Z"
+        },
+        {
+          "guid": "b4df12c8-f32c-11f1-a9f8-f7146222089a",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-08T17:27:00Z"
+        },
+        {
+          "guid": "1fd226d2-f1fd-11f1-94c7-e74eee030377",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-07T05:14:00Z"
+        },
+        {
+          "guid": "5881282c-f1d8-11f1-b9a4-9b6e7e240bb8",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-07T00:51:00Z"
+        },
+        {
+          "guid": "c98813de-f19a-11f1-a07b-b0221dfecdc7",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-06T17:30:00Z"
+        },
+        {
+          "guid": "686a76b4-ef92-11f1-b13d-902281aeed91",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-04T03:25:00Z"
+        },
+        {
+          "guid": "e584d430-ef8a-11f1-a02b-a1c68391f168",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-12-04T02:32:00Z"
+        },
+        {
+          "guid": "4a6b4b00-ef08-11f1-bbd2-6d056e8775ea",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.42.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-03T10:57:00Z"
+        },
+        {
+          "guid": "bfec13ea-ee91-11f1-8a6c-d0b520c09e99",
+          "grade": "na",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-02T20:48:00Z"
+        },
+        {
+          "guid": "1c8199f4-ee79-11f1-b1bc-8b95af792fb1",
+          "grade": "pass",
+          "distribution": "File-Slurper",
+          "version": "0.014",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-02T17:52:00Z"
+        }
+      ]
+    },
+    "dataSha256": "7302c2184b0f5dce35759f22bd37158a52cd9ede5c55c5cf573f5748eabed829",
+    "id": "3ebe7a265c6a047abf294daf18374ffcbb562ca0e0d517c883ac4fd9d68be084"
+  }
+}

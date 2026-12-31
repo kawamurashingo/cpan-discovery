@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "MIME::Base64",
+    "distribution": "MIME-Base64",
+    "version": "3.16",
+    "retrievedAt": "2026-12-28T21:34:23.574Z",
+    "options": {
+      "since": "2026-09-29T21:33:49.268Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/MIME-Base64/3.16?since=2026-09-29T21%3A33%3A49.268Z",
+        "retrievedAt": "2026-12-28T21:34:23.574Z",
+        "sha256": "86c1246a7c9b70441b40830c6f9549e2b80298ee561dc6faa6c6a584354ba964",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-29T21:33:49.268Z",
+      "total": 118,
+      "counts": {
+        "pass": 118,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "36e2607c-0228-11f2-a6e2-db2b6c9ba3b7",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T19:03:00Z"
+        },
+        {
+          "guid": "7d4c9456-fcc9-11f1-8b28-edc35cfb5226",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T23:02:00Z"
+        },
+        {
+          "guid": "62615393-7039-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-18T00:00:00Z"
+        },
+        {
+          "guid": "c7cd1ac3-7035-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T23:35:00Z"
+        },
+        {
+          "guid": "5234cf8c-7035-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-17T23:31:00Z"
+        },
+        {
+          "guid": "040dabc5-7033-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T23:15:00Z"
+        },
+        {
+          "guid": "aa400d65-7032-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T23:12:00Z"
+        },
+        {
+          "guid": "3dcd5cd6-7031-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-17T23:02:00Z"
+        },
+        {
+          "guid": "42deeb49-702d-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T22:34:00Z"
+        },
+        {
+          "guid": "44d9bff2-702b-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T22:19:00Z"
+        },
+        {
+          "guid": "995f8b1c-7029-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T22:07:00Z"
+        },
+        {
+          "guid": "a1aa8917-7028-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T22:01:00Z"
+        },
+        {
+          "guid": "46576d59-7027-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T21:51:00Z"
+        },
+        {
+          "guid": "35ba7be9-7027-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T21:50:00Z"
+        },
+        {
+          "guid": "bac369ca-7026-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T21:47:00Z"
+        },
+        {
+          "guid": "20b3d869-7025-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T21:35:00Z"
+        },
+        {
+          "guid": "9e946bd4-701f-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T20:56:00Z"
+        },
+        {
+          "guid": "6993069c-701e-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T20:47:00Z"
+        },
+        {
+          "guid": "6acb55e3-701c-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T20:33:00Z"
+        },
+        {
+          "guid": "f27761b4-7018-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T20:08:00Z"
+        },
+        {
+          "guid": "35c18143-7018-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-17T20:03:00Z"
+        },
+        {
+          "guid": "37c5959a-7017-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T19:56:00Z"
+        },
+        {
+          "guid": "f3412a1c-7014-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T19:40:00Z"
+        },
+        {
+          "guid": "baf27108-7012-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-17T19:24:00Z"
+        },
+        {
+          "guid": "59671746-7012-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T19:21:00Z"
+        },
+        {
+          "guid": "5ea50945-7012-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-17T19:21:00Z"
+        },
+        {
+          "guid": "ddb2537f-7011-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T19:18:00Z"
+        },
+        {
+          "guid": "d8fc968b-7011-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T19:17:00Z"
+        },
+        {
+          "guid": "fbfa6375-7010-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.4",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-17T19:11:00Z"
+        },
+        {
+          "guid": "41f0a276-f9a9-11f1-a21a-c40a6e8775ea",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-16T23:34:00Z"
+        },
+        {
+          "guid": "cbb1a56e-f98b-11f1-b99d-cde9e652dbee",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T20:03:00Z"
+        },
+        {
+          "guid": "cfdc7a7a-f95d-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-16T14:34:00Z"
+        },
+        {
+          "guid": "d2dad47e-6d35-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-14T03:57:00Z"
+        },
+        {
+          "guid": "ca01a744-6d33-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-14T03:43:00Z"
+        },
+        {
+          "guid": "28e2506c-6d32-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-14T03:31:00Z"
+        },
+        {
+          "guid": "7757fc8b-6d2d-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-14T02:58:00Z"
+        },
+        {
+          "guid": "4ef09b8a-6d2c-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-14T02:49:00Z"
+        },
+        {
+          "guid": "54667c49-6d2c-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-14T02:49:00Z"
+        },
+        {
+          "guid": "54fdba0e-6d2b-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-14T02:42:00Z"
+        },
+        {
+          "guid": "1db1f663-6d26-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-14T02:05:00Z"
+        },
+        {
+          "guid": "2baf40c4-6d26-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-14T02:05:00Z"
+        },
+        {
+          "guid": "4e35bd11-6d24-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-14T01:52:00Z"
+        },
+        {
+          "guid": "09a9c0d5-6d1c-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-14T00:53:00Z"
+        },
+        {
+          "guid": "33d25321-6d1b-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-14T00:47:00Z"
+        },
+        {
+          "guid": "06cd92ba-6d15-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-14T00:03:00Z"
+        },
+        {
+          "guid": "c6109216-6d02-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-13T21:52:00Z"
+        },
+        {
+          "guid": "72cf87af-6cfb-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-13T21:00:00Z"
+        },
+        {
+          "guid": "78a38cbe-6cf5-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-13T20:17:00Z"
+        },
+        {
+          "guid": "d13373f9-6cf3-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-13T20:05:00Z"
+        },
+        {
+          "guid": "a1316eda-f717-11f1-8a0b-c461dedc21a2",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-13T17:07:00Z"
+        },
+        {
+          "guid": "4abe4d8c-6cd8-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-13T16:48:00Z"
+        },
+        {
+          "guid": "2f1590cc-6cd8-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-13T16:47:00Z"
+        },
+        {
+          "guid": "e3c79d59-6cd6-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-13T16:38:00Z"
+        },
+        {
+          "guid": "b439d463-6cd3-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-13T16:15:00Z"
+        },
+        {
+          "guid": "b81cd043-6cd3-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-13T16:15:00Z"
+        },
+        {
+          "guid": "67fd3d37-6cd3-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-13T16:13:00Z"
+        },
+        {
+          "guid": "d8db2eeb-6cd2-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-13T16:09:00Z"
+        },
+        {
+          "guid": "2df6167a-6cd0-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-13T15:50:00Z"
+        },
+        {
+          "guid": "d1c85af7-6ccb-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-13T15:19:00Z"
+        },
+        {
+          "guid": "6d2d9ee3-6ccb-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "MIME-Base64",
+          "version": "3.16",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-13T15:16:00Z"
+        }
+      ]
+    },
+    "dataSha256": "5feeb12eb639b42f7a39b975dec821d1992e4376899a7717b0a57c687633dd6c",
+    "id": "30bf895822cefe7b756e0aaf4b2784e4e66fa5ad45b434f75c44efb8161a27e0"
+  }
+}

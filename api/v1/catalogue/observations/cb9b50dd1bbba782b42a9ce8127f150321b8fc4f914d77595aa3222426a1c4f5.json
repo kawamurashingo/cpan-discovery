@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "String::Util",
+    "distribution": "String-Util",
+    "version": "1.36",
+    "retrievedAt": "2026-12-29T09:25:01.002Z",
+    "options": {
+      "since": "2026-09-30T09:24:08.542Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/String-Util/1.36?since=2026-09-30T09%3A24%3A08.542Z",
+        "retrievedAt": "2026-12-29T09:25:01.002Z",
+        "sha256": "b978174ff0c7eea0addb11d6becd0755a9b7ad81fe6374e50abe4576b2e8d966",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-30T09:24:08.542Z",
+      "total": 302,
+      "counts": {
+        "pass": 299,
+        "fail": 0,
+        "na": 3,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "7415c000-035f-11f2-b59f-b31df688f019",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-12-29T08:11:00Z"
+        },
+        {
+          "guid": "40ce6580-0332-11f2-a7db-ff3eded10a2a",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-29T02:47:00Z"
+        },
+        {
+          "guid": "b2e8e0de-02c7-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T14:05:00Z"
+        },
+        {
+          "guid": "dc75350a-7181-1014-8029-955a16444852",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.42.3",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-27T14:24:00Z"
+        },
+        {
+          "guid": "8a718ea8-00a6-11f2-b8e2-97a39403b159",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-25T21:02:00Z"
+        },
+        {
+          "guid": "e5d779d0-004f-11f2-82d4-f7ae7945c3bf",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T10:42:00Z"
+        },
+        {
+          "guid": "4fd04032-0029-11f2-aee8-f556a1df1807",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.7",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-25T06:06:00Z"
+        },
+        {
+          "guid": "8452ae2a-fe8b-11f1-8407-c1ffd675460f",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-23T04:44:00Z"
+        },
+        {
+          "guid": "b99a1966-fe8a-11f1-95d8-d5f611dc29bc",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-multi-ld",
+          "reportedAt": "2026-12-23T04:38:00Z"
+        },
+        {
+          "guid": "2eecb0f4-fe89-11f1-83bf-89c8f73d7f33",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-23T04:27:00Z"
+        },
+        {
+          "guid": "574c5412-fe6d-11f1-b369-9b42f0756c53",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-23T01:08:00Z"
+        },
+        {
+          "guid": "58872846-fe6a-11f1-84fc-bd24476eb547",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-23T00:46:00Z"
+        },
+        {
+          "guid": "efb3086a-fd3a-11f1-a606-926cd0a8da8e",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-21T12:34:00Z"
+        },
+        {
+          "guid": "17fa017a-fd13-11f1-aca3-ad89cd955ab0",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T07:49:00Z"
+        },
+        {
+          "guid": "1bd28396-fcd5-11f1-9765-bf286e8775ea",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-21T00:26:00Z"
+        },
+        {
+          "guid": "3a052730-fc2e-11f1-bc02-b3d23d9c5e7d",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T04:31:00Z"
+        },
+        {
+          "guid": "2531bd04-fa86-11f1-9497-d753aadd73f6",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-18T01:55:00Z"
+        },
+        {
+          "guid": "e329e36a-fa25-11f1-b83e-e1d0ea9ac7a7",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-17T14:26:00Z"
+        },
+        {
+          "guid": "e56c6b78-fa0e-11f1-bbb3-e6f61dbf699b",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-17T11:42:00Z"
+        },
+        {
+          "guid": "b155fd76-f9dd-11f1-b3a6-e26935265d3f",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd-thread-multi",
+          "reportedAt": "2026-12-17T05:49:00Z"
+        },
+        {
+          "guid": "c1e751da-f965-11f1-9953-cc2f0ce01607",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-16T15:31:00Z"
+        },
+        {
+          "guid": "26ea0c24-f963-11f1-816f-e0a325477f63",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T15:12:00Z"
+        },
+        {
+          "guid": "8a4c8eb8-6f34-1014-8029-d7141dcc7390",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.38.4",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-15T13:48:00Z"
+        },
+        {
+          "guid": "2488c216-f758-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-14T00:48:00Z"
+        },
+        {
+          "guid": "ab14b9ef-6ed4-1014-8029-c60c23a8b7a2",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.42.2",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-13T14:52:00Z"
+        },
+        {
+          "guid": "c10f7a8c-f701-11f1-b2b2-f04b875db9db",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-13T14:30:00Z"
+        },
+        {
+          "guid": "40360044-f6ec-11f1-963a-d088b7443f30",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-13T11:56:00Z"
+        },
+        {
+          "guid": "af321f0c-f6db-11f1-939e-32fd6d8775ea",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.42.3",
+          "os": "freebsd",
+          "architecture": "aarch64-freebsd-thread-multi",
+          "reportedAt": "2026-12-13T09:58:00Z"
+        },
+        {
+          "guid": "b2e0aa24-f6db-11f1-939e-32fd6d8775ea",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.42.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-13T09:58:00Z"
+        },
+        {
+          "guid": "ce78c7f2-6ea9-1014-8029-99668e0682ae",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.36.3",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-12T17:52:00Z"
+        },
+        {
+          "guid": "c608271c-f640-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-12T15:29:00Z"
+        },
+        {
+          "guid": "44bbe604-f5c7-11f1-a534-d2ea97cb1fc2",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-12T00:59:00Z"
+        },
+        {
+          "guid": "d3f06e44-f5b3-11f1-aa25-dd3edb2c389c",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-11T22:40:00Z"
+        },
+        {
+          "guid": "fcd1eb92-f54c-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-11T10:24:00Z"
+        },
+        {
+          "guid": "e17f7918-f489-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-10T11:07:00Z"
+        },
+        {
+          "guid": "1f9693b0-f464-11f1-ad7b-9faf7671a68d",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-10T06:37:00Z"
+        },
+        {
+          "guid": "3ffa4c48-f449-11f1-82b9-e767ff44b7ec",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-10T03:24:00Z"
+        },
+        {
+          "guid": "29e9731e-f441-11f1-86b7-99d5ff04e4d4",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-10T02:26:00Z"
+        },
+        {
+          "guid": "304fc26e-f41c-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-09T22:02:00Z"
+        },
+        {
+          "guid": "dbf07409-6e0c-1014-8029-9c48688a9782",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.4",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-09T13:01:00Z"
+        },
+        {
+          "guid": "88c4ca52-f3a9-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-09T08:21:00Z"
+        },
+        {
+          "guid": "69ce8350-f349-11f1-8c8f-b3a24940c6eb",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-08T20:53:00Z"
+        },
+        {
+          "guid": "54962a4e-f315-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-08T14:40:00Z"
+        },
+        {
+          "guid": "ef0acf12-f28e-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-07T22:38:00Z"
+        },
+        {
+          "guid": "b7c40af2-f232-11f1-9b34-878100bcd500",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-07T11:38:00Z"
+        },
+        {
+          "guid": "0edc5dec-f208-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-07T06:33:00Z"
+        },
+        {
+          "guid": "a0a3426c-f1f0-11f1-b679-def629ad2443",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-07T03:45:00Z"
+        },
+        {
+          "guid": "00f0f856-f176-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-06T13:07:00Z"
+        },
+        {
+          "guid": "5cbd8b0e-f0e0-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-05T19:16:00Z"
+        },
+        {
+          "guid": "bf020124-f099-11f1-8577-de6d89a31397",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.0",
+          "os": "darwin",
+          "architecture": "darwin-thread-multi-ld-2level",
+          "reportedAt": "2026-12-05T10:50:00Z"
+        },
+        {
+          "guid": "a18e6b9a-f04a-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-05T01:24:00Z"
+        },
+        {
+          "guid": "d91894fc-f002-11f1-a033-a97f1bf0a379",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-12-04T16:50:00Z"
+        },
+        {
+          "guid": "1651aa36-eff7-11f1-943f-9515c0f8b3ad",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-04T15:26:00Z"
+        },
+        {
+          "guid": "1d203a0e-eff6-11f1-b791-f9df69f9388f",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-04T15:19:00Z"
+        },
+        {
+          "guid": "a08aaa50-efe2-11f1-aaf0-e5a6d0c08cdb",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-04T13:00:00Z"
+        },
+        {
+          "guid": "a92af164-efa2-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-04T05:22:00Z"
+        },
+        {
+          "guid": "8966c6b6-ef82-11f1-ae20-b33b3ca11f29",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.18.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-04T01:32:00Z"
+        },
+        {
+          "guid": "a68e8179-6ceb-1014-8029-ed3abacda49f",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.44.0",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-03T15:23:00Z"
+        },
+        {
+          "guid": "f655656c-eefa-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.34.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-03T09:21:00Z"
+        },
+        {
+          "guid": "ee4856ee-eed3-11f1-a49c-b88ce18ea7c2",
+          "grade": "pass",
+          "distribution": "String-Util",
+          "version": "1.36",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-03T04:42:00Z"
+        }
+      ]
+    },
+    "dataSha256": "030425cec5c3d39cf3677322284ff48643b137cc3d37046dd61616802de2d935",
+    "id": "cb9b50dd1bbba782b42a9ce8127f150321b8fc4f914d77595aa3222426a1c4f5"
+  }
+}

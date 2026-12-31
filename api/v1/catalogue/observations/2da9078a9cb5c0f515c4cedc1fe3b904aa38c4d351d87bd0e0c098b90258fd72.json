@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Log::Any",
+    "distribution": "Log-Any",
+    "version": "1.720",
+    "retrievedAt": "2026-12-30T12:00:38.436Z",
+    "options": {
+      "since": "2026-10-01T12:00:16.188Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Log-Any/1.720?since=2026-10-01T12%3A00%3A16.188Z",
+        "retrievedAt": "2026-12-30T12:00:38.436Z",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "httpStatus": null
+      }
+    ],
+    "status": "unavailable",
+    "error": "fetch-unavailable",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "2da9078a9cb5c0f515c4cedc1fe3b904aa38c4d351d87bd0e0c098b90258fd72"
+  }
+}

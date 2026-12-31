@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "policy": {
+    "catalogueScope": "Dated module observations, not a security certification or production adoption count.",
+    "recipeScope": "A checked small example is not a complete distribution test or support matrix.",
+    "securityFreshness": "Apply per-record checkedAt, provenance, security database generation time and securityMaxAgeDays; missing or expired evidence is not a clean result.",
+    "catalogueEvidence": "Use each fact's provenance and security database generation time. Preserved records are factual excerpts with upstream response hashes; CPAN Testers summaries are reported distribution outcomes, not independent log reviews or recipe CI.",
+    "mappings": "Python/Ruby tools are task starting points, not equivalent APIs or a language ranking.",
+    "executionFreshness": "Execution summaries are evaluated at the recorded snapshot time. Re-evaluate recentUntil at consumer time; older results remain historical observations."
+  },
+  "recipe": {
+    "id": "inspect",
+    "module": "Data::Dumper",
+    "candidate": "Data::Printer",
+    "filename": "inspect_data.pl",
+    "install": "",
+    "run": "perl inspect_data.pl",
+    "code": "use strict;\nuse warnings;\nuse Data::Dumper;\n\nlocal $Data::Dumper::Sortkeys = 1;\nlocal $Data::Dumper::Terse = 1;\nprint Dumper({ job => 'backup', status => 'ok' });\n",
+    "output": "{\n  'job' => 'backup',\n  'status' => 'ok'\n}\n",
+    "docs": "https://perldoc.perl.org/Data::Dumper",
+    "familiar": {
+      "python": {
+        "label": "pprint",
+        "url": "https://docs.python.org/3/library/pprint.html"
+      },
+      "ruby": {
+        "label": "pp",
+        "url": "https://docs.ruby-lang.org/en/master/PP.html"
+      }
+    },
+    "en": {
+      "title": "See what is in your data",
+      "summary": "Start with Data::Dumper, included with Perl. Print a nested data structure without installing another module.",
+      "fit": "A useful fit for inspecting the data in an existing script. Explore Data::Printer for colour and richer object inspection.",
+      "benefit": "Included with Perl",
+      "boundary": "This recipe uses core Data::Dumper. The catalogue link explores Data::Printer as a separate option.",
+      "task": "Inspect nested data",
+      "outputLabel": "Output from this example",
+      "verification": "Example output checked on Linux x86_64, Perl 5.40.1, Data::Dumper 2.189. Sortkeys keeps the order reproducible.",
+      "runNote": "Save as inspect_data.pl and run it with Perl. Data::Dumper is included in a full Perl installation."
+    },
+    "ja": {
+      "title": "データの中身を見る",
+      "summary": "Perl同梱のData::Dumperですぐに始められます。追加モジュールを入れずに、データ構造の中身を表示できます。",
+      "fit": "既存スクリプトの変数を確認したい場合に。色付き表示や詳しいオブジェクト表示にはData::Printerも探せます。",
+      "benefit": "Perlに同梱",
+      "boundary": "このレシピはPerl同梱のData::Dumperを使います。カタログへのリンクでは別の選択肢としてData::Printerを紹介しています。",
+      "task": "データの中身を見たい",
+      "outputLabel": "このコードの出力",
+      "verification": "Linux x86_64・Perl 5.40.1・Data::Dumper 2.189で出力を確認。Sortkeysで表示順を揃えています。",
+      "runNote": "inspect_data.plとして保存してPerlで実行します。Data::Dumperは通常のPerl一式に含まれます。"
+    },
+    "domain": "developer-tools",
+    "input": {
+      "kind": "inline"
+    },
+    "runtimeDependencies": [
+      {
+        "module": "Data::Dumper",
+        "distribution": null,
+        "version": null,
+        "origin": "perl-core",
+        "source": "https://perldoc.perl.org/Data::Dumper"
+      }
+    ],
+    "check": {
+      "protocol": "script-output-v1"
+    },
+    "verificationEvidence": {
+      "status": "checked-example",
+      "checkedAt": "2026-12-06",
+      "source": "https://github.com/kawamurashingo/cpan-discovery/blob/468066322d2a44e0b2424d7cbc2ac32fd11d9e37/RECIPE_CHECKS.md",
+      "environment": {
+        "perl": "5.40.1",
+        "os": "Linux",
+        "architecture": "x86_64"
+      },
+      "scope": "script-output-v1",
+      "codeSha256": "78aa7f339d9c351260dc52ced8937fdbd4b789c19df5d1da80b30d68e5b6e6d9"
+    },
+    "executionEvidence": {
+      "status": "checked-example",
+      "evaluatedAt": "2026-12-06T04:04:19.411Z",
+      "scope": "Recorded small recipe checks only; no full module/platform or production compatibility claim.",
+      "selection": {
+        "perl": null,
+        "os": null,
+        "perlMatch": "exact observed version when specified"
+      },
+      "observedEnvironments": [
+        {
+          "architecture": "x86_64-linux",
+          "modules": {
+            "Data::Dumper": "2.192",
+            "HTTP::Tiny": "0.096",
+            "Text::CSV_PP": "2.06"
+          },
+          "os": "linux",
+          "perl": "v5.44.0",
+          "checkedAt": "2026-12-05T23:38:55.168Z",
+          "source": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365"
+        },
+        {
+          "architecture": "x86_64-linux",
+          "modules": {
+            "Data::Dumper": "2.192",
+            "HTTP::Tiny": "0.096",
+            "Text::CSV_PP": "2.06"
+          },
+          "os": "linux",
+          "perl": "v5.42.3",
+          "checkedAt": "2026-12-05T23:38:54.498Z",
+          "source": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365"
+        },
+        {
+          "architecture": "x86_64-linux",
+          "modules": {
+            "Data::Dumper": "2.189",
+            "HTTP::Tiny": "0.096",
+            "Text::CSV_PP": "2.06"
+          },
+          "os": "linux",
+          "perl": "v5.40.5",
+          "checkedAt": "2026-12-05T23:39:00.062Z",
+          "source": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365"
+        }
+      ],
+      "observations": [
+        {
+          "artifactId": 15958888075,
+          "runId": 47583512365,
+          "source": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365",
+          "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+          "checkedAt": "2026-12-05T23:38:55.168Z",
+          "reportSha256": "5ccc401bf6a07e7078e54c83f99663e09b5c36e90f604177240e74effcd740e1",
+          "report": "api/v1/execution/reports/15958888075.json",
+          "codeSha256": "78aa7f339d9c351260dc52ced8937fdbd4b789c19df5d1da80b30d68e5b6e6d9",
+          "protocol": "script-output-v1",
+          "environment": {
+            "architecture": "x86_64-linux",
+            "modules": {
+              "Data::Dumper": "2.192",
+              "HTTP::Tiny": "0.096",
+              "Text::CSV_PP": "2.06"
+            },
+            "os": "linux",
+            "perl": "v5.44.0"
+          },
+          "outcome": "passed",
+          "matchesCurrentRecipe": true,
+          "freshness": "recent",
+          "recentUntil": "2027-03-05T23:38:55.168Z",
+          "reasons": []
+        },
+        {
+          "artifactId": 15959631612,
+          "runId": 47583512365,
+          "source": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365",
+          "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+          "checkedAt": "2026-12-05T23:38:54.498Z",
+          "reportSha256": "139a8190912c13b73db8fa891b3fdb968d457a9ac3d675bf022a56e5bc8d550f",
+          "report": "api/v1/execution/reports/15959631612.json",
+          "codeSha256": "78aa7f339d9c351260dc52ced8937fdbd4b789c19df5d1da80b30d68e5b6e6d9",
+          "protocol": "script-output-v1",
+          "environment": {
+            "architecture": "x86_64-linux",
+            "modules": {
+              "Data::Dumper": "2.192",
+              "HTTP::Tiny": "0.096",
+              "Text::CSV_PP": "2.06"
+            },
+            "os": "linux",
+            "perl": "v5.42.3"
+          },
+          "outcome": "passed",
+          "matchesCurrentRecipe": true,
+          "freshness": "recent",
+          "recentUntil": "2027-03-05T23:38:54.498Z",
+          "reasons": []
+        },
+        {
+          "artifactId": 15959960175,
+          "runId": 47583512365,
+          "source": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365",
+          "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+          "checkedAt": "2026-12-05T23:39:00.062Z",
+          "reportSha256": "c520c0e36603a626157bc206811e8df0a6246b81283b45657ae33cebfdc8ef16",
+          "report": "api/v1/execution/reports/15959960175.json",
+          "codeSha256": "78aa7f339d9c351260dc52ced8937fdbd4b789c19df5d1da80b30d68e5b6e6d9",
+          "protocol": "script-output-v1",
+          "environment": {
+            "architecture": "x86_64-linux",
+            "modules": {
+              "Data::Dumper": "2.189",
+              "HTTP::Tiny": "0.096",
+              "Text::CSV_PP": "2.06"
+            },
+            "os": "linux",
+            "perl": "v5.40.5"
+          },
+          "outcome": "passed",
+          "matchesCurrentRecipe": true,
+          "freshness": "recent",
+          "recentUntil": "2027-03-05T23:39:00.062Z",
+          "reasons": []
+        }
+      ]
+    },
+    "links": {
+      "record": "api/v1/recipes/inspect.json",
+      "script": "downloads/inspect_data.pl"
+    }
+  }
+}

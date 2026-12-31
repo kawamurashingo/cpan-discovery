@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Try::Tiny",
+    "distribution": "Try-Tiny",
+    "version": "0.32",
+    "retrievedAt": "2026-12-24T22:22:19.600Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/p5sagit/Try-Tiny",
+        "retrievedAt": "2026-12-24T22:22:16.928Z",
+        "sha256": "ef8cfa2ec3e9cdf820b9ad7d990ec07f063ac85a3699b0d09f791119c2df8021",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/p5sagit/Try-Tiny/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:22:19.600Z",
+        "sha256": "839bcea3a378370089afdbec45f3447e6af7854ffdda8a6c4209898fe11a9899",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/p5sagit/Try-Tiny",
+      "archived": false,
+      "commit": "1263cb9fb2a9758205917879529f5a2fcda71e9d",
+      "committedAt": "2024-08-24T16:13:07Z"
+    },
+    "dataSha256": "23165fdc66f53f418c9d86ee9d84d0182e9fe7c0a3adc95c113506e1ee957547",
+    "id": "4a987ff1f08beccfb7b61576a55b905ec00be515e9e344994637e8c44872c0ab"
+  }
+}

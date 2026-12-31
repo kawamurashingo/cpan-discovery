@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "DateTime",
+    "distribution": "DateTime",
+    "version": "1.68",
+    "retrievedAt": "2026-12-24T22:22:30.128Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DROLSKY/DateTime-1.68",
+        "retrievedAt": "2026-12-24T22:22:30.128Z",
+        "sha256": "db415c2ccb8c10651a52c191d2d22fad89b6958958905ee71ad8a62e333c841d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "DateTime",
+      "version": "1.68",
+      "name": "DateTime-1.68",
+      "releasedAt": "2026-10-30T03:58:05Z",
+      "declaredPerl": "5.008004",
+      "minimumPerl": "5.8.4"
+    },
+    "dataSha256": "7eb902e3aa4af424f160ffb338063d068ed60aeac27b442407078e0cae53f4cd",
+    "id": "05f81ba9ecd993bc26fb39b2dffb60d0236dbbe16577dd4bbe29840e929e6e3c"
+  }
+}

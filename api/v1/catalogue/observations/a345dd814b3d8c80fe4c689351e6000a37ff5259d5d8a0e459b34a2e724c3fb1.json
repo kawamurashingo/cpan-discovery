@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Module::Runtime",
+    "distribution": "Module-Runtime",
+    "version": "0.018",
+    "retrievedAt": "2026-12-30T06:03:16.043Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/HAARG/Module-Runtime-0.018",
+        "retrievedAt": "2026-12-30T06:03:16.043Z",
+        "sha256": "fee050369119350cb6b0441fd8d1d9124ee92b441aec3bf6e67ea4a9a296a02c",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Module-Runtime",
+      "version": "0.018",
+      "name": "Module-Runtime-0.018",
+      "releasedAt": "2025-04-21T12:13:54Z",
+      "declaredPerl": "5.006000",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "a724a711bc9ce8c78b4516c34da0bb31c52f0243ef659c7f0db466f3e35f577f",
+    "id": "a345dd814b3d8c80fe4c689351e6000a37ff5259d5d8a0e459b34a2e724c3fb1"
+  }
+}

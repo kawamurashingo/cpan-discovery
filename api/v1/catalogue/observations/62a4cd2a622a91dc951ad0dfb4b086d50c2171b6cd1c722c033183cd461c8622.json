@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Test::Differences",
+    "distribution": "Test-Differences",
+    "version": "0.73",
+    "retrievedAt": "2026-12-30T12:01:11.670Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DCANTRELL/Test-Differences-0.73",
+        "retrievedAt": "2026-12-30T12:01:11.670Z",
+        "sha256": "d6c58a63245761e40dffd87950215b0d9d6360d14f5d19fece398e3814436c7b",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Test-Differences",
+      "version": "0.73",
+      "name": "Test-Differences-0.73",
+      "releasedAt": "2026-10-03T18:28:00Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "fcfb4d665dec1a74447d2c815aa9fa0e2837f27b927f71dc6b00eaff9d18b948",
+    "id": "62a4cd2a622a91dc951ad0dfb4b086d50c2171b6cd1c722c033183cd461c8622"
+  }
+}

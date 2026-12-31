@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::Temp",
+    "distribution": "File-Temp",
+    "version": "0.2312",
+    "retrievedAt": "2026-12-28T21:34:36.990Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/ETHER/File-Temp-0.2312",
+        "retrievedAt": "2026-12-28T21:34:36.990Z",
+        "sha256": "5058a23106f4efc42d11f39f9abdb6102f7a7fc880484b530a3cf8710ddbc381",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "File-Temp",
+      "version": "0.2312",
+      "name": "File-Temp-0.2312",
+      "releasedAt": "2025-09-01T18:57:33Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "eb40873073c63bf9434fa2aa459c3fc7ebb3c0c1e8e4693733bd64ad00e48fb9",
+    "id": "8b77c1a09bc3e419755268feabbf7861ddf068539edb38a9114ea27be09f4bf9"
+  }
+}

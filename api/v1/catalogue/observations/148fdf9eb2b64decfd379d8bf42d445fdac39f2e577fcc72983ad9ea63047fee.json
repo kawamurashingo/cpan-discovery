@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Archive::Tar",
+    "distribution": "Archive-Tar",
+    "version": "3.14",
+    "retrievedAt": "2026-12-24T22:23:14.196Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/jib/archive-tar-new",
+        "retrievedAt": "2026-12-24T22:23:09.795Z",
+        "sha256": "14b9c8d382c34aa9dacd62fe920c3792e62845e2667d9ec205f75eb896cc2836",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/jib/archive-tar-new/commits?per_page=1",
+        "retrievedAt": "2026-12-24T22:23:14.196Z",
+        "sha256": "54e3c1260891103ea11a0b412e0b90765feb928b0a4596f799ec852dda15c981",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/jib/archive-tar-new",
+      "archived": false,
+      "commit": "94baa39ff8cc62b18664cf98e3008872b3ab1046",
+      "committedAt": "2026-10-01T23:10:57Z"
+    },
+    "dataSha256": "9cae6e5c5f746867b78a0377841386ba4e4f89e595f5093f0ea356a2a3569587",
+    "id": "148fdf9eb2b64decfd379d8bf42d445fdac39f2e577fcc72983ad9ea63047fee"
+  }
+}

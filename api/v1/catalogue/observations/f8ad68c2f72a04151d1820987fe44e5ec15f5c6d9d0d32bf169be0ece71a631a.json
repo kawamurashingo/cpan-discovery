@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "List::Util",
+    "distribution": "Scalar-List-Utils",
+    "version": "1.71",
+    "retrievedAt": "2026-12-29T09:25:41.124Z",
+    "options": {
+      "since": "2026-09-30T09:24:08.542Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Scalar-List-Utils/1.71?since=2026-09-30T09%3A24%3A08.542Z",
+        "retrievedAt": "2026-12-29T09:25:41.124Z",
+        "sha256": "197b1d24071f7abcdc4891b14ab3087f7afa2a50d722e614fc06f838c6e26517",
+        "httpStatus": 200
+      }
+    ],
+    "status": "unavailable",
+    "error": "missing exact report environment",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "f8ad68c2f72a04151d1820987fe44e5ec15f5c6d9d0d32bf169be0ece71a631a"
+  }
+}

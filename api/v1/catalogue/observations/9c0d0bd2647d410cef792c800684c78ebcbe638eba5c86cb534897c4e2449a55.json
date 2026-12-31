@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "IPC::System::Simple",
+    "distribution": "IPC-System-Simple",
+    "version": "1.30",
+    "retrievedAt": "2026-12-29T09:24:30.022Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/JKEENAN/IPC-System-Simple-1.30",
+        "retrievedAt": "2026-12-29T09:24:30.022Z",
+        "sha256": "5e2d8ce27702eb7395bc2548509fd16876fac427f510397c4bf6813d23c7b1b2",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "IPC-System-Simple",
+      "version": "1.30",
+      "name": "IPC-System-Simple-1.30",
+      "releasedAt": "2020-03-24T01:37:42Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "01e8123b416154083ab0cce0debb150275a44b5a004b3aa0982b083ba5806676",
+    "id": "9c0d0bd2647d410cef792c800684c78ebcbe638eba5c86cb534897c4e2449a55"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "Cpanel::JSON::XS",
+    "distribution": "Cpanel-JSON-XS",
+    "version": "4.86",
+    "retrievedAt": "2026-12-29T09:04:38.952Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/RURBAN/Cpanel-JSON-XS-4.86",
+        "retrievedAt": "2026-12-29T09:04:38.952Z",
+        "sha256": "3e2c0a7492faf004006379c5481d2ded14d01474f56dba9f56d7449955b4f993",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Cpanel-JSON-XS",
+      "version": "4.86",
+      "name": "Cpanel-JSON-XS-4.86",
+      "releasedAt": "2026-12-23T18:09:16Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "85384aa834a8a6c1b21587917182d22d7a95e4accc29fc006472a48aeff14519",
+    "id": "88e73c61e87d1e7ff814f04b6aee53cab526744678ba21476e92f1288f4d82e9"
+  }
+}

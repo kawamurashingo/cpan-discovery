@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Text::Diff",
+    "distribution": "Text-Diff",
+    "version": "1.46",
+    "retrievedAt": "2026-12-28T21:34:13.723Z",
+    "options": {
+      "since": "2026-09-29T21:33:49.268Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Text-Diff/1.46?since=2026-09-29T21%3A33%3A49.268Z",
+        "retrievedAt": "2026-12-28T21:34:13.723Z",
+        "sha256": "40b54ad49aa00464825345790c9596112fe242fe940aeeee3a15c00a51611265",
+        "httpStatus": 200
+      }
+    ],
+    "status": "unavailable",
+    "error": "missing exact report environment",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "6be0aa4483800fc79ae9c6896b7f8e66cb4ee73651f053eac79f99bad796047b"
+  }
+}

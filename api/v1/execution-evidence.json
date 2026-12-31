@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "cpan-discovery-execution-evidence",
+  "importedAt": "2026-12-06T04:04:19.411Z",
+  "recentMaxAgeDays": 90,
+  "interpretation": "Re-evaluate freshness against consumer time. Historical passing observations remain facts about their recorded environment, not current support guarantees.",
+  "artifacts": [
+    {
+      "artifactId": 15958888075,
+      "artifactName": "recipe-checks-perl-5.44",
+      "archiveSha256": "013f4cc4795ea22ded808ff399d5cd022945b893ab1a9df09cd5026b35ae422f",
+      "reportSha256": "5ccc401bf6a07e7078e54c83f99663e09b5c36e90f604177240e74effcd740e1",
+      "run": {
+        "id": 47583512365,
+        "url": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365",
+        "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+        "conclusion": "success"
+      },
+      "report": "api/v1/execution/reports/15958888075.json"
+    },
+    {
+      "artifactId": 15959631612,
+      "artifactName": "recipe-checks-perl-5.42",
+      "archiveSha256": "2aef518758fd48c6d3d55ff3b093819e0e4db45d7a033acd123e5347269495f0",
+      "reportSha256": "139a8190912c13b73db8fa891b3fdb968d457a9ac3d675bf022a56e5bc8d550f",
+      "run": {
+        "id": 47583512365,
+        "url": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365",
+        "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+        "conclusion": "success"
+      },
+      "report": "api/v1/execution/reports/15959631612.json"
+    },
+    {
+      "artifactId": 15959960175,
+      "artifactName": "recipe-checks-perl-5.40",
+      "archiveSha256": "2bd6a47d4ec11181279ac907c2bf0717ad8336eef36b8b9dbaac8a10919556ab",
+      "reportSha256": "c520c0e36603a626157bc206811e8df0a6246b81283b45657ae33cebfdc8ef16",
+      "run": {
+        "id": 47583512365,
+        "url": "https://github.com/kawamurashingo/cpan-discovery/actions/runs/47583512365",
+        "sourceRevision": "adb752b2a0787aa542bad1202231404871b10233",
+        "conclusion": "success"
+      },
+      "report": "api/v1/execution/reports/15959960175.json"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Test::Deep",
+    "distribution": "Test-Deep",
+    "version": "1.205",
+    "retrievedAt": "2026-12-30T06:03:31.565Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/rjbs/Test-Deep",
+        "retrievedAt": "2026-12-30T06:03:30.935Z",
+        "sha256": "a08f33d74f8c18cf99c7faa2163a799766935f9b97582dc0e6f61a957376140c",
+        "httpStatus": 200
+      },
+      {
+        "url": "https://api.github.com/repos/rjbs/Test-Deep/commits?per_page=1",
+        "retrievedAt": "2026-12-30T06:03:31.565Z",
+        "sha256": "c816a58c25b27a4948ccee90a160ed63a2e309162c74f096cdedc8cd82df8179",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "repository": "https://github.com/rjbs/Test-Deep",
+      "archived": false,
+      "commit": "2fc6f4674ea76a0a5a94b4bef20f9fbdd56cb664",
+      "committedAt": "2026-02-22T15:17:16Z"
+    },
+    "dataSha256": "1855cfda189d192e62661cbf12a0c284e510cbcf78c78e5eaa6d898668ec47dc",
+    "id": "63d1e5a532865b7f6c3e9facb9c62fbef306959582caff81aade4c326bffa5d0"
+  }
+}

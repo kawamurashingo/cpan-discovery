@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "HTTP::API::Core",
+    "distribution": "HTTP-API-Core",
+    "version": "1.20",
+    "retrievedAt": "2026-12-28T23:14:49.066Z",
+    "options": {
+      "since": "2026-09-29T23:14:11.827Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/HTTP-API-Core/1.20?since=2026-09-29T23%3A14%3A11.827Z",
+        "retrievedAt": "2026-12-28T23:14:49.066Z",
+        "sha256": "14589500d00ca573d020a6d4d8df057838a99107ea112c4fa6853446c41595e2",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-09-29T23:14:11.827Z",
+      "total": 115,
+      "counts": {
+        "pass": 115,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "9aa558b4-0307-11f2-9b51-c11ddec4155a",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "i686-linux-64int",
+          "reportedAt": "2026-12-28T21:42:00Z"
+        },
+        {
+          "guid": "43aab7fc-0307-11f2-a1ff-db821f7279e0",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "i686-linux",
+          "reportedAt": "2026-12-28T21:40:00Z"
+        },
+        {
+          "guid": "d6b276fe-0300-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T20:54:00Z"
+        },
+        {
+          "guid": "0f8dc078-02fc-11f2-9b6f-f7f2e7cd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.10.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T20:20:00Z"
+        },
+        {
+          "guid": "1305b792-02fc-11f2-9797-03f4e7cd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T20:20:00Z"
+        },
+        {
+          "guid": "21cbd06c-02cb-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T14:29:00Z"
+        },
+        {
+          "guid": "8ab95048-02b4-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T11:48:00Z"
+        },
+        {
+          "guid": "89598d9e-028c-11f2-9ce0-8522cfadcf2a",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.42.3",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd-thread-multi",
+          "reportedAt": "2026-12-28T07:01:00Z"
+        },
+        {
+          "guid": "6cae0eb0-027b-11f2-9197-ffcd34faefb9",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.42.1",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T04:59:00Z"
+        },
+        {
+          "guid": "caab0f88-0274-11f2-9500-cc5a020499f4",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.36.1",
+          "os": "openbsd",
+          "architecture": "amd64-openbsd",
+          "reportedAt": "2026-12-28T04:11:00Z"
+        },
+        {
+          "guid": "abb65d5c-025c-11f2-976f-e86591b13c53",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.14.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-28T01:19:00Z"
+        },
+        {
+          "guid": "0e648156-025b-11f2-be8a-3f55e6cd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.38.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T01:07:00Z"
+        },
+        {
+          "guid": "6bc3bec4-0257-11f2-9a25-a7660965adf0",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T00:41:00Z"
+        },
+        {
+          "guid": "29d1590e-0257-11f2-a5ee-b672b028198c",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.42.0",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T00:39:00Z"
+        },
+        {
+          "guid": "c53c95bc-0256-11f2-ad10-9a68e4cd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T00:36:00Z"
+        },
+        {
+          "guid": "9840e17c-0255-11f2-b6e4-b98c346b3201",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.28.3",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T00:28:00Z"
+        },
+        {
+          "guid": "9c0e397c-0254-11f2-938f-8b172a0082d6",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.42.2",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T00:21:00Z"
+        },
+        {
+          "guid": "5e23c3f2-0254-11f2-b504-a550bd9d0bea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.38.5",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-28T00:19:00Z"
+        },
+        {
+          "guid": "d86447f0-0253-11f2-8b63-c4aa75d49e13",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.26.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-28T00:15:00Z"
+        },
+        {
+          "guid": "4d9fc81a-024e-11f2-b2dd-ecbf45a13f95",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "i686-linux-64int-quadmath",
+          "reportedAt": "2026-12-27T23:36:00Z"
+        },
+        {
+          "guid": "2ff6f6c6-024e-11f2-b0f3-e3a7d770c690",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "i686-linux-quadmath",
+          "reportedAt": "2026-12-27T23:35:00Z"
+        },
+        {
+          "guid": "691fe8c8-024d-11f2-b417-adc8dfcd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-27T23:29:00Z"
+        },
+        {
+          "guid": "7477b4d6-024c-11f2-ac3e-9cd6decd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T23:22:00Z"
+        },
+        {
+          "guid": "ce42b2fa-024b-11f2-b9d9-c5ad6f5236bd",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.34.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-27T23:18:00Z"
+        },
+        {
+          "guid": "56c47068-0243-11f2-a710-b9b2e37b70e0",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.16.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T22:17:00Z"
+        },
+        {
+          "guid": "f7fdb134-0242-11f2-9852-a056e58474ff",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.36.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-27T22:15:00Z"
+        },
+        {
+          "guid": "d9e0cdb4-0240-11f2-9816-0819d7cd162d",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.18.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T21:59:00Z"
+        },
+        {
+          "guid": "7c257366-023e-11f2-86cd-d48a88e5bc0c",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "i686-linux-ld",
+          "reportedAt": "2026-12-27T21:42:00Z"
+        },
+        {
+          "guid": "0ae17b3e-023c-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T21:25:00Z"
+        },
+        {
+          "guid": "5b59ae4a-0239-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.18.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-27T21:06:00Z"
+        },
+        {
+          "guid": "c019ea42-0235-11f2-9929-af3eb80f1962",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "i686-linux-64int-ld",
+          "reportedAt": "2026-12-27T20:40:00Z"
+        },
+        {
+          "guid": "105e634a-0234-11f2-b076-eca4fea9802f",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T20:28:00Z"
+        },
+        {
+          "guid": "8fc58cda-0220-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T18:08:00Z"
+        },
+        {
+          "guid": "e9889f32-019e-11f2-8c2f-9a4f6e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.42.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-27T02:40:00Z"
+        },
+        {
+          "guid": "7fba38ac-0182-11f2-a333-a896566fdb54",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.20.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T23:17:00Z"
+        },
+        {
+          "guid": "665e01f4-0182-11f2-b9c5-8bf653c53094",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.24.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-26T23:16:00Z"
+        },
+        {
+          "guid": "3e3fc284-0182-11f2-9f45-c04156329e24",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.28.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T23:15:00Z"
+        },
+        {
+          "guid": "1bf38cd8-0182-11f2-a935-af4f8835324f",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-26T23:14:00Z"
+        },
+        {
+          "guid": "081e66f6-0182-11f2-8625-f615c983319f",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-26T23:13:00Z"
+        },
+        {
+          "guid": "ec71d42e-0181-11f2-9ca1-c26f2de0e3fe",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-26T23:13:00Z"
+        },
+        {
+          "guid": "c36afeca-0181-11f2-ac60-afdfc3b5948e",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-26T23:12:00Z"
+        },
+        {
+          "guid": "d5af9050-0181-11f2-8bb5-daffd77931c2",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.36.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-26T23:12:00Z"
+        },
+        {
+          "guid": "a25d09ee-0181-11f2-a565-9d11e5610f71",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-26T23:11:00Z"
+        },
+        {
+          "guid": "93a278da-0181-11f2-bec9-df97d2ab8cfe",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-multi-ld",
+          "reportedAt": "2026-12-26T23:10:00Z"
+        },
+        {
+          "guid": "5817d6c0-0181-11f2-a66d-d7aafb3c030e",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T23:09:00Z"
+        },
+        {
+          "guid": "6d4f6a44-0181-11f2-a2eb-c5dc57c95527",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-26T23:09:00Z"
+        },
+        {
+          "guid": "0f17575a-016a-11f2-b26b-c13e6e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-ld",
+          "reportedAt": "2026-12-26T20:22:00Z"
+        },
+        {
+          "guid": "4c6be43a-0166-11f2-a52f-3d0d6e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.38.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-ld",
+          "reportedAt": "2026-12-26T19:55:00Z"
+        },
+        {
+          "guid": "e993dd7c-0160-11f2-9502-92a98ba8f8d1",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T19:16:00Z"
+        },
+        {
+          "guid": "a9e6e030-015a-11f2-8a4c-70216e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.30.3",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-ld",
+          "reportedAt": "2026-12-26T18:32:00Z"
+        },
+        {
+          "guid": "23de136c-0157-11f2-9b78-e5f86d8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.44.0",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-ld",
+          "reportedAt": "2026-12-26T18:06:00Z"
+        },
+        {
+          "guid": "117ed010-013b-11f2-81f3-00dc6d8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "aarch64-linux",
+          "reportedAt": "2026-12-26T14:46:00Z"
+        },
+        {
+          "guid": "5a952719-8ce7-1014-b67c-af7adaf8771c",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.42.0",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-26T13:04:00Z"
+        },
+        {
+          "guid": "6bc48d6a-011f-11f2-8515-07f26d8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.36.3",
+          "os": "linux",
+          "architecture": "aarch64-linux",
+          "reportedAt": "2026-12-26T11:28:00Z"
+        },
+        {
+          "guid": "323546f8-010f-11f2-b338-1d2f6e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.0",
+          "os": "linux",
+          "architecture": "aarch64-linux",
+          "reportedAt": "2026-12-26T09:31:00Z"
+        },
+        {
+          "guid": "ad5b208a-0107-11f2-90c3-1df76d8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.38.2",
+          "os": "linux",
+          "architecture": "aarch64-linux-gnu-thread-multi",
+          "reportedAt": "2026-12-26T08:38:00Z"
+        },
+        {
+          "guid": "6dbb35de-00fb-11f2-9a12-33176e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.34.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-gnu-thread-multi",
+          "reportedAt": "2026-12-26T07:10:00Z"
+        },
+        {
+          "guid": "4819e60e-00f6-11f2-afca-15026e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.20.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T06:33:00Z"
+        },
+        {
+          "guid": "4b9c859e-00f5-11f2-9e51-77206e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.40.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T06:26:00Z"
+        },
+        {
+          "guid": "8379485e-00f4-11f2-934b-3a506e8775ea",
+          "grade": "pass",
+          "distribution": "HTTP-API-Core",
+          "version": "1.20",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T06:20:00Z"
+        }
+      ]
+    },
+    "dataSha256": "18b3190db03307214eb4730fff739bfb8ac322c6a506062d8d7e0f2b44275fa9",
+    "id": "f8f69788c39719e10aacc5afd618084e27b9f0ca621dc38d8c81367911c689e1"
+  }
+}

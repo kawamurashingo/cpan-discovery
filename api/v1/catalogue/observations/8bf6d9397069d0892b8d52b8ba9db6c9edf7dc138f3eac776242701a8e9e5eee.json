@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "tests",
+    "candidate": "YAML::PP",
+    "distribution": "YAML-PP",
+    "version": "v0.43.0",
+    "retrievedAt": "2026-12-29T09:05:02.900Z",
+    "options": {
+      "since": "2026-09-30T09:04:20.905Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/YAML-PP/v0.43.0?since=2026-09-30T09%3A04%3A20.905Z",
+        "retrievedAt": "2026-12-29T09:05:02.900Z",
+        "sha256": "9626e45593ff5087aaf3107d0521b010133bc4516ca1dbac6ef42ec13241a484",
+        "httpStatus": 200
+      }
+    ],
+    "status": "unavailable",
+    "error": "missing exact report environment",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "8bf6d9397069d0892b8d52b8ba9db6c9edf7dc138f3eac776242701a8e9e5eee"
+  }
+}

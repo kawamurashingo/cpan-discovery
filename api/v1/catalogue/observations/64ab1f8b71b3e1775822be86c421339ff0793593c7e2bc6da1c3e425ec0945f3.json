@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "observation": {
+    "kind": "release",
+    "candidate": "HTTP::Date",
+    "distribution": "HTTP-Date",
+    "version": "6.08",
+    "retrievedAt": "2026-12-30T06:03:24.162Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/OALDERS/HTTP-Date-6.08",
+        "retrievedAt": "2026-12-30T06:03:24.162Z",
+        "sha256": "4aea3775dad484972b1f2b5bfffa932a237f95cb8df3e2e1d5ead9bc274b8495",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "HTTP-Date",
+      "version": "6.08",
+      "name": "HTTP-Date-6.08",
+      "releasedAt": "2026-07-09T02:05:17Z",
+      "declaredPerl": "5.006002",
+      "minimumPerl": "5.6.2"
+    },
+    "dataSha256": "a38165c3b422bf71d05a6501671fdc01c2dd06ca67addacb9570567ca9c5d9a8",
+    "id": "64ab1f8b71b3e1775822be86c421339ff0793593c7e2bc6da1c3e425ec0945f3"
+  }
+}
