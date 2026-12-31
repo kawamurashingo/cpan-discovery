@@ -19,12 +19,21 @@ Use AI to help people remain independent of it. A developer should be able to ve
 | テスト取得 / Test coverage | ≥95% | Listed distribution versions with a nonempty CPAN Testers result retrieved within 90 days, including failures |
 | 脆弱性照合 / Advisory coverage | 100% | Version-specific CPANSA checks with both check and database within 30 days, including affected releases. Unknown and expired checks do not count. |
 | OSの広がり / OS breadth | ≥10 | Distinct normalized OS families with a sourced PASS in the above test sample across the catalogue. Exclude ambiguous labels. |
-| 今週の発見 / Weekly discoveries | 140 per week | Unique, newly published, sourced write-ups with examples. Count translations once, Monday–Sunday JST. |
+| 今週の発見 / Weekly discoveries | 70 planned / 140 stretch | Unique, newly published, sourced write-ups with examples. Count translations once, Monday–Sunday JST. |
 | APIの外部利用 / External integrations | 10 | Independent projects with public evidence of API use. Exclude self-use and raw hits (#11). |
 
-2026年12月29日から毎日0時・6時・12時・18時（日本時間）に調査を開始する。1回5件を目安に、50件（2026年12月30日）と100件（2027年1月2日）は途中経過とし、重点掲載3,000件を目標とし、1,000件は中間目標とする。1日20件の純増なら掲載22件から1,000件まで約49日、3,000件まで約149日が目安。実際の到達時期は検証・公開の結果による。各回で未取得の根拠を再調査し、既存の誤りや脆弱性情報を優先して訂正する。具体的な用途、動く例、注意点を添えて新しい発見を紹介する。件数を満たすために根拠の薄い候補を掲載しない。前週差、分母、確認日、未確認項目と次の対応を報告する。
+### 公開計画 / Publication plan · 2026-12-31 JST
 
-Starting 29 December 2026, reviews begin every six hours at 00:00, 06:00, 12:00 and 18:00 JST. At five additions per review, the interim checkpoints are 50 modules by 30 December 2026 and 100 by 2 January 2027; the reviewed catalogue target is 3,000 unique modules, with 1,000 as an interim milestone. At 20 net additions per day from a 22-module baseline, reaching 1,000 takes about 49 days and 3,000 about 149 days, subject to verification and publication. Each time, refresh missing evidence, review advisories and corrections, and select useful discoveries. Publish denominators, dates, gaps, changes since the previous review and the next action. Keep prior observations when a release changes (#17). Missing evidence is not a failure. These are coverage goals, not quality scores or security guarantees.
+12月29日は20件、30日は0件、31日正午の掲載総数は35件。レビューと公開を分け、12月31日18時から次の時間帯で運用する。12月の実績・目標は遡って変更しない。
+
+| 日本時間 / JST | 作業 / Work |
+| --- | --- |
+| 06:00・18:00 | 前回の指摘対応と検証。未公開が10件未満なら最大5件を追加調査。Resolve review feedback and verify pending work. Research up to five more only when fewer than ten await publication. |
+| 12:00・21:00 | レビューを通過した5件を目安に公開し、画面、API、記事URLを照合。Publish about five reviewed entries and verify the UI, registry and article URLs. |
+
+2027年1月1〜7日は1日10件、7日で70件を試行する。1日20件・週140件は挑戦目標。掲載50件まで残り15件、100件まで65件（12月31日正午基準）。1,000件を中間目標、3,000件を最終目標とする。不足を翌日に上乗せせず、公開済みの純増だけを計上する。1月8日6時に実績、未公開件数、レビュー待ち日数、品質指標を確認する。通常の週次集計は月曜始まり。誤りや脆弱性情報の訂正を優先し、過去の観測を保存する（#17）。
+
+The catalogue stood at 35 at noon on December 31, after 20 additions on December 29 and none on December 30. The revised schedule starts at 18:00 JST on December 31. January 1–7 is a trial of ten additions per day, 70 in seven days. Twenty per day and 140 per week remain stretch goals. Count verified net additions only. Keep past results and targets intact and avoid adding missed quotas to the next day. Review throughput, backlog, review delays and quality on January 8 at 06:00 JST, separately from Monday-based reporting. Track 50, 100 and 1,000 on the way to 3,000. Prioritize corrections and advisories, preserve previous observations (#17), and report dates, gaps, denominators and next steps.
 
 ## Software Longevity — 発見・分析・長期利用の判断 / Discovery, analysis and long-term use
 
