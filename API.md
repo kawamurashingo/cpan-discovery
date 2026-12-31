@@ -1,5 +1,11 @@
 # Public registry API v1
 
+[Public registry JSON](https://raw.githubusercontent.com/kawamurashingo/cpan-discovery/registry/api/v1/registry.json) · [Browse the published files](https://github.com/kawamurashingo/cpan-discovery/tree/registry)
+
+After verification passes on main, GitHub Actions publishes the v1 API and matching downloads together on the `registry` branch. No Rescue deployment is needed for data consumers. Resolve record and download paths from `https://raw.githubusercontent.com/kawamurashingo/cpan-discovery/registry/`. For reproducible reads, replace `registry` with a **publication branch commit**. The JSON field `sourceRevision` points to the separate source commit on main.
+
+The Rescue search pages, card run ledger and legacy `/discovery/api/v1/registry.json` remain snapshots of the last site deployment. Compare revisions before combining them. To retry publication, run the verification workflow on main. Never edit generated data by hand.
+
 The registry makes the same task recipes and dated observations available to developers, discovery tools and AI applications. It is a static, versioned JSON API; no key, account or visitor tracking is required.
 
 | Endpoint | Contents |
@@ -15,7 +21,7 @@ The registry makes the same task recipes and dated observations available to dev
 | /downloads/get_page.pl | The exact HTTP script shown on the site |
 | /downloads/inspect_data.pl | The exact data-inspection script shown on the site |
 
-The base URL is https://cpan-discovery.pannakoota.chatgpt.site. For example, request https://cpan-discovery.pannakoota.chatgpt.site/api/v1/registry.json using an HTTP client and parse its JSON. Recipe paths are also listed in each record's links object, relative to the Site root.
+Request the public JSON linked above with an HTTP client. Resolve recipe paths from the publication root, not the JSON file directory.
 
 ## Contract and provenance
 

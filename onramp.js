@@ -195,10 +195,21 @@ if (typeof document !== "undefined") (() => {
   async function loadEvidence() {
     try {
       if (!window.crypto?.subtle || DiscoveryEvidence.validate(DISCOVERY_EXECUTIONS).length) throw new Error("Evidence unavailable");
-      const response = await fetch(new URL("api/v1/registry.json", location.href), { cache: "no-cache" });
-      if (!response.ok) throw new Error("Registry unavailable");
-      const registry = await response.json();
-      if (registry.schemaVersion !== "1.0.0" || registry.kind !== "cpan-discovery-registry") throw new Error("Unsupported registry");
+      let registry;
+      for (const url of ["https://raw.githubusercontent.com/kawamurashingo/cpan-discovery/registry/api/v1/registry.json", new URL("api/v1/registry.json", location.href)]) {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 6000);
+        try {
+          const response = await fetch(url, { cache: "no-cache", signal: controller.signal, referrerPolicy: "no-referrer" });
+          if (!response.ok) continue;
+          const data = await response.json();
+          if (data.schemaVersion !== "1.0.0" || data.kind !== "cpan-discovery-registry" || !Array.isArray(data.recipes)) continue;
+          registry = data;
+          break;
+        } catch (_) { /* Try the embedded site's snapshot if GitHub is unavailable. */ }
+        finally { clearTimeout(timer); }
+      }
+      if (!registry) throw new Error("Registry unavailable");
       for (const recipe of recipes) {
         const published = registry.recipes.find(row => row.id === recipe.id);
         if (!published || published.code !== recipe.code || published.install !== recipe.install || published.run !== recipe.run || published.module !== recipe.module) continue;

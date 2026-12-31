@@ -1,5 +1,11 @@
 # CPAN Discovery
 
+[Public registry JSON](https://raw.githubusercontent.com/kawamurashingo/cpan-discovery/registry/api/v1/registry.json) · [Browse the published files](https://github.com/kawamurashingo/cpan-discovery/tree/registry)
+
+After verification passes on main, GitHub Actions publishes the v1 API and matching downloads together on the `registry` branch. No Rescue deployment is needed for data consumers. Resolve record and download paths from `https://raw.githubusercontent.com/kawamurashingo/cpan-discovery/registry/`. For reproducible reads, replace `registry` with a **publication branch commit**. The JSON field `sourceRevision` points to the separate source commit on main.
+
+The Rescue search pages, card run ledger and legacy `/discovery/api/v1/registry.json` remain snapshots of the last site deployment. Compare revisions before combining them. To retry publication, run the verification workflow on main. Never edit generated data by hand.
+
 Help people and AI choose Perl modules by checking exact releases, environment-specific tests and dated sources. Compare the evidence in English or Japanese and download the filtered results as JSON. See [how to interpret an export](API.md#search-evidence-download).
 
 人とAIが、対象環境に合うPerlモジュールを根拠付きで選べるようにします。検索結果のJSONには、対象バージョン、出典、確認日時、未確認の項目が含まれます。
@@ -26,7 +32,7 @@ This is the active publication target. Since 2026-12-25 (JST), Discovery is serv
 
 ### Original standalone publication (historical)
 
-[CPAN Discovery](https://cpan-discovery.pannakoota.chatgpt.site/)
+[CPAN Discovery](https://cpan-rescue.com/discovery/)
 
 Published on 2026-12-06 (JST) as a public, independent ChatGPT Site using the standard Sites URL. English is the default; Japanese switching and module search were verified in the published site. At that time CPAN Rescue was a separate site. The 0.8 catalogue source checks, public JSON and reported-PASS filtering were published and checked in English and Japanese at the public URL on 2026-12-06 (JST).
 
