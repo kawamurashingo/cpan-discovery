@@ -34,6 +34,8 @@ and may omit runtime conditions. Actual installability, XS, OS-specific
 dependencies and security are not proven. Even an explicitly empty declaration
 does not prove a distribution requires nothing. The output retains the
 CoreList version, release, exact source and capture date for subsequent UI work.
+Older CoreList datasets lacking the exact target report unknown; the suite
+checks this behavior rather than requiring a current dataset on every host.
 
 宣言された直接実行時依存のモジュール名を対象に、対象Perlの同梱版と
 要求範囲を比較する。未取得や不正な要求は「未確認」であり、0件ではない。

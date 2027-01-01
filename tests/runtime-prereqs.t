@@ -55,6 +55,18 @@ my $new = assess_runtime($encode, 'v5.40.1');
 is($old->{releaseVersion}, '3.25', 'exact captured release');
 is($old->{sourceSha256}, 'a73229eb796cf5217c486169b3ae5af3d26ae867f546f18a2b5f091ba9df8565', 'source retained');
 is($old->{nonBundledOrInsufficientModuleCount}, 1, 'old target needs parent');
-is($new->{nonBundledOrInsufficientModuleCount}, 0, 'modern target declared core only');
+if ($new->{coreSnapshotKnown}) {
+    is($new->{nonBundledOrInsufficientModuleCount}, 0, 'modern target declared core only');
+} else {
+    ok(!defined($new->{nonBundledOrInsufficientModuleCount}), 'host CoreList lacks modern target, so count is unknown');
+}
+{
+    # Simulate a host CoreList predating this exact target.
+    no warnings 'once';
+    local $Module::CoreList::version{'5.040001'} = undef;
+    my $historical_corelist = assess_runtime($encode, 'v5.40.1');
+    ok(!$historical_corelist->{coreSnapshotKnown}, 'older CoreList does not know the target');
+    ok(!defined($historical_corelist->{nonBundledOrInsufficientModuleCount}), 'older CoreList cannot report zero');
+}
 is($old->{declaredModuleCount}, 3, 'same direct runtime module names');
 done_testing;
