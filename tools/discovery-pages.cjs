@@ -12,6 +12,7 @@ function write(file,data) {
 }
 let html = fs.readFileSync(index,'utf8');
 const jsonld = data => '<script type="application/ld+json">'+JSON.stringify({'@context':'https://schema.org',...data}).replaceAll('<','\\u003c')+'</script>';
+const guides = new Map(require('../catalog.js').modules.filter(m => m.guide).map(m => [m.id,m.guide]));
 const items = [];
 const links = [];
 for (const [i,m] of rows.entries()) {
@@ -21,6 +22,7 @@ for (const [i,m] of rows.entries()) {
   const title = id+' '+esc(m.version)+' · Perl requirements and tests';
   const min = esc(m.minimum_perl || 'Unknown / 未確認');
   const desc = id+' ('+esc(m.distribution)+') '+esc(m.version)+'. Declared Perl minimum: '+min+'. Sampled CPAN Testers reports: '+m.sampled_reports+'.';
+  const guide = guides.get(m.module);
   const pass = m.example_pass;
   const anchor = (url,label) => {
     if(!/^https:\/\//.test(url)) throw Error('Expected HTTPS source');
@@ -41,6 +43,7 @@ ${jsonld({'@type':'WebPage',url:m.url,name:m.module+' '+m.version,about:{'@type'
 <style>body{margin:auto;padding:2rem 6%;max-width:46rem;font:17px/1.6 system-ui;color:#183042;background:#f7faf9;overflow-wrap:anywhere}a{color:#006554;text-underline-offset:3px}h1{letter-spacing:-.04em;font-size:clamp(2rem,6vw,3rem);margin:.5em 0}h2{font-size:1.14rem}section{background:white;border:1px solid #d2dfda;border-radius:14px;padding:0 1.4rem;margin:1rem 0}small{color:#485e68}nav,footer{display:flex;gap:1rem;flex-wrap:wrap}footer{margin-top:1.5rem}</style></head>
 <body><nav><a href="../../">CPAN Discovery</a><a href="../../?lang=ja" lang="ja">日本語で検索</a></nav>
 <main><h1>${id}</h1><p>${anchor(m.release_source,m.distribution+' '+m.version)} · ${esc(m.purpose)} · <small>Release checked ${esc(m.checked_at.slice(0,10))} UTC</small></p>
+${guide ? `<section><h2>${anchor(guide.url,guide.scope)}</h2><p>${esc(guide.en)}</p><p lang="ja">${esc(guide.ja)}</p><small>Guide coverage only · 監査認証を意味しません</small></section>` : ''}
 <section><h2>Declared minimum Perl · <span lang="ja">最低要件</span></h2><p>${m.minimum_source ? anchor(m.minimum_source,min) : min}</p><p>Check the declared requirement separately from test results. <span lang="ja">申告された要件と動作実績は別々に確認してください。</span></p></section>
 <section><h2>CPAN Testers · <span lang="ja">テスト実績</span></h2>
 <p>${m.sampled_reports ? m.sampled_passes+' PASS / '+m.sampled_reports+' sampled reports · 抽出した報告の内訳' : 'No reports in this sample. <span lang="ja">収録した報告はありません。失敗を意味しません。</span>'}</p>
