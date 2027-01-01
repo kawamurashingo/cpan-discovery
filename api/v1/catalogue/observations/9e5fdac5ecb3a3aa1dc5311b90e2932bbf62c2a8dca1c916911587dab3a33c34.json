@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "release",
+    "candidate": "Crypt::URandom",
+    "distribution": "Crypt-URandom",
+    "version": "0.55",
+    "retrievedAt": "2027-01-01T01:16:37.423Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DDICK/Crypt-URandom-0.55",
+        "retrievedAt": "2027-01-01T01:16:37.423Z",
+        "sha256": "0429071a985c2ed252c13ca3929819e562f61646d9a4562ebc9aa4bb5fafb66e",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Crypt-URandom",
+      "version": "0.55",
+      "name": "Crypt-URandom-0.55",
+      "releasedAt": "2026-02-16T20:08:04Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "b8ec68fc5e1f470c6b1d68a3b81f6c47eca1882d43275c2354ce8abbaebd0b66",
+    "id": "9e5fdac5ecb3a3aa1dc5311b90e2932bbf62c2a8dca1c916911587dab3a33c34"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Sys::GetRandom",
+    "distribution": "Sys-GetRandom",
+    "version": "0.03",
+    "retrievedAt": "2027-01-01T01:16:48.190Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://codeberg.org/api/v1/repos/mauke/Sys-GetRandom",
+        "retrievedAt": "2027-01-01T01:16:42.413Z",
+        "sha256": "c291b72ac66a7c204dda7d2e8349aa47e3631a3ca300eba001193923dca310b5",
+        "httpStatus": 429
+      },
+      {
+        "url": "https://codeberg.org/api/v1/repos/mauke/Sys-GetRandom/commits?limit=1",
+        "retrievedAt": "2027-01-01T01:16:48.190Z",
+        "sha256": "c291b72ac66a7c204dda7d2e8349aa47e3631a3ca300eba001193923dca310b5",
+        "httpStatus": 429
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-429",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "6c858a72318c7a9f367053adeb21252d2a2a7edb5982a1817b3f18a822351e0e"
+  }
+}

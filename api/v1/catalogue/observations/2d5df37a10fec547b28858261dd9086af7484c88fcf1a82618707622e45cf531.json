@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "release",
+    "candidate": "UUID::URandom",
+    "distribution": "UUID-URandom",
+    "version": "0.001",
+    "retrievedAt": "2027-01-01T01:16:37.489Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/DAGOLDEN/UUID-URandom-0.001",
+        "retrievedAt": "2027-01-01T01:16:37.489Z",
+        "sha256": "a23b35af08bfad78023d4aaddaa597a5a5e78a825e1d4b735b79d1f11ba1f7b8",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "UUID-URandom",
+      "version": "0.001",
+      "name": "UUID-URandom-0.001",
+      "releasedAt": "2018-04-03T21:09:22Z",
+      "declaredPerl": "5.008",
+      "minimumPerl": "5.8.0"
+    },
+    "dataSha256": "0d791a130eb4ccdd800b7a3a7721d02e08ea89585d7b7d67bbae8ba3fafd2418",
+    "id": "2d5df37a10fec547b28858261dd9086af7484c88fcf1a82618707622e45cf531"
+  }
+}

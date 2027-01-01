@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "release",
+    "candidate": "Crypt::URandom::Token",
+    "distribution": "Crypt-URandom-Token",
+    "version": "0.005",
+    "retrievedAt": "2027-01-01T01:16:37.712Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/STIGTSP/Crypt-URandom-Token-0.005",
+        "retrievedAt": "2027-01-01T01:16:37.712Z",
+        "sha256": "cc63e09be9112f82f32721e28f163cdaf5809d84eee56ca6ea24809b1f93685a",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Crypt-URandom-Token",
+      "version": "0.005",
+      "name": "Crypt-URandom-Token-0.005",
+      "releasedAt": "2025-05-20T16:40:22Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "5548f9971cda6d976e7d71334a788661a15a755780089875ed48a2c0a2e20931",
+    "id": "8eaa99371bde0219698d7e8333b5d0c51673a746753b92592d5c42f7cd21e76b"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "repository",
+    "candidate": "Crypt::URandom::Token",
+    "distribution": "Crypt-URandom-Token",
+    "version": "0.005",
+    "retrievedAt": "2027-01-01T01:16:46.704Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/stigtsp/Crypt-URandom-Token",
+        "retrievedAt": "2027-01-01T01:16:43.478Z",
+        "sha256": "846d2761a03612b115f40ecc28b2f76e91f1e86ef488603fc058a01e62b9a67f",
+        "httpStatus": 403
+      },
+      {
+        "url": "https://api.github.com/repos/stigtsp/Crypt-URandom-Token/commits?per_page=1",
+        "retrievedAt": "2027-01-01T01:16:46.704Z",
+        "sha256": "846d2761a03612b115f40ecc28b2f76e91f1e86ef488603fc058a01e62b9a67f",
+        "httpStatus": 403
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-403",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "62d4b9a98dbaec4c4c15b6cce72b016a06a4bcf34d9b4fd8d69b82db37404bf5"
+  }
+}

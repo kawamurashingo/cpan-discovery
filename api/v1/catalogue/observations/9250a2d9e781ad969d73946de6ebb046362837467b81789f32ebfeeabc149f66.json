@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Crypt::SysRandom",
+    "distribution": "Crypt-SysRandom",
+    "version": "0.009",
+    "retrievedAt": "2027-01-01T01:16:56.314Z",
+    "options": {
+      "since": "2026-10-03T01:16:51.049Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Crypt-SysRandom/0.009?since=2026-10-03T01%3A16%3A51.049Z",
+        "retrievedAt": "2027-01-01T01:16:56.314Z",
+        "sha256": "f871699a98ddd3086bfbe4e77165a7d96f922165f80187f39647d0a6ab91bae9",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-03T01:16:51.049Z",
+      "total": 287,
+      "counts": {
+        "pass": 287,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "358ab25a-057b-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2027-01-01T00:35:00Z"
+        },
+        {
+          "guid": "fb59fb84-0522-11f2-b760-e10a655e375c",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.36.0",
+          "os": "linux",
+          "architecture": "i686-linux-gnu-thread-multi-64int",
+          "reportedAt": "2026-12-31T14:03:00Z"
+        },
+        {
+          "guid": "f2ce4e4e-04d6-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-31T04:59:00Z"
+        },
+        {
+          "guid": "6f7f27b2-04d0-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-31T04:12:00Z"
+        },
+        {
+          "guid": "d6a08fae-04a2-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.18.1",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-30T22:46:00Z"
+        },
+        {
+          "guid": "389bfce0-0415-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-30T05:52:00Z"
+        },
+        {
+          "guid": "615f8480-040b-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-30T04:42:00Z"
+        },
+        {
+          "guid": "1e341efc-03cd-11f2-bdc9-b8fd964b1664",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-29T21:16:00Z"
+        },
+        {
+          "guid": "b98585e8-03c4-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-29T20:16:00Z"
+        },
+        {
+          "guid": "6f597d64-0377-11f2-a19d-8c24a708d503",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-12-29T11:03:00Z"
+        },
+        {
+          "guid": "ba46c23c-035e-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-29T08:06:00Z"
+        },
+        {
+          "guid": "29260c60-0348-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-29T05:24:00Z"
+        },
+        {
+          "guid": "784791f4-032c-11f2-8f28-e8515577f5f8",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-29T02:06:00Z"
+        },
+        {
+          "guid": "90ffc80e-0301-11f2-a13e-c7aa55aa0e22",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T20:59:00Z"
+        },
+        {
+          "guid": "44a6659a-0300-11f2-b538-a836eafce958",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T20:50:00Z"
+        },
+        {
+          "guid": "3c388bbe-02f5-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.18.2",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-28T19:31:00Z"
+        },
+        {
+          "guid": "5140250c-02e7-11f2-b0fe-cc186e8775ea",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-28T17:51:00Z"
+        },
+        {
+          "guid": "64ff03f2-02c3-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-28T13:34:00Z"
+        },
+        {
+          "guid": "81b2911a-02ac-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-28T10:50:00Z"
+        },
+        {
+          "guid": "41116c6c-02a2-11f2-8852-86929e25a7d8",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.42.3",
+          "os": "darwin",
+          "architecture": "darwin-thread-multi-2level",
+          "reportedAt": "2026-12-28T09:37:00Z"
+        },
+        {
+          "guid": "17253608-0235-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-27T20:35:00Z"
+        },
+        {
+          "guid": "9557f0d8-0226-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.18.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-27T18:51:00Z"
+        },
+        {
+          "guid": "807f1c44-0213-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T16:35:00Z"
+        },
+        {
+          "guid": "5ddeac24-018f-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-27T00:49:00Z"
+        },
+        {
+          "guid": "cb63445e-016b-11f2-9ea2-ae10ec98f5a5",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.40.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-gnu-thread-multi",
+          "reportedAt": "2026-12-26T20:34:00Z"
+        },
+        {
+          "guid": "72df8c5a-0163-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T19:35:00Z"
+        },
+        {
+          "guid": "99906b5e-014e-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.18.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-26T17:05:00Z"
+        },
+        {
+          "guid": "080318da-0144-11f2-8e98-a6f813361494",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-26T15:50:00Z"
+        },
+        {
+          "guid": "ae41c544-0143-11f2-b1e5-c40e188753fd",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-26T15:47:00Z"
+        },
+        {
+          "guid": "75197d48-0143-11f2-856d-b93b473d6bd7",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.28.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-26T15:46:00Z"
+        },
+        {
+          "guid": "57bc7236-00b8-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-25T23:10:00Z"
+        },
+        {
+          "guid": "b348caba-0080-11f2-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-25T16:31:00Z"
+        },
+        {
+          "guid": "fec02b2a-0065-11f2-8998-cf8ddf3a6381",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T13:20:00Z"
+        },
+        {
+          "guid": "f4ee8454-7188-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.40.3",
+          "os": "cygwin",
+          "architecture": "x86_64-cygwin-threads-multi",
+          "reportedAt": "2026-12-25T11:30:00Z"
+        },
+        {
+          "guid": "7da67196-0035-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-25T07:33:00Z"
+        },
+        {
+          "guid": "49dbd7c2-001a-11f2-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-25T04:18:00Z"
+        },
+        {
+          "guid": "d87ebef2-ffcc-11f1-bd2c-dd8f2c2121b8",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.7",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-24T19:04:00Z"
+        },
+        {
+          "guid": "1c16cc22-70f1-1014-a98d-f9312cec00b1",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.22.3",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-24T15:30:00Z"
+        },
+        {
+          "guid": "a98d03d8-ffa9-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-24T14:52:00Z"
+        },
+        {
+          "guid": "a9e39f42-ff93-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-24T12:15:00Z"
+        },
+        {
+          "guid": "d8bed2d2-ff3e-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-24T02:08:00Z"
+        },
+        {
+          "guid": "7082181f-70ce-1014-901d-3d2f2cec00b1",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.4",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-23T22:32:00Z"
+        },
+        {
+          "guid": "0f75db32-ff1b-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-23T21:51:00Z"
+        },
+        {
+          "guid": "8578f209-70c5-1014-9997-5d372cec00b1",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.26.1",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-23T18:10:00Z"
+        },
+        {
+          "guid": "681c6e32-fede-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-23T14:37:00Z"
+        },
+        {
+          "guid": "c3691ab0-fea7-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-23T08:06:00Z"
+        },
+        {
+          "guid": "c925da68-fe81-11f1-9055-a6b1cb4dba26",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-23T03:34:00Z"
+        },
+        {
+          "guid": "70204fe8-fe7c-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.2",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-23T02:56:00Z"
+        },
+        {
+          "guid": "e714d678-fe3b-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-22T19:14:00Z"
+        },
+        {
+          "guid": "060965ec-fe25-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-22T16:30:00Z"
+        },
+        {
+          "guid": "e80cdea8-708f-1014-905c-852d2cec00b1",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.28.2",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-22T15:54:00Z"
+        },
+        {
+          "guid": "e758f274-fe16-11f1-b39c-a078a2fda504",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-22T14:49:00Z"
+        },
+        {
+          "guid": "9eac717c-7083-1014-b1a7-712c2cec00b1",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.30.0",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-22T09:53:00Z"
+        },
+        {
+          "guid": "9f9805de-fdd4-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.32.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-22T06:55:00Z"
+        },
+        {
+          "guid": "ab665a3a-fdc7-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-22T05:22:00Z"
+        },
+        {
+          "guid": "e71c3330-fd75-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.32.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-21T19:37:00Z"
+        },
+        {
+          "guid": "5862ba00-fd71-11f1-a3bc-a055f9c4ba34",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.24.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-21T19:04:00Z"
+        },
+        {
+          "guid": "7ffcf440-fd3a-11f1-8c0b-ce488c0f2c4f",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T12:31:00Z"
+        },
+        {
+          "guid": "b00fc898-fd0c-11f1-a46f-8e26db368c6e",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.5",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-21T07:03:00Z"
+        },
+        {
+          "guid": "36f7ac34-fd0a-11f1-8d8a-dfb7544d845c",
+          "grade": "pass",
+          "distribution": "Crypt-SysRandom",
+          "version": "0.009",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-21T06:46:00Z"
+        }
+      ]
+    },
+    "dataSha256": "6ad36d8fcf773d949297da1cef7a98d3fc6c33df916a4283c68edada1727158b",
+    "id": "9250a2d9e781ad969d73946de6ebb046362837467b81789f32ebfeeabc149f66"
+  }
+}

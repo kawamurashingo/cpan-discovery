@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "release",
+    "candidate": "Crypt::SysRandom",
+    "distribution": "Crypt-SysRandom",
+    "version": "0.009",
+    "retrievedAt": "2027-01-01T01:16:37.480Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/LEONT/Crypt-SysRandom-0.009",
+        "retrievedAt": "2027-01-01T01:16:37.480Z",
+        "sha256": "10c88ae0465715de1898e895eb6d5c5f290855ee03beb8fa39c9de65db04e566",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Crypt-SysRandom",
+      "version": "0.009",
+      "name": "Crypt-SysRandom-0.009",
+      "releasedAt": "2026-12-11T22:33:53Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "df4cee9ba8a182df38565c567e50369e245270000db05c734065da0b3386586a",
+    "id": "61b2f76b02c4d03cc576e4800ae31530cbc05ccba835e4b2a69bf0dcaec6bc97"
+  }
+}

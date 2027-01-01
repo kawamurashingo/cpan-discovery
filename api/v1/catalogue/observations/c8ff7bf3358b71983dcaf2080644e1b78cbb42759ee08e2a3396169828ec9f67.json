@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Crypt::URandom::Token",
+    "distribution": "Crypt-URandom-Token",
+    "version": "0.005",
+    "retrievedAt": "2027-01-01T01:16:56.344Z",
+    "options": {
+      "since": "2026-10-03T01:16:50.999Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Crypt-URandom-Token/0.005?since=2026-10-03T01%3A16%3A50.999Z",
+        "retrievedAt": "2027-01-01T01:16:56.344Z",
+        "sha256": "74555dfa37e1d0e75d93b507fc58ec562accf7b40d5e916d901962b22608fb46",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-03T01:16:50.999Z",
+      "total": 75,
+      "counts": {
+        "pass": 75,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "f7de9082-03fb-11f2-bf80-f1d9f6d1f2ab",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-12-30T02:51:00Z"
+        },
+        {
+          "guid": "ccf472c0-0332-11f2-bae5-e113507a284d",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-29T02:51:00Z"
+        },
+        {
+          "guid": "36efe3c6-009f-11f2-a0cd-89d4bcab2a17",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.7",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-25T20:10:00Z"
+        },
+        {
+          "guid": "fff9214c-0086-11f2-bb62-c9c915f4c087",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T17:17:00Z"
+        },
+        {
+          "guid": "1d1e4672-fe9c-11f1-88c9-ef557a246cd3",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-23T06:43:00Z"
+        },
+        {
+          "guid": "93124eaa-fe79-11f1-8526-ffc65b7580aa",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-23T02:35:00Z"
+        },
+        {
+          "guid": "efa316b6-fd7c-11f1-b422-ada37080a4a7",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-21T20:27:00Z"
+        },
+        {
+          "guid": "ea42e02c-fa1e-11f1-a320-82976d7a4dac",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd-thread-multi",
+          "reportedAt": "2026-12-17T13:36:00Z"
+        },
+        {
+          "guid": "517e0fdc-f9a7-11f1-abac-bc6a5095a688",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-16T23:20:00Z"
+        },
+        {
+          "guid": "053f534a-f76f-11f1-ad4f-ef11979db034",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-14T03:32:00Z"
+        },
+        {
+          "guid": "41019d06-f725-11f1-be9d-bf94dea4c4f0",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-13T18:44:00Z"
+        },
+        {
+          "guid": "b565a276-f47f-11f1-a6c8-d36db1e11be1",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-10T09:54:00Z"
+        },
+        {
+          "guid": "b9d833ba-f429-11f1-96cc-ef91598ba7fb",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-09T23:39:00Z"
+        },
+        {
+          "guid": "1e8c8080-f2d7-11f1-b62f-8d40ae9e33b3",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-08T07:15:00Z"
+        },
+        {
+          "guid": "0659df6e-f253-11f1-9658-8aeb71db2296",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-07T15:29:00Z"
+        },
+        {
+          "guid": "645a31b0-f0cb-11f1-8ca4-e4db7c05c4ae",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-12-05T16:46:00Z"
+        },
+        {
+          "guid": "b26214c8-f084-11f1-a873-f60acd1c6ea5",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.40.0",
+          "os": "darwin",
+          "architecture": "darwin-thread-multi-ld-2level",
+          "reportedAt": "2026-12-05T08:20:00Z"
+        },
+        {
+          "guid": "b7a2d6e8-f052-11f1-904c-c1a94c986e5e",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-05T02:22:00Z"
+        },
+        {
+          "guid": "d7f6c400-eda9-11f1-8361-f1e202cad480",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-01T17:08:00Z"
+        },
+        {
+          "guid": "71896bae-ed3c-11f1-aead-dbd57a6d9cb3",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-12-01T04:05:00Z"
+        },
+        {
+          "guid": "247ae400-eb61-11f1-800a-ac3720e69273",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-28T19:23:00Z"
+        },
+        {
+          "guid": "aefab806-ea41-11f1-a4d7-dada82fe9594",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-11-27T09:05:00Z"
+        },
+        {
+          "guid": "654383c4-e92d-11f1-a361-f0ff888352c2",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-26T00:07:00Z"
+        },
+        {
+          "guid": "0dd52405-7612-1014-ba8f-da90b7005956",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.42.3",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-11-24T15:09:00Z"
+        },
+        {
+          "guid": "3bb92fc6-e726-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.20.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T10:11:00Z"
+        },
+        {
+          "guid": "4212aa08-e71e-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T09:14:00Z"
+        },
+        {
+          "guid": "a8a611b2-e717-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T08:27:00Z"
+        },
+        {
+          "guid": "5656ce8e-e711-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.26.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T07:41:00Z"
+        },
+        {
+          "guid": "42774d9a-e70b-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T06:58:00Z"
+        },
+        {
+          "guid": "37e22b80-e705-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T06:15:00Z"
+        },
+        {
+          "guid": "e764d83e-e6fe-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T05:29:00Z"
+        },
+        {
+          "guid": "35abde72-e6f8-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T04:41:00Z"
+        },
+        {
+          "guid": "fa45f634-e6f1-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.36.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T03:57:00Z"
+        },
+        {
+          "guid": "b25e5050-e6f1-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.36.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T03:55:00Z"
+        },
+        {
+          "guid": "bdeb988e-e6eb-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T03:12:00Z"
+        },
+        {
+          "guid": "75fedf2c-e6eb-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T03:10:00Z"
+        },
+        {
+          "guid": "3622c0f4-e6e5-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T02:25:00Z"
+        },
+        {
+          "guid": "b4dfa83c-e6de-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T01:39:00Z"
+        },
+        {
+          "guid": "25cb867a-e6d9-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-23T00:59:00Z"
+        },
+        {
+          "guid": "27652870-e6a1-11f1-9c78-a6e8c89b5155",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-11-22T18:18:00Z"
+        },
+        {
+          "guid": "be2134b0-e670-11f1-8058-d79258265e52",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-22T12:32:00Z"
+        },
+        {
+          "guid": "7ee60b28-e3f9-11f1-94a1-e579d8c6d837",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-19T09:13:00Z"
+        },
+        {
+          "guid": "04a5e19a-e3a3-11f1-8e15-c9e30714e988",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-11-18T22:54:00Z"
+        },
+        {
+          "guid": "9316996c-e30b-11f1-8b18-9165c264fe60",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-18T04:50:00Z"
+        },
+        {
+          "guid": "0db07b6c-e2d4-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-17T22:13:00Z"
+        },
+        {
+          "guid": "81235a7a-e15c-11f1-9058-d565b2fb356f",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-16T01:24:00Z"
+        },
+        {
+          "guid": "4a78b6c2-e02c-11f1-82b3-984ae273b5ed",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T13:07:00Z"
+        },
+        {
+          "guid": "63292c80-de86-11f1-a4bc-cd0336b0b934",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-11-12T10:46:00Z"
+        },
+        {
+          "guid": "d1f05118-de4d-11f1-af10-ce9e1c19dace",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-12T04:02:00Z"
+        },
+        {
+          "guid": "7d52c95c-db72-11f1-b9c8-e6d3ce976acb",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-11-08T12:47:00Z"
+        },
+        {
+          "guid": "1e30e7f2-db26-11f1-9b5c-c2d65a59d190",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-08T03:40:00Z"
+        },
+        {
+          "guid": "5c0fed72-d94e-11f1-a352-878f8b93430e",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-05T19:23:00Z"
+        },
+        {
+          "guid": "c8b8eadc-d8a9-11f1-a295-9529c01bbd67",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd-thread-multi",
+          "reportedAt": "2026-11-04T23:45:00Z"
+        },
+        {
+          "guid": "435adb06-d779-11f1-8e31-8f782144bb38",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-03T11:25:00Z"
+        },
+        {
+          "guid": "374fbeb4-d628-11f1-8e55-d482d8e1a9dd",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-01T19:12:00Z"
+        },
+        {
+          "guid": "5a3e5dda-d57a-11f1-bef1-b6c73fdd940b",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-10-31T22:28:00Z"
+        },
+        {
+          "guid": "f0846744-d3e0-11f1-b5d4-c5229bc5b89f",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-29T21:37:00Z"
+        },
+        {
+          "guid": "9d81ddb0-d309-11f1-92c6-bcbfafe87b36",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-10-28T19:56:00Z"
+        },
+        {
+          "guid": "8ff5a0d8-d1be-11f1-aab2-9fda7cbec630",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-10-27T04:26:00Z"
+        },
+        {
+          "guid": "08375d0e-d159-11f1-bfa3-deb9177c9f33",
+          "grade": "pass",
+          "distribution": "Crypt-URandom-Token",
+          "version": "0.005",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-10-26T16:19:00Z"
+        }
+      ]
+    },
+    "dataSha256": "aeadb78ed1bbcef119068b52a25b247f714fdb7fd8805622218fe666cf0d2030",
+    "id": "c8ff7bf3358b71983dcaf2080644e1b78cbb42759ee08e2a3396169828ec9f67"
+  }
+}

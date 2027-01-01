@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "release",
+    "candidate": "Sys::GetRandom",
+    "distribution": "Sys-GetRandom",
+    "version": "0.03",
+    "retrievedAt": "2027-01-01T01:16:37.462Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/MAUKE/Sys-GetRandom-0.03",
+        "retrievedAt": "2027-01-01T01:16:37.462Z",
+        "sha256": "fd60d4a29706a39dd6c70d22f0bc1655526a215a2eda5abfdbfe687d7d4a9cbd",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Sys-GetRandom",
+      "version": "0.03",
+      "name": "Sys-GetRandom-0.03",
+      "releasedAt": "2026-06-25T12:12:25Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "49c6ada9c1cb672d41f674f59958874ae761d2949c697be8d3ff923a598fd7bc",
+    "id": "240b743a424b0f8e9e312c997b63f35cb4a0aa8e002645d57902a56e770987f2"
+  }
+}

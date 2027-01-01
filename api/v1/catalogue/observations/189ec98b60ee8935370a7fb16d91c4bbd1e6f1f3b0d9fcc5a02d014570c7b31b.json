@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "tests",
+    "candidate": "UUID::URandom",
+    "distribution": "UUID-URandom",
+    "version": "0.001",
+    "retrievedAt": "2027-01-01T01:16:59.584Z",
+    "options": {
+      "since": "2026-10-03T01:16:51.081Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/UUID-URandom/0.001?since=2026-10-03T01%3A16%3A51.081Z",
+        "retrievedAt": "2027-01-01T01:16:59.584Z",
+        "sha256": "f3fffffd01fcd6ca240c43835d40df5109db34406d07ccf4d1c609cf591b5361",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-03T01:16:51.081Z",
+      "total": 96,
+      "counts": {
+        "pass": 96,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "10d1eca8-0445-11f2-9a95-fb6297983461",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.7",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-12-30T11:35:00Z"
+        },
+        {
+          "guid": "a4fb8c16-0370-11f2-9393-e136dc8e8fb5",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-29T10:14:00Z"
+        },
+        {
+          "guid": "8981aa62-00a3-11f2-8fc3-a5c477d31638",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.7",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-12-25T20:41:00Z"
+        },
+        {
+          "guid": "6a11ac74-0051-11f2-9285-fd983a515c04",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.7",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-25T10:53:00Z"
+        },
+        {
+          "guid": "e13df476-fedd-11f1-af9d-d96c1f3b0f29",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-23T14:33:00Z"
+        },
+        {
+          "guid": "76334780-fded-11f1-83b6-fc5a3c0186e5",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.7",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-22T09:52:00Z"
+        },
+        {
+          "guid": "67123a1e-fd92-11f1-a8f0-81aee8902539",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-21T23:01:00Z"
+        },
+        {
+          "guid": "a5e1a5d0-fc6c-11f1-86ab-913db19f4ca2",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T11:58:00Z"
+        },
+        {
+          "guid": "5a1cfec2-fa75-11f1-b8e6-c27cf8c5c58f",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd-thread-multi",
+          "reportedAt": "2026-12-17T23:55:00Z"
+        },
+        {
+          "guid": "e6e2ff44-f9b4-11f1-b7f8-ccb003206b97",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-17T00:57:00Z"
+        },
+        {
+          "guid": "d2e6d51c-f719-11f1-bc86-e080a6621ac9",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd",
+          "reportedAt": "2026-12-13T17:22:00Z"
+        },
+        {
+          "guid": "1aecd58a-f703-11f1-b26f-8a9694c1033f",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-13T14:40:00Z"
+        },
+        {
+          "guid": "332a795a-f473-11f1-8efd-c363e7ba0074",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-10T08:25:00Z"
+        },
+        {
+          "guid": "dd808aaa-f3da-11f1-a223-9821602485d5",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-09T14:14:00Z"
+        },
+        {
+          "guid": "ba847bf6-f240-11f1-bc98-a522bc50f95c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-07T13:18:00Z"
+        },
+        {
+          "guid": "c6bfb260-f20d-11f1-aa79-863e6abd0d78",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-07T07:14:00Z"
+        },
+        {
+          "guid": "709c27da-efe5-11f1-8c59-eb71a10d76da",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-04T13:20:00Z"
+        },
+        {
+          "guid": "51f214d4-efc2-11f1-8740-8f17208023ef",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-12-04T09:08:00Z"
+        },
+        {
+          "guid": "9d18f5ac-ed71-11f1-9cf4-8904947a3eb0",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-01T10:26:00Z"
+        },
+        {
+          "guid": "dc1316ce-ed04-11f1-a014-95503848bd4a",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-64",
+          "reportedAt": "2026-11-30T21:27:00Z"
+        },
+        {
+          "guid": "be0b6c34-eb8e-11f1-a17c-d8b36f20e939",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-29T00:49:00Z"
+        },
+        {
+          "guid": "7260a696-eb52-11f1-905e-a662b383b449",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-28T17:37:00Z"
+        },
+        {
+          "guid": "3e726684-e9ff-11f1-a181-cf30588524c7",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-11-27T01:09:00Z"
+        },
+        {
+          "guid": "7663d9be-e8e3-11f1-8e34-90b162181a80",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-25T15:18:00Z"
+        },
+        {
+          "guid": "839cfbb5-75d7-1014-ba8f-da90b7005956",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.42.3",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-11-24T08:10:00Z"
+        },
+        {
+          "guid": "f8570186-e6d5-11f1-9982-5ff26d8775ea",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-23T00:36:00Z"
+        },
+        {
+          "guid": "8de7b8e0-e694-11f1-a789-849989f6c166",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd",
+          "reportedAt": "2026-11-22T16:48:00Z"
+        },
+        {
+          "guid": "db04cec4-e676-11f1-961c-f5196e8775ea",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T13:15:00Z"
+        },
+        {
+          "guid": "3bf17e38-e674-11f1-adee-915db68d7795",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.6",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-22T12:57:00Z"
+        },
+        {
+          "guid": "ad5346b2-e636-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.10.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T05:36:00Z"
+        },
+        {
+          "guid": "7028bbbe-e631-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T04:59:00Z"
+        },
+        {
+          "guid": "bf2d82f8-e62c-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.14.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T04:25:00Z"
+        },
+        {
+          "guid": "30408364-e628-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.18.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T03:52:00Z"
+        },
+        {
+          "guid": "c327c3fe-e623-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.16.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T03:21:00Z"
+        },
+        {
+          "guid": "29f1c940-e61f-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.20.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T02:48:00Z"
+        },
+        {
+          "guid": "7b46fd30-e61d-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T02:36:00Z"
+        },
+        {
+          "guid": "bce5abb6-e61c-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T02:30:00Z"
+        },
+        {
+          "guid": "6c9da688-e61a-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T02:14:00Z"
+        },
+        {
+          "guid": "227cd570-e619-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.26.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T02:05:00Z"
+        },
+        {
+          "guid": "bd3f0978-e616-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T01:47:00Z"
+        },
+        {
+          "guid": "51b511c2-e614-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T01:30:00Z"
+        },
+        {
+          "guid": "c8ba2ef4-e611-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T01:12:00Z"
+        },
+        {
+          "guid": "2c1df7d0-e60f-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.36.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T00:53:00Z"
+        },
+        {
+          "guid": "8f74de6e-e60c-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T00:35:00Z"
+        },
+        {
+          "guid": "0fbfb088-e60a-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.40.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T00:17:00Z"
+        },
+        {
+          "guid": "14118e96-e609-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.42.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T00:10:00Z"
+        },
+        {
+          "guid": "410cfa6c-e608-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-22T00:04:00Z"
+        },
+        {
+          "guid": "cd753fa2-e412-11f1-a8b7-fda250a00ac7",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-19T12:14:00Z"
+        },
+        {
+          "guid": "04a4ca5e-e3ca-11f1-be45-b00fba519bbf",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-11-19T03:33:00Z"
+        },
+        {
+          "guid": "7e6f60fe-e2dc-11f1-be1a-d334c11ef0e9",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-17T23:13:00Z"
+        },
+        {
+          "guid": "8a1431aa-e2b9-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.44.0",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-17T19:03:00Z"
+        },
+        {
+          "guid": "b1f4af78-e2b0-11f1-a020-f0d0c7656673",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.40.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-11-17T17:59:00Z"
+        },
+        {
+          "guid": "bc6eca84-e2af-11f1-afd4-c8ba60110f11",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-11-17T17:53:00Z"
+        },
+        {
+          "guid": "14a612ee-e2af-11f1-9af6-8d6d40f0bc41",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-11-17T17:48:00Z"
+        },
+        {
+          "guid": "3a85853e-e283-11f1-8a0c-bee05a2dabbb",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-11-17T12:34:00Z"
+        },
+        {
+          "guid": "7773e3a4-e158-11f1-893a-a18d8af34439",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-16T00:55:00Z"
+        },
+        {
+          "guid": "0645a50c-e020-11f1-b4c0-ecd47fcd114a",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-14T11:39:00Z"
+        },
+        {
+          "guid": "6542e6e6-de63-11f1-946c-b79ae142309b",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly",
+          "reportedAt": "2026-11-12T06:36:00Z"
+        },
+        {
+          "guid": "97bed8da-de33-11f1-98e4-d03828e6da2e",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-12T00:54:00Z"
+        },
+        {
+          "guid": "7109550e-db8a-11f1-8987-e41899ac5a4b",
+          "grade": "pass",
+          "distribution": "UUID-URandom",
+          "version": "0.001",
+          "perl": "5.45.5",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-11-08T15:38:00Z"
+        }
+      ]
+    },
+    "dataSha256": "94d420fd46d729bc28ab98037d6136a5c9f6cc9fb5d29f882fd9dac604612aca",
+    "id": "189ec98b60ee8935370a7fb16d91c4bbd1e6f1f3b0d9fcc5a02d014570c7b31b"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "observation": {
+    "kind": "repository",
+    "candidate": "UUID::URandom",
+    "distribution": "UUID-URandom",
+    "version": "0.001",
+    "retrievedAt": "2027-01-01T01:16:46.868Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/dagolden/UUID-URandom",
+        "retrievedAt": "2027-01-01T01:16:43.353Z",
+        "sha256": "846d2761a03612b115f40ecc28b2f76e91f1e86ef488603fc058a01e62b9a67f",
+        "httpStatus": 403
+      },
+      {
+        "url": "https://api.github.com/repos/dagolden/UUID-URandom/commits?per_page=1",
+        "retrievedAt": "2027-01-01T01:16:46.868Z",
+        "sha256": "846d2761a03612b115f40ecc28b2f76e91f1e86ef488603fc058a01e62b9a67f",
+        "httpStatus": 403
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-403",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "2508f392de54a0b051b6a0b7f2e064b91e0b0def1732954cb43e8ca818b5ef7b"
+  }
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "sourceRevision": "6edf947a909d25169108ef4529c3f4a1abf99a48",
+  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
   "observation": {
     "kind": "repository",
     "candidate": "Spreadsheet::Read",
