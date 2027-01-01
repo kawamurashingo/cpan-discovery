@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "sourceRevision": "f6d24f1c1fb7fea92e8b71c1a43779af4832eb79",
+  "publishedRegistryRevision": "7c34d5fa6da5589efaedadec300006a7bd60a138",
+  "sourceHtmlSha256": "bf3ced4e0a08545391a9e1e6a79f7662e6f8f4ee344379653162f582de34907f",
+  "liveHtmlSha256": "32c7694069fbae6eaf0b11a3c19a6238e01fbc0363b65de2f786ff0b558569ee",
+  "scope": "Exact bilingual code in canonical source and public HTML, source archives SHA-256 matched MetaCPAN. Four successful ordinary examples; no package suite/security guarantee or live ledger change. HTTP::Tiny public code returned 599 in this environment, not counted as PASS. Existing source-version evidence retained separately.",
+  "runs": [
+    {
+      "module": "Text::CSV_PP",
+      "moduleVersion": "2.06",
+      "code": "use Text::CSV_PP;\nmy $csv = Text::CSV_PP->new;\n$csv->parse('a,b') or die 'Invalid CSV';\nmy @fields = $csv->fields;",
+      "codeSha256": "264cfe530489fd4a5769f7a4b37157d4c8f8e7155e0b468fa3ff774951c80324",
+      "stdout": "",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2026-12-31",
+      "fixture": null,
+      "sourceVariant": "source",
+      "archive": "Text-CSV-2.06.tar.gz",
+      "archiveSha256": "dfcaec925a788b0ba41e51bc6d16e21b0e98b4c7af9b79395090add75f5e506f",
+      "moduleLoad": "lib/Text/CSV_PP.pm",
+      "network": "isolated namespace",
+      "exit": 0
+    },
+    {
+      "module": "Text::CSV_PP",
+      "moduleVersion": "2.06",
+      "code": "use Text::CSV_PP;\nmy $csv = Text::CSV_PP->new;\n$csv->parse('Alice,30,\"Tokyo, Japan\"')\n    or die 'Invalid CSV';\nmy @fields = $csv->fields;\nprint \"$_\\n\" for @fields;",
+      "codeSha256": "58700021dfa6892f490af349432702d3a1ebc2448c1fb7953b7df1086e2edba8",
+      "stdout": "Alice\n30\nTokyo, Japan\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2026-12-31",
+      "fixture": null,
+      "sourceVariant": "live",
+      "archive": "Text-CSV-2.06.tar.gz",
+      "archiveSha256": "dfcaec925a788b0ba41e51bc6d16e21b0e98b4c7af9b79395090add75f5e506f",
+      "moduleLoad": "lib/Text/CSV_PP.pm",
+      "network": "isolated namespace",
+      "exit": 0
+    },
+    {
+      "module": "JSON::PP",
+      "moduleVersion": "4.19",
+      "code": "use JSON::PP qw(decode_json encode_json);\nmy $data = decode_json('{\"name\":\"Ada\",\"id\":42}');\nprint $data->{name}, \"\\n\";",
+      "codeSha256": "0f12d439ba9504ace432ba099ade89a928bc9927d2d599c90d60e34b31be855f",
+      "stdout": "Ada\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2026-12-31",
+      "fixture": null,
+      "sourceVariant": "live",
+      "archive": "JSON-PP-4.19.tar.gz",
+      "archiveSha256": "d5340068c3f64393798fbb77cb792145b8ddbefda6fd389bb5cc7642bf213eff",
+      "moduleLoad": "lib/JSON/PP.pm",
+      "network": "isolated namespace",
+      "exit": 0
+    },
+    {
+      "module": "MIME::Base64",
+      "moduleVersion": "3.16",
+      "code": "use MIME::Base64 qw(encode_base64 decode_base64);\nmy $token = encode_base64('hello', '');\nprint \"$token\\n\";\nprint decode_base64($token), \"\\n\";",
+      "codeSha256": "1d93cef9a2e507fe5d1474444cc1ab162410bd5d70395bc11d1d98955dd66ede",
+      "stdout": "aGVsbG8=\nhello\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2026-12-31",
+      "fixture": null,
+      "sourceVariant": "live",
+      "archive": "MIME-Base64-3.16.tar.gz",
+      "archiveSha256": "77f73d6f7aeb8d33be08b0d8c2617f9b6c77fb7fc45422d507ca8bafe4246017",
+      "moduleLoad": "blib/lib/MIME/Base64.pm",
+      "network": "isolated namespace",
+      "exit": 0
+    }
+  ],
+  "failedAttempts": [
+    {
+      "module": "HTTP::Tiny",
+      "codeSha256": "b8b8136f2615fd08f845033c915ba9e6c9b395f386eaaa6b2f94795ec2fdfeb0",
+      "exit": 2,
+      "stdout": "",
+      "error": "HTTP 599; cause not established, no PASS counted",
+      "environment": "Debian 13, Perl 5.40.1, IO::Socket::SSL and Net::SSLeay unavailable; no further network retry."
+    }
+  ]
+}
