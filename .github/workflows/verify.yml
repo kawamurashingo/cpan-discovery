@@ -38,6 +38,8 @@ jobs:
       - name: Validate every published recipe and write scoped execution evidence
         if: always()
         run: node tools/check.cjs reports/recipe-checks.json
+      - name: Verify declared runtime prerequisite classification
+        run: prove -v tests/runtime-prereqs.t
       - name: Check the complete static export
         run: python3 tools/export_site.py
       - name: Retain the actual environment and execution result
