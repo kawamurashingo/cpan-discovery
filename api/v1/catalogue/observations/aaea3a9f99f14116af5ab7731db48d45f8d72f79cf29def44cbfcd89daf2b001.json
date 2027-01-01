@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "tests",
+    "candidate": "Carp",
+    "distribution": "Carp",
+    "version": "1.50",
+    "retrievedAt": "2027-01-01T01:25:30.623Z",
+    "options": {
+      "since": "2026-10-03T01:25:20.916Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/Carp/1.50?since=2026-10-03T01%3A25%3A20.916Z",
+        "retrievedAt": "2027-01-01T01:25:30.623Z",
+        "sha256": "77212fb35679911986a56423df367088feacf9ed8e1405a783162cfc71c86371",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-03T01:25:20.916Z",
+      "total": 143,
+      "counts": {
+        "pass": 143,
+        "fail": 0,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "e4da654c-046e-11f2-b174-a5b3a30b1cc4",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-30T16:34:00Z"
+        },
+        {
+          "guid": "83659ba4-036c-11f2-9680-94f5e3287ef3",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.8.9",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-29T09:44:00Z"
+        },
+        {
+          "guid": "725806ee-0227-11f2-a1e5-e390dbdc63b4",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T18:58:00Z"
+        },
+        {
+          "guid": "bde86d67-7295-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-26T19:34:00Z"
+        },
+        {
+          "guid": "574e71ad-7294-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-26T19:24:00Z"
+        },
+        {
+          "guid": "c68c468e-7280-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-26T17:04:00Z"
+        },
+        {
+          "guid": "a596c4ef-7272-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-26T15:22:00Z"
+        },
+        {
+          "guid": "8748f00d-7270-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-26T15:07:00Z"
+        },
+        {
+          "guid": "f2febd9d-726b-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-26T14:35:00Z"
+        },
+        {
+          "guid": "fc3ae5e9-725c-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.6",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-26T12:47:00Z"
+        },
+        {
+          "guid": "2f47fc99-7256-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-26T11:59:00Z"
+        },
+        {
+          "guid": "f9b470ef-7255-1014-b9f2-b32d44d48fda",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-26T11:57:00Z"
+        },
+        {
+          "guid": "3a8a69fa-fcc8-11f1-aed2-c0ce784c8659",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T22:53:00Z"
+        },
+        {
+          "guid": "67a3176a-7035-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T23:32:00Z"
+        },
+        {
+          "guid": "a4f3b203-7032-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T23:12:00Z"
+        },
+        {
+          "guid": "ecac7670-7031-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T23:07:00Z"
+        },
+        {
+          "guid": "d4b4bffb-7030-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-17T22:59:00Z"
+        },
+        {
+          "guid": "f04eb745-702a-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T22:17:00Z"
+        },
+        {
+          "guid": "2d556499-7029-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T22:04:00Z"
+        },
+        {
+          "guid": "12c42319-7028-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T21:57:00Z"
+        },
+        {
+          "guid": "bff4bcce-7026-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T21:47:00Z"
+        },
+        {
+          "guid": "a2e05b94-7026-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T21:46:00Z"
+        },
+        {
+          "guid": "215262db-7026-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T21:43:00Z"
+        },
+        {
+          "guid": "a1fec6ca-7024-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T21:32:00Z"
+        },
+        {
+          "guid": "0613bf16-701f-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T20:52:00Z"
+        },
+        {
+          "guid": "17da261f-701e-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-17T20:45:00Z"
+        },
+        {
+          "guid": "e9e1b26f-701b-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-17T20:29:00Z"
+        },
+        {
+          "guid": "4fb3d5f0-7018-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T20:04:00Z"
+        },
+        {
+          "guid": "321d5ab3-7017-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-17T19:56:00Z"
+        },
+        {
+          "guid": "3a784e32-7016-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T19:49:00Z"
+        },
+        {
+          "guid": "22e3b0c3-7014-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T19:34:00Z"
+        },
+        {
+          "guid": "5025be5d-7011-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-17T19:14:00Z"
+        },
+        {
+          "guid": "e2ac6041-7010-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-17T19:11:00Z"
+        },
+        {
+          "guid": "e89c4693-7010-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-17T19:11:00Z"
+        },
+        {
+          "guid": "d76fdc82-7010-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-17T19:10:00Z"
+        },
+        {
+          "guid": "ab191496-7010-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-17T19:09:00Z"
+        },
+        {
+          "guid": "cd224eb8-700e-1014-a06e-9c1516d571c5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.4",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-17T18:56:00Z"
+        },
+        {
+          "guid": "ebe4d990-f9d2-11f1-91c4-88e049274ef5",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "MSWin32",
+          "architecture": "MSWin32-x64-multi-thread",
+          "reportedAt": "2026-12-17T04:32:00Z"
+        },
+        {
+          "guid": "88b2c8d4-f9d0-11f1-898b-bedcbfe64b03",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-12-17T04:15:00Z"
+        },
+        {
+          "guid": "8dad2406-f9d0-11f1-898b-bedcbfe64b03",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "gnu",
+          "architecture": "x86_64-gnu-thread-multi",
+          "reportedAt": "2026-12-17T04:15:00Z"
+        },
+        {
+          "guid": "a276fbd4-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "i686-linux-thread-multi",
+          "reportedAt": "2026-12-17T04:02:00Z"
+        },
+        {
+          "guid": "a6dceea4-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "solaris",
+          "architecture": "i86pc-solaris-thread-multi-64",
+          "reportedAt": "2026-12-17T04:02:00Z"
+        },
+        {
+          "guid": "ab201b30-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-12-17T04:02:00Z"
+        },
+        {
+          "guid": "affd7594-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-17T04:02:00Z"
+        },
+        {
+          "guid": "854b2846-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "aarch64-linux-thread-multi",
+          "reportedAt": "2026-12-17T04:01:00Z"
+        },
+        {
+          "guid": "896e2d10-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-17T04:01:00Z"
+        },
+        {
+          "guid": "8de37684-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "darwinish",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-17T04:01:00Z"
+        },
+        {
+          "guid": "92b7e2da-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-thread-multi",
+          "reportedAt": "2026-12-17T04:01:00Z"
+        },
+        {
+          "guid": "97031404-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "midnightbsd",
+          "architecture": "amd64-midnightbsd-thread-multi",
+          "reportedAt": "2026-12-17T04:01:00Z"
+        },
+        {
+          "guid": "9beb2e34-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "netbsd",
+          "architecture": "amd64-netbsd-thread-multi",
+          "reportedAt": "2026-12-17T04:01:00Z"
+        },
+        {
+          "guid": "7460f9ca-f9ce-11f1-8c05-b1673b6f1dd6",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.24.4",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-12-17T04:00:00Z"
+        },
+        {
+          "guid": "fd45061c-f98a-11f1-a9ca-932bd975cb90",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T19:57:00Z"
+        },
+        {
+          "guid": "eb18f012-6d36-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-14T04:05:00Z"
+        },
+        {
+          "guid": "85467413-6d33-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-14T03:41:00Z"
+        },
+        {
+          "guid": "14fdbfe4-6d33-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-14T03:38:00Z"
+        },
+        {
+          "guid": "dfe99865-6d31-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-14T03:29:00Z"
+        },
+        {
+          "guid": "d382dd9d-6d2b-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-14T02:46:00Z"
+        },
+        {
+          "guid": "d8b8586b-6d2b-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-14T02:46:00Z"
+        },
+        {
+          "guid": "fb32450d-6d2a-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-14T02:40:00Z"
+        },
+        {
+          "guid": "d855bbc2-6d25-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "Carp",
+          "version": "1.50",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-14T02:03:00Z"
+        }
+      ]
+    },
+    "dataSha256": "bb196984b1fd8785e5d3094a0998698ff0acba129dc1e3aed3ae135190c70784",
+    "id": "aaea3a9f99f14116af5ab7731db48d45f8d72f79cf29def44cbfcd89daf2b001"
+  }
+}

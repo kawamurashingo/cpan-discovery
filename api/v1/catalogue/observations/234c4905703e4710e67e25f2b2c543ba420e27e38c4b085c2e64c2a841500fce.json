@@ -1,0 +1,640 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "tests",
+    "candidate": "File::Spec",
+    "distribution": "PathTools",
+    "version": "3.75",
+    "retrievedAt": "2027-01-01T01:25:30.011Z",
+    "options": {
+      "since": "2026-10-03T01:25:20.954Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/PathTools/3.75?since=2026-10-03T01%3A25%3A20.954Z",
+        "retrievedAt": "2027-01-01T01:25:30.011Z",
+        "sha256": "a751626724e1f9bd8f8125094d1b42f076600b6d83d99a3607579778f67a1375",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-03T01:25:20.954Z",
+      "total": 126,
+      "counts": {
+        "pass": 104,
+        "fail": 22,
+        "na": 0,
+        "unknown": 0
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "d4c4ded4-046f-11f2-88b0-f165608a1f0b",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-30T16:41:00Z"
+        },
+        {
+          "guid": "84e396f6-0228-11f2-b722-a836462507bb",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T19:05:00Z"
+        },
+        {
+          "guid": "b20a8cb2-fcc8-11f1-8781-83d77f37d00d",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T22:57:00Z"
+        },
+        {
+          "guid": "3dc2a8b2-faed-11f1-a18b-88792125398c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.16.3",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd",
+          "reportedAt": "2026-12-18T14:13:00Z"
+        },
+        {
+          "guid": "da7d7fe6-f9bd-11f1-897c-ee86a9a07804",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.16.3",
+          "os": "solaris",
+          "architecture": "i86pc-solaris",
+          "reportedAt": "2026-12-17T02:02:00Z"
+        },
+        {
+          "guid": "55eda828-f98b-11f1-9d97-8065736578f8",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T20:00:00Z"
+        },
+        {
+          "guid": "f9dbfb14-f932-11f1-92c9-b4ca6df6506d",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.20.3",
+          "os": "darwin",
+          "architecture": "darwin-2level",
+          "reportedAt": "2026-12-16T09:27:00Z"
+        },
+        {
+          "guid": "e523f964-f717-11f1-9f5e-962ea98bbdb9",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-13T17:09:00Z"
+        },
+        {
+          "guid": "b53b0a40-6c75-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-12-13T05:02:00Z"
+        },
+        {
+          "guid": "4c8e93b3-6c6e-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-12-13T04:09:00Z"
+        },
+        {
+          "guid": "59b034e7-6c6c-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-13T03:55:00Z"
+        },
+        {
+          "guid": "7e319c6a-6c5c-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-12-13T02:02:00Z"
+        },
+        {
+          "guid": "87d6a4a2-6c58-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-12-13T01:33:00Z"
+        },
+        {
+          "guid": "312b85d4-6c58-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-12-13T01:31:00Z"
+        },
+        {
+          "guid": "0daf9228-6c3f-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-12-12T22:31:00Z"
+        },
+        {
+          "guid": "0911188e-6c3e-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-12-12T22:24:00Z"
+        },
+        {
+          "guid": "a9998622-6c3d-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-12-12T22:21:00Z"
+        },
+        {
+          "guid": "c74afa92-f676-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-12T21:55:00Z"
+        },
+        {
+          "guid": "f3b3e5c4-6c30-1014-863c-ccf924a1519b",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-12-12T20:50:00Z"
+        },
+        {
+          "guid": "82f12a12-f4b2-11f1-805b-eef4b2b77214",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-10T15:58:00Z"
+        },
+        {
+          "guid": "87d79746-f1a1-11f1-848d-a21a4e5ef8e2",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-06T18:19:00Z"
+        },
+        {
+          "guid": "980b7f64-f184-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.20.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-06T14:52:00Z"
+        },
+        {
+          "guid": "0eaa91a4-f14a-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.26.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-06T07:53:00Z"
+        },
+        {
+          "guid": "c14ec39a-f008-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.14.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-04T17:33:00Z"
+        },
+        {
+          "guid": "a6a2b612-ee4d-11f1-97a2-ebdb2d0b5695",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-02T12:41:00Z"
+        },
+        {
+          "guid": "35ea53fc-ed77-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.16.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-01T11:06:00Z"
+        },
+        {
+          "guid": "e41a9bbe-ec3a-11f1-95c4-c22711cb9fe6",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-29T21:21:00Z"
+        },
+        {
+          "guid": "f59fb278-e9ad-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.22.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-26T15:27:00Z"
+        },
+        {
+          "guid": "a121bad4-e8e5-11f1-9c93-cc0ddc25d96d",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-25T15:33:00Z"
+        },
+        {
+          "guid": "937803e8-e6a6-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-22T18:57:00Z"
+        },
+        {
+          "guid": "d2dfb259-6e5f-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-11-21T19:31:00Z"
+        },
+        {
+          "guid": "6be2f0c5-6e5f-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-11-21T19:28:00Z"
+        },
+        {
+          "guid": "8d3da296-6e5c-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-11-21T19:08:00Z"
+        },
+        {
+          "guid": "48a7884d-6e5c-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-11-21T19:06:00Z"
+        },
+        {
+          "guid": "2f683c71-6e5c-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-11-21T19:05:00Z"
+        },
+        {
+          "guid": "b67d89cc-6e5b-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-11-21T19:02:00Z"
+        },
+        {
+          "guid": "9c57c78f-6e5a-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-21T18:54:00Z"
+        },
+        {
+          "guid": "79a9ea97-6e57-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.44.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-11-21T18:31:00Z"
+        },
+        {
+          "guid": "35375eb9-6e55-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-11-21T18:15:00Z"
+        },
+        {
+          "guid": "18f63a4b-6e55-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-21T18:14:00Z"
+        },
+        {
+          "guid": "a92ba56d-6e54-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-11-21T18:11:00Z"
+        },
+        {
+          "guid": "ad321637-6e54-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-11-21T18:11:00Z"
+        },
+        {
+          "guid": "4c009c14-6e54-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-21T18:09:00Z"
+        },
+        {
+          "guid": "9d28bcc0-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-11-21T18:04:00Z"
+        },
+        {
+          "guid": "778203e3-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-11-21T18:03:00Z"
+        },
+        {
+          "guid": "7bf422c7-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-quadmath",
+          "reportedAt": "2026-11-21T18:03:00Z"
+        },
+        {
+          "guid": "5d58fca8-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.3",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-11-21T18:02:00Z"
+        },
+        {
+          "guid": "63a57fba-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi-ld",
+          "reportedAt": "2026-11-21T18:02:00Z"
+        },
+        {
+          "guid": "69568a3b-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.2",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-11-21T18:02:00Z"
+        },
+        {
+          "guid": "724d8734-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.1",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-21T18:02:00Z"
+        },
+        {
+          "guid": "4030c6b7-6e53-1014-a99a-afc015e820c7",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.3",
+          "os": "cygwin",
+          "architecture": "cygwin-thread",
+          "reportedAt": "2026-11-21T18:01:00Z"
+        },
+        {
+          "guid": "cb9f2dbe-e35e-11f1-b375-d0c256a507c7",
+          "grade": "fail",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-18T14:46:00Z"
+        },
+        {
+          "guid": "e861e1aa-e2da-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.10.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-17T23:02:00Z"
+        },
+        {
+          "guid": "dfa938ba-6e9c-1014-adbd-8814ccf15f2a",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-11-15T19:43:00Z"
+        },
+        {
+          "guid": "62b0f0d1-6e99-1014-88ee-b7e0aa0ab85a",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-11-15T19:18:00Z"
+        },
+        {
+          "guid": "a78edef3-6e96-1014-b85f-9e62e9435808",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin",
+          "reportedAt": "2026-11-15T18:58:00Z"
+        },
+        {
+          "guid": "b8a5df9d-6e95-1014-b85f-9e62e9435808",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-ld",
+          "reportedAt": "2026-11-15T18:51:00Z"
+        },
+        {
+          "guid": "94b6f4f2-6e93-1014-a173-f4831c1a5d41",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.1",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-quadmath",
+          "reportedAt": "2026-11-15T18:36:00Z"
+        },
+        {
+          "guid": "e207cad2-6e92-1014-a173-f4831c1a5d41",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-quadmath",
+          "reportedAt": "2026-11-15T18:31:00Z"
+        },
+        {
+          "guid": "4a5cafc2-6e92-1014-a173-f4831c1a5d41",
+          "grade": "pass",
+          "distribution": "PathTools",
+          "version": "3.75",
+          "perl": "5.42.0",
+          "os": "cygwin",
+          "architecture": "cygwin-thread-multi",
+          "reportedAt": "2026-11-15T18:27:00Z"
+        }
+      ]
+    },
+    "dataSha256": "87ecb2ed600bb0cf70c3756f03465458027a3aa3d2c3491511be7d44deda2d90",
+    "id": "234c4905703e4710e67e25f2b2c543ba420e27e38c4b085c2e64c2a841500fce"
+  }
+}

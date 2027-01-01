@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "release",
+    "candidate": "IO::File",
+    "distribution": "IO",
+    "version": "1.55",
+    "retrievedAt": "2027-01-01T01:25:04.595Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/TODDR/IO-1.55",
+        "retrievedAt": "2027-01-01T01:25:04.595Z",
+        "sha256": "5824eb2adf4e885ff304552b6c61b4e9336e468afbfcf7ebf891fa0349d063f5",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "IO",
+      "version": "1.55",
+      "name": "IO-1.55",
+      "releasedAt": "2023-12-30T20:22:15Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "77c320d6c199dcfec52fd6d3e9d141a821125e706cb11d0e49282aee327212e5",
+    "id": "03dda86a1be1b03f0eb46f5db7ed199db5ce0de6f63e96526e583ac4831fa304"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "release",
+    "candidate": "ExtUtils::MakeMaker",
+    "distribution": "ExtUtils-MakeMaker",
+    "version": "7.78",
+    "retrievedAt": "2027-01-01T01:25:04.611Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/BINGOS/ExtUtils-MakeMaker-7.78",
+        "retrievedAt": "2027-01-01T01:25:04.611Z",
+        "sha256": "f8c8d196b3aa81cc116e4aaf9e2a1b74b5b596999d596630240ea7408538d06b",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "ExtUtils-MakeMaker",
+      "version": "7.78",
+      "name": "ExtUtils-MakeMaker-7.78",
+      "releasedAt": "2026-03-03T20:35:04Z",
+      "declaredPerl": "5.006",
+      "minimumPerl": "5.6.0"
+    },
+    "dataSha256": "d254cc4d27d00dada531e2590ca0bbcba1d1509dcd1673be53b765397efa27de",
+    "id": "1d020b297ce7b34c98b17e8a7962037845f352164193e45ed591d8bbed0086d1"
+  }
+}

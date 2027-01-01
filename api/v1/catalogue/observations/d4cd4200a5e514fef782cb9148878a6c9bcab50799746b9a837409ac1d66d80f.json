@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "release",
+    "candidate": "Test::More",
+    "distribution": "Test-Simple",
+    "version": "1.302226",
+    "retrievedAt": "2027-01-01T01:25:04.932Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/EXODIST/Test-Simple-1.302226",
+        "retrievedAt": "2027-01-01T01:25:04.932Z",
+        "sha256": "5859842f8781523a5e03bdc36f33749d593d24b92492b8b0babe35de11e0525e",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Test-Simple",
+      "version": "1.302226",
+      "name": "Test-Simple-1.302226",
+      "releasedAt": "2026-10-19T23:21:32Z",
+      "declaredPerl": "5.006002",
+      "minimumPerl": "5.6.2"
+    },
+    "dataSha256": "794ed29f2c7527ab3e8b1d31577cafbd50a39da5d6e735e7eb526172745c1363",
+    "id": "d4cd4200a5e514fef782cb9148878a6c9bcab50799746b9a837409ac1d66d80f"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "release",
+    "candidate": "Carp",
+    "distribution": "Carp",
+    "version": "1.50",
+    "retrievedAt": "2027-01-01T01:25:04.610Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/XSAWYERX/Carp-1.50",
+        "retrievedAt": "2027-01-01T01:25:04.610Z",
+        "sha256": "52753b2a25b13f357e4db71c2fac7421832cfd24950ddf53812bfcb338f8ce60",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Carp",
+      "version": "1.50",
+      "name": "Carp-1.50",
+      "releasedAt": "2018-09-08T08:12:02Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "ae72393d858345c02518e93ccc08966b353e0a8f3bee7777c483b2b0e4e13349",
+    "id": "846e929146cd58f3c1746cc6a8d8ed105a2d25b5023330ab0b2ac60654339f7c"
+  }
+}

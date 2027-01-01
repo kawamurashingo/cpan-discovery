@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "sourceRevision": "777aedfe599e84eecdbf3e099e5688fb52ce015d",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
   "observation": {
     "kind": "release",
     "candidate": "IPC::System::Simple",

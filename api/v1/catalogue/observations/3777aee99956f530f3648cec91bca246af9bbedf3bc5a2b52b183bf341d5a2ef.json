@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::Spec",
+    "distribution": "PathTools",
+    "version": "3.75",
+    "retrievedAt": "2027-01-01T01:25:04.891Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/XSAWYERX/PathTools-3.75",
+        "retrievedAt": "2027-01-01T01:25:04.891Z",
+        "sha256": "5a3448033b55bc9c29f63952532e527f47b94713b6e79a5515140bfa70d5b450",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "PathTools",
+      "version": "3.75",
+      "name": "PathTools-3.75",
+      "releasedAt": "2018-08-29T19:53:19Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "b69f9c711a33cab2cb606ac9e0769212cb35709df58f50bc4d3883f818575653",
+    "id": "3777aee99956f530f3648cec91bca246af9bbedf3bc5a2b52b183bf341d5a2ef"
+  }
+}

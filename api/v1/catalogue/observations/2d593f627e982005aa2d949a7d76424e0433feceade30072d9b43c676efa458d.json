@@ -1,0 +1,540 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "263554ee1a51ee28cd7b164fbce7ab0700b82dd7",
+  "observation": {
+    "kind": "tests",
+    "candidate": "IO::File",
+    "distribution": "IO",
+    "version": "1.55",
+    "retrievedAt": "2027-01-01T01:25:28.585Z",
+    "options": {
+      "since": "2026-10-03T01:25:20.888Z"
+    },
+    "sources": [
+      {
+        "url": "https://api.cpantesters.org/v3/summary/IO/1.55?since=2026-10-03T01%3A25%3A20.888Z",
+        "retrievedAt": "2027-01-01T01:25:28.585Z",
+        "sha256": "151206958a77c05428c6c6ba370494960eab5268776a79bc89404e3088219216",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "since": "2026-10-03T01:25:20.888Z",
+      "total": 50,
+      "counts": {
+        "pass": 49,
+        "fail": 0,
+        "na": 0,
+        "unknown": 1
+      },
+      "selection": "newest 60 summaries, all grades; counts describe the complete returned response, not all CPAN tests",
+      "reports": [
+        {
+          "guid": "64ee2b8e-0522-11f2-9ff6-f5fc570b456a",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.28.3",
+          "os": "openbsd",
+          "architecture": "OpenBSD.amd64-openbsd-thread-multi",
+          "reportedAt": "2026-12-31T13:59:00Z"
+        },
+        {
+          "guid": "8bbf14de-046f-11f2-81a0-b729a5782bb1",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-30T16:39:00Z"
+        },
+        {
+          "guid": "253ee2a0-0228-11f2-be55-ce4fd51a6140",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.7",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-27T19:03:00Z"
+        },
+        {
+          "guid": "356e552c-ff1f-11f1-86be-be65dff0f42a",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-23T22:21:00Z"
+        },
+        {
+          "guid": "dfc3448c-fd77-11f1-a5d4-81beeaa9b070",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-21T19:51:00Z"
+        },
+        {
+          "guid": "4a9fa212-fd75-11f1-b6f9-81ea825a28e6",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-21T19:32:00Z"
+        },
+        {
+          "guid": "3ff1da80-fd64-11f1-82e2-9c3bad659b29",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-ld",
+          "reportedAt": "2026-12-21T17:30:00Z"
+        },
+        {
+          "guid": "befe5d6e-fd58-11f1-a484-da4829ca0e09",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-ld",
+          "reportedAt": "2026-12-21T16:08:00Z"
+        },
+        {
+          "guid": "d3d4b2a4-fd37-11f1-baa7-ced3a782d818",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-quadmath",
+          "reportedAt": "2026-12-21T12:12:00Z"
+        },
+        {
+          "guid": "d9d399ea-fd28-11f1-a9f3-8a5152d147f8",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.30.3",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-12-21T10:25:00Z"
+        },
+        {
+          "guid": "93411692-fcc9-11f1-8ccc-ce26931c140e",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-20T23:03:00Z"
+        },
+        {
+          "guid": "709442d8-f9c0-11f1-b951-5b3f6e8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.38.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd-ld",
+          "reportedAt": "2026-12-17T02:20:00Z"
+        },
+        {
+          "guid": "1e39aab2-f98b-11f1-90c8-b35b258c2e0b",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-16T19:58:00Z"
+        },
+        {
+          "guid": "8944acda-f968-11f1-842b-11106e8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.32.1",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi",
+          "reportedAt": "2026-12-16T15:51:00Z"
+        },
+        {
+          "guid": "c92fbed4-f963-11f1-b884-33e76d8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.34.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-16T15:17:00Z"
+        },
+        {
+          "guid": "aeb23478-f95f-11f1-9c27-eb276e8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-16T14:47:00Z"
+        },
+        {
+          "guid": "c9a8c17c-f95d-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-16T14:34:00Z"
+        },
+        {
+          "guid": "5117232c-f717-11f1-9a70-8d0fde197739",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-13T17:04:00Z"
+        },
+        {
+          "guid": "4f9e6ae0-f4b1-11f1-9bd4-c5a3594a65b0",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-10T15:49:00Z"
+        },
+        {
+          "guid": "beaff420-f1a1-11f1-909c-cfd6770c7ffb",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-06T18:20:00Z"
+        },
+        {
+          "guid": "3aa73848-f14a-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.26.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-12-06T07:54:00Z"
+        },
+        {
+          "guid": "265289c0-ee4c-11f1-b765-da814e3633b1",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-12-02T12:30:00Z"
+        },
+        {
+          "guid": "1be3a838-ec3b-11f1-b70e-d5cfd7fb0feb",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-29T21:23:00Z"
+        },
+        {
+          "guid": "056dbf50-eb3a-11f1-a556-828d1f7e271c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.24.4",
+          "os": "dragonfly",
+          "architecture": "x86_64-dragonfly-thread-multi",
+          "reportedAt": "2026-11-28T14:43:00Z"
+        },
+        {
+          "guid": "4264ed5a-e8e4-11f1-a27f-9390e4b4d662",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-25T15:24:00Z"
+        },
+        {
+          "guid": "7f1439b2-e68d-11f1-a91d-8c55f28989bd",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.6",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-22T15:58:00Z"
+        },
+        {
+          "guid": "0290bb4c-e4d8-11f1-991a-a1cfa165ee6c",
+          "grade": "unknown",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.10.1",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T11:46:00Z"
+        },
+        {
+          "guid": "3f9d319e-e4d0-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.12.5",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T10:50:00Z"
+        },
+        {
+          "guid": "43e058fe-e4ca-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.14.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T10:07:00Z"
+        },
+        {
+          "guid": "1ad302e6-e4c4-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.16.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T09:23:00Z"
+        },
+        {
+          "guid": "ffe68a6c-e4bd-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.18.4",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-20T08:40:00Z"
+        },
+        {
+          "guid": "c0eabd58-e35d-11f1-acb8-d9da87aab3eb",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-18T14:38:00Z"
+        },
+        {
+          "guid": "4a6fd0cc-e2f0-11f1-991a-a1cfa165ee6c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.8.9",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-18T01:35:00Z"
+        },
+        {
+          "guid": "5b966b8a-e120-11f1-b00a-d357a986cad2",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-15T18:14:00Z"
+        },
+        {
+          "guid": "859f4e54-e078-11f1-b668-5f336e8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.24.4",
+          "os": "linux",
+          "architecture": "aarch64-linux",
+          "reportedAt": "2026-11-14T22:12:00Z"
+        },
+        {
+          "guid": "adee0b68-de8c-11f1-aab3-25d66d8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.20.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-12T11:32:00Z"
+        },
+        {
+          "guid": "0f9e4510-de26-11f1-8394-0af36d8775ea",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.28.3",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-11-11T23:17:00Z"
+        },
+        {
+          "guid": "2fdae45a-dde5-11f1-bfc9-d71eb18ffa8a",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-11T15:33:00Z"
+        },
+        {
+          "guid": "9072fce4-dbc9-11f1-8927-93eb41953756",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-08T23:10:00Z"
+        },
+        {
+          "guid": "747dad42-da19-11f1-931c-d7828c3d1f03",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.38.5",
+          "os": "linux",
+          "architecture": "x86_64-linux-thread-multi-quadmath",
+          "reportedAt": "2026-11-06T19:37:00Z"
+        },
+        {
+          "guid": "672c1802-d868-11f1-a486-b761d46fb800",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-04T15:57:00Z"
+        },
+        {
+          "guid": "33ea51f3-6d29-1014-b13e-b22c01c79a58",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.4",
+          "os": "cygwin",
+          "architecture": "cygwin-ld",
+          "reportedAt": "2026-11-03T03:14:00Z"
+        },
+        {
+          "guid": "c89d760a-d60e-11f1-b5b7-f19915a4cc6e",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-11-01T16:10:00Z"
+        },
+        {
+          "guid": "0e607168-d341-11f1-9de4-80fc6f03f9ba",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-29T02:32:00Z"
+        },
+        {
+          "guid": "8be0f488-d084-11f1-96e4-85d60e1949ad",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.5",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-25T14:58:00Z"
+        },
+        {
+          "guid": "02143046-cd4e-11f1-bae8-aa705086aa7e",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-21T12:50:00Z"
+        },
+        {
+          "guid": "0c1a7400-cafc-11f1-b837-bb7c8873ae9c",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-18T13:58:00Z"
+        },
+        {
+          "guid": "e1a893ea-c89f-11f1-bb8d-870746ca1fc4",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.24.2",
+          "os": "linux",
+          "architecture": "x86_64-linux",
+          "reportedAt": "2026-10-15T13:54:00Z"
+        },
+        {
+          "guid": "2ad7f7d0-c2ac-11f1-af26-cff0a707fb21",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-08T00:06:00Z"
+        },
+        {
+          "guid": "0abad0c6-c15d-11f1-a8fe-8b000280b192",
+          "grade": "pass",
+          "distribution": "IO",
+          "version": "1.55",
+          "perl": "5.45.4",
+          "os": "freebsd",
+          "architecture": "amd64-freebsd",
+          "reportedAt": "2026-10-06T08:07:00Z"
+        }
+      ]
+    },
+    "dataSha256": "66a6c1e1de74fdec6a81542f5512ad5754e3540cd325b40347157aef63481ba7",
+    "id": "2d593f627e982005aa2d949a7d76424e0433feceade30072d9b43c676efa458d"
+  }
+}
