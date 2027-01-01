@@ -74,6 +74,11 @@ const DiscoveryComparison = (() => {
     ["Sys::GetRandom", "XSからgetrandomを直接呼ぶ", "Call getrandom directly via XS"],
     ["UUID::URandom", "レコード識別用のUUIDを生成", "Generate a UUID for a record"],
     ["Crypt::URandom::Token", "文字列のランダムトークンを生成", "Generate a random token as text"],
+    ["Test::More", "期待した値と一致するかテスト", "Check a result with a simple test"],
+    ["ExtUtils::MakeMaker", "配布準備でモジュールの版を読み取る", "Read a module version for packaging"],
+    ["File::Spec", "OSに合わせてパスを組み立てる", "Build a path using platform conventions"],
+    ["IO::File", "一時ファイルに書き込んで読み戻す", "Read and write a temporary file handle"],
+    ["Carp", "呼び出し元に引数の誤りを伝える", "Report invalid arguments at the caller"],
     ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"]
   ].map(([id,ja,en])=>[id,[ja,en]]));
   const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);

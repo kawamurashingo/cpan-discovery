@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01 — CPAN River / 利用実績
+
+- Add five high-dependency distributions with checked examples and dated River counts. Keep build and test use distinct from production adoption.
+- 直接依存数をもとに5件追加。配布版の公開勧告と依存先の注意事項を区別。
+
 ## 2027-01-01 — CPANSec guide / 乱数・ID
 
 - Add five modules covered by the [random data guide](https://security.metacpan.org/docs/guides/random-data-for-security.html), with separate filters for bytes and identifiers. Example runs measure lengths only. No audit certification is implied. Repository API responses were unavailable.

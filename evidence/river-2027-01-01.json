@@ -1,0 +1,148 @@
+{
+  "date": "2027-01-01",
+  "source": "https://metacpan.github.io/metacpan-river/river.json",
+  "lastModified": "2026-12-21",
+  "sha256": "dfad6595822b88c8292d09a5271ed2a5475fab35fb76eb8ac0bed92a68c4fae5",
+  "scope": "Direct reverse dependencies by distribution including tests and builds. Not individual users. CPANSA comparison is release-specific. Dependency notes are partial. Archive SHA-256 checked against MetaCPAN. Repository API unavailable.",
+  "runs": [
+    {
+      "module": "Test::More",
+      "moduleVersion": "1.302226",
+      "code": "use Test::More tests => 1;\nis(2 + 3, 5, 'addition');",
+      "stdout": "1..1\nok 1 - addition\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Linux x86_64; private network namespace. One synthetic equality assertion.",
+      "codeSha256": "4ec81624024261ba2b2add9f7c9251d4402f79df997eb58622d0b3e358ecc9c7"
+    },
+    {
+      "module": "ExtUtils::MakeMaker",
+      "moduleVersion": "7.78",
+      "code": "use ExtUtils::MakeMaker;\nmy $file = $INC{'ExtUtils/MakeMaker.pm'};\nprint MM->parse_version($file), \"\\n\";",
+      "stdout": "7.78\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Linux x86_64; private network namespace. Read the trusted, installed ExtUtils/MakeMaker.pm only.",
+      "codeSha256": "aa97eef37db9504c20172dbdd3fe26cbefea723104fdffa1bdff3b6851ee4ac8"
+    },
+    {
+      "module": "File::Spec",
+      "moduleVersion": "3.75",
+      "code": "use File::Spec;\nprint File::Spec->catfile('logs', 'app.log'), \"\\n\";",
+      "stdout": "logs/app.log\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Linux path; no file created.",
+      "codeSha256": "a24d022e3e106a322a3f6043be296671635c79916e6ea4c9a4a7ec13710dc637"
+    },
+    {
+      "module": "IO::File",
+      "moduleVersion": "1.55",
+      "code": "use IO::File;\nmy $fh = IO::File->new_tmpfile or die $!;\nprint {$fh} \"hello\\n\" or die $!;\nseek $fh, 0, 0 or die $!;\nprint scalar <$fh>;",
+      "stdout": "hello\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Anonymous temporary file with a synthetic line.",
+      "codeSha256": "ef8c068d2f48a95456ae886af47f82b7675519793934f60057cf873e7db26dcc"
+    },
+    {
+      "module": "Carp",
+      "moduleVersion": "1.50",
+      "code": "use Carp qw(croak);\nsub check_name { croak \"missing name\" unless length $_[0] }\neval { check_name(\"\") };\nprint \"caught\\n\" if $@ =~ /missing name/;",
+      "stdout": "caught\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Synthetic missing name, exception caught locally.",
+      "codeSha256": "cc97e0d63d6f14a749b6053349cb5aa2b2a2e613599eebe4225a2ab0b30da018"
+    }
+  ],
+  "releases": [
+    {
+      "distribution": "Test-Simple",
+      "version": "1.302226",
+      "url": "https://cpan.metacpan.org/authors/id/E/EX/EXODIST/Test-Simple-1.302226.tar.gz",
+      "sha256": "caddb962eeb0fb3ee474e2b25beed30254638d74407106bbc12bf25e3118ec80",
+      "immediate": 27190,
+      "total": 36765,
+      "requiredRuntimeModules": [
+        "B",
+        "Storable",
+        "overload",
+        "perl",
+        "Time::HiRes",
+        "utf8",
+        "Exporter",
+        "Scalar::Util",
+        "File::Spec",
+        "Term::Table",
+        "File::Temp",
+        "Data::Dumper"
+      ]
+    },
+    {
+      "distribution": "ExtUtils-MakeMaker",
+      "version": "7.78",
+      "url": "https://cpan.metacpan.org/authors/id/B/BI/BINGOS/ExtUtils-MakeMaker-7.78.tar.gz",
+      "sha256": "43b33c20f8d82dba7cc48f8cd702f8fc9811e9d07880886dfd31b7077bd4a3a6",
+      "immediate": 25248,
+      "total": 36765,
+      "requiredRuntimeModules": [
+        "File::Spec",
+        "perl",
+        "Encode",
+        "Pod::Man",
+        "File::Basename",
+        "Data::Dumper"
+      ]
+    },
+    {
+      "distribution": "PathTools",
+      "version": "3.75",
+      "url": "https://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/PathTools-3.75.tar.gz",
+      "sha256": "a558503aa6b1f8c727c0073339081a77888606aa701ada1ad62dd9d8c3f945a2",
+      "immediate": 9215,
+      "total": 36765,
+      "requiredRuntimeModules": [
+        "Test::More",
+        "Carp",
+        "Scalar::Util",
+        "File::Basename"
+      ]
+    },
+    {
+      "distribution": "IO",
+      "version": "1.55",
+      "url": "https://cpan.metacpan.org/authors/id/T/TO/TODDR/IO-1.55.tar.gz",
+      "sha256": "0443afebb9a48f29611e9b17a017f430b51167a498fa4646c07f8dce03b6b95f",
+      "immediate": 6379,
+      "total": 36765,
+      "requiredRuntimeModules": [
+        "File::Temp",
+        "Test::More"
+      ]
+    },
+    {
+      "distribution": "Carp",
+      "version": "1.50",
+      "url": "https://cpan.metacpan.org/authors/id/X/XS/XSAWYERX/Carp-1.50.tar.gz",
+      "sha256": "f5273b4e1a6d51b22996c48cb3a3cbc72fd456c4038f5c20b127e2d4bcbcebd9",
+      "immediate": 5710,
+      "total": 36765,
+      "requiredRuntimeModules": [
+        "strict",
+        "IPC::Open3",
+        "Config",
+        "ExtUtils::MakeMaker",
+        "overload",
+        "Test::More",
+        "Exporter",
+        "warnings"
+      ]
+    }
+  ]
+}
