@@ -3,7 +3,7 @@
 const DiscoverySearch = (() => {
   const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", match: "all", sort: "relevance", lang: "en" });
   const choices = {
-    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli", "objects", "testing", "random"], perlMode: ["minimum", "tested"],
+    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli", "objects", "testing", "random", "build"], perlMode: ["minimum", "tested"],
     security: ["all", "no-listed", "affected", "history", "unknown", "stale"],
     maintenance: ["all", "release-year", "commit-year", "release-older", "archived", "unknown"],
     adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
@@ -11,13 +11,14 @@ const DiscoverySearch = (() => {
   };
   // Keep the original purpose URLs and catalogue/API categories intact.
   const topics = {
+    assertions: {parent:"testing", ja:"基本のテスト", en:"Basic assertions", ids:["Test::More"]},
     randombytes: {parent:"random", ja:"バイト列", en:"Bytes", ids:["Crypt::URandom", "Crypt::SysRandom", "Sys::GetRandom"]},
     identifiers: {parent:"random", ja:"UUID・トークン", en:"UUIDs & tokens", ids:["UUID::URandom", "Crypt::URandom::Token"]},
     config: {parent:"data", ja:"設定ファイル", en:"Configuration", ids:["Config::Tiny","YAML::Tiny","YAML::PP"]},
     text: {parent:"data", ja:"文字列・差分", en:"Text & diffs", ids:["Text::Trim","String::Util","Text::Diff"]},
     encoding: {parent:"data", ja:"文字コード・変換", en:"Encoding & Unicode", ids:["Encode","Unicode::Normalize","Text::Unidecode","MIME::Base64"]},
     tables: {parent:"data", ja:"集計・表計算", en:"Lists & spreadsheets", ids:["List::Util","Spreadsheet::Read"]},
-    files: {parent:"filesystem", ja:"読み書き・パス", en:"File I/O & paths", ids:["Path::Tiny","File::Slurper"]},
+    files: {parent:"filesystem", ja:"読み書き・パス", en:"File I/O & paths", ids:["Path::Tiny","File::Slurper","File::Spec","IO::File"]},
     directories: {parent:"filesystem", ja:"階層・一時ファイル", en:"Directories & temp files", ids:["File::Path","File::Temp","File::Copy::Recursive"]},
     archives: {parent:"filesystem", ja:"アーカイブ", en:"Archives", ids:["Archive::Tar"]},
     options: {parent:"cli", ja:"引数・PATH", en:"Options & lookup", ids:["Getopt::Long","File::Which"]},
@@ -491,7 +492,7 @@ if (typeof document !== "undefined") (() => {
       }
       section.querySelector("[data-share]").href = DiscoverySearch.toURL(location.href, state);
       const meta = new URL("https://metacpan.org/search");
-      const query = state.q.trim() || topics[state.purpose]?.en || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", objects: "module object role", testing: "test assertion comparison", all: "" }[state.purpose];
+      const query = state.q.trim() || topics[state.purpose]?.en || { debugging: "data debugging", csv: "CSV", http: "HTTP client", json: "JSON", filesystem: "file filesystem archive", database: "database SQL", errors: "exception handling", dates: "datetime", data: "data aggregation encoding", cli: "command line options", objects: "module object role", testing: "test assertion comparison", build: "build distribution", all: "" }[state.purpose];
       if (query) meta.searchParams.set("q", query);
       section.querySelector("[data-metacpan]").href = meta.href;
     }
