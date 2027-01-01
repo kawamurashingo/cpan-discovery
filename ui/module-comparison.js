@@ -69,6 +69,11 @@ const DiscoveryComparison = (() => {
     ["Test::Fatal","例外を捕捉して内容を確認する","Capture an exception and inspect it"],
     ["Test::Warnings","警告を捕捉して期待値と比較する","Capture and assert warnings"],
     ["Test::Exception","例外発生をパターンで検証する","Assert that an exception matches a pattern"],
+    ["Crypt::URandom", "OSの乱数をバイト列で取得", "Read random bytes from the OS"],
+    ["Crypt::SysRandom", "Perl実装でもOS乱数を取得", "Read OS randomness with a Perl fallback"],
+    ["Sys::GetRandom", "XSからgetrandomを直接呼ぶ", "Call getrandom directly via XS"],
+    ["UUID::URandom", "レコード識別用のUUIDを生成", "Generate a UUID for a record"],
+    ["Crypt::URandom::Token", "文字列のランダムトークンを生成", "Generate a random token as text"],
     ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"]
   ].map(([id,ja,en])=>[id,[ja,en]]));
   const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);

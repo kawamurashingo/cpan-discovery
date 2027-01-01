@@ -3,7 +3,7 @@
 const DiscoverySearch = (() => {
   const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", match: "all", sort: "relevance", lang: "en" });
   const choices = {
-    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli", "objects", "testing"], perlMode: ["minimum", "tested"],
+    purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli", "objects", "testing", "random"], perlMode: ["minimum", "tested"],
     security: ["all", "no-listed", "affected", "history", "unknown", "stale"],
     maintenance: ["all", "release-year", "commit-year", "release-older", "archived", "unknown"],
     adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
@@ -11,6 +11,8 @@ const DiscoverySearch = (() => {
   };
   // Keep the original purpose URLs and catalogue/API categories intact.
   const topics = {
+    randombytes: {parent:"random", ja:"バイト列", en:"Bytes", ids:["Crypt::URandom", "Crypt::SysRandom", "Sys::GetRandom"]},
+    identifiers: {parent:"random", ja:"UUID・トークン", en:"UUIDs & tokens", ids:["UUID::URandom", "Crypt::URandom::Token"]},
     config: {parent:"data", ja:"設定ファイル", en:"Configuration", ids:["Config::Tiny","YAML::Tiny","YAML::PP"]},
     text: {parent:"data", ja:"文字列・差分", en:"Text & diffs", ids:["Text::Trim","String::Util","Text::Diff"]},
     encoding: {parent:"data", ja:"文字コード・変換", en:"Encoding & Unicode", ids:["Encode","Unicode::Normalize","Text::Unidecode","MIME::Base64"]},

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-01 — CPANSec guide / 乱数・ID
+
+- Add five modules covered by the [random data guide](https://security.metacpan.org/docs/guides/random-data-for-security.html), with separate filters for bytes and identifiers. Example runs measure lengths only. No audit certification is implied. Repository API responses were unavailable.
+- 乱数・IDの5件を追加。CPANSecのガイド掲載とセキュリティ監査を区別し、例は値を表示せず長さだけを確認。
+
 ## 2026-12-31 — Ten candidates for review / 10件の掲載候補
 
 - Integrate the two evidence packets from #53 and #54 into the bilingual catalogue (35 → 45). Preserve prior observations and the updated test evidence from #60 and #61.
