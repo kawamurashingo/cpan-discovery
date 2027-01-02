@@ -1,0 +1,61 @@
+{
+  "guide": "https://security.metacpan.org/docs/guides/random-data-for-security.html",
+  "scope": "Guide coverage only. Examples check lengths, not random quality. Repository status unavailable.",
+  "runs": [
+    {
+      "module": "Crypt::URandom",
+      "moduleVersion": "0.55",
+      "code": "use Crypt::URandom qw(urandom);\nmy $bytes = urandom(16);\nprint length($bytes), \"\\n\";",
+      "stdout": "16\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Linux x86_64; isolated network namespace; 16 bytes, length only.",
+      "codeSha256": "f671cc2fbc7c99a13cf47047b2f2bed1441cb75fbb4289425491964b9b74c39f"
+    },
+    {
+      "module": "Crypt::SysRandom",
+      "moduleVersion": "0.009",
+      "code": "use Crypt::SysRandom qw(random_bytes);\nmy $bytes = random_bytes(16);\nprint length($bytes), \"\\n\";",
+      "stdout": "16\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Linux x86_64; isolated network namespace; 16 bytes, length only.",
+      "codeSha256": "4d0a3fc9eda11fc5e81edb0a97b2853381ca9cd14902df014171ddb48142d5b3"
+    },
+    {
+      "module": "Sys::GetRandom",
+      "moduleVersion": "0.03",
+      "code": "use Sys::GetRandom qw(random_bytes);\nmy $bytes = random_bytes(16);\nprint length($bytes), \"\\n\";",
+      "stdout": "16\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Linux x86_64; isolated network namespace; 16 bytes, length only.",
+      "codeSha256": "82a9e2a5a9a287d91e7237379c35a67a3340c878365673b1b46eaff8c63c6b9f"
+    },
+    {
+      "module": "UUID::URandom",
+      "moduleVersion": "0.001",
+      "code": "use UUID::URandom qw(create_uuid_string);\nprint length(create_uuid_string()), \"\\n\";",
+      "stdout": "36\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Crypt::URandom 0.55 (Perl fallback), network isolated. Only length printed.",
+      "codeSha256": "97994e1e612babcc03606d0cc738c603513b6ad296bfa69ca6577c96c82b207f"
+    },
+    {
+      "module": "Crypt::URandom::Token",
+      "moduleVersion": "0.005",
+      "code": "use Crypt::URandom::Token qw(urandom_token);\nprint length(urandom_token()), \"\\n\";",
+      "stdout": "44\n",
+      "perl": "5.40.1",
+      "os": "linux",
+      "checkedAt": "2027-01-01",
+      "fixture": "Crypt::URandom 0.55 (Perl fallback), network isolated. Only length printed.",
+      "codeSha256": "5606e146e788c0d67f3330d36296e276a5ca4de605e0e9940cd86549888ff295"
+    }
+  ]
+}

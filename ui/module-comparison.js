@@ -59,7 +59,31 @@ const DiscoveryComparison = (() => {
     ["Spreadsheet::Read","表計算のセル名と行・列番号を変換する","Convert spreadsheet cell labels to coordinates"],
     ["Data::Printer","入れ子のデータを見やすく表示する","Inspect nested data"],
     ["DBI","ドライバーを通してSQLを実行する","Run SQL through a database driver"],
-    ["Try::Tiny","例外を捕捉してエラー処理を行う","Catch exceptions and handle errors"]
+    ["Try::Tiny","例外を捕捉してエラー処理を行う","Catch exceptions and handle errors"],
+    ["File::Copy::Recursive","ディレクトリ階層をコピーする","Copy a directory tree"],
+    ["Module::Runtime","実行時に既知のモジュールを読み込む","Load a known module at runtime"],
+    ["Role::Tiny","クラス間で役割を共有する","Share roles between classes"],
+    ["HTTP::Date","HTTPヘッダーの日付を変換する","Convert HTTP header dates"],
+    ["Test::Deep","入れ子のデータをテストで比較する","Test nested data structures"],
+    ["Log::Any","出力先を選べるログAPIを使う","Log using a selectable adapter"],
+    ["Test::Fatal","例外を捕捉して内容を確認する","Capture an exception and inspect it"],
+    ["Test::Warnings","警告を捕捉して期待値と比較する","Capture and assert warnings"],
+    ["Test::Exception","例外発生をパターンで検証する","Assert that an exception matches a pattern"],
+    ["Crypt::URandom", "OSの乱数をバイト列で取得", "Read random bytes from the OS"],
+    ["Crypt::SysRandom", "Perl実装でもOS乱数を取得", "Read OS randomness with a Perl fallback"],
+    ["Sys::GetRandom", "XSからgetrandomを直接呼ぶ", "Call getrandom directly via XS"],
+    ["UUID::URandom", "レコード識別用のUUIDを生成", "Generate a UUID for a record"],
+    ["Crypt::URandom::Token", "文字列のランダムトークンを生成", "Generate a random token as text"],
+    ["Test::More", "期待した値と一致するかテスト", "Check a result with a simple test"],
+    ["ExtUtils::MakeMaker", "配布準備でモジュールの版を読み取る", "Read a module version for packaging"],
+    ["File::Spec", "OSに合わせてパスを組み立てる", "Build a path using platform conventions"],
+    ["IO::File", "一時ファイルに書き込んで読み戻す", "Read and write a temporary file handle"],
+    ["Carp", "呼び出し元に引数の誤りを伝える", "Report invalid arguments at the caller"],
+    ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"],
+    ["File::HomeDir","OSに応じたユーザーのホームディレクトリを取得する","Find the user’s home directory across supported operating systems"],
+    ["File::ShareDir","インストール済みの配布物に付属するデータを探す","Find data shipped with an installed distribution"],
+    ["Term::ReadKey","対話型CLIの端末サイズやキー入力を扱う","Work with terminal dimensions and input"],
+    ["Module::Load","モジュール名から読み込む。クラスの返却が不要な場合","Load a known module by name when a returned class name is unnecessary"]
   ].map(([id,ja,en])=>[id,[ja,en]]));
   const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);
   function choices(entries, state, verdict) {

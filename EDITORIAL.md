@@ -2,7 +2,7 @@
 
 - Select by usefulness, documentation, portability, testing, maintenance and adoption as separate dimensions, not a universal quality score.
 - Categories: Hidden Gems, Rising Stars, Lightweight, Reliable Classics, Alternatives.
-- Review 5–10 candidates every six hours at 00:00, 06:00, 12:00 and 18:00 JST. Aim to publish five sourced discoveries with examples per review, 140 per week. Follow the [weekly measures](ROADMAP.md) and #33. Never publish weak candidates to fill a quota.
+- At 06:00 and 18:00 JST, address review feedback and prepare evidence. At 12:00 and 21:00 JST, publish verified batches. Follow the [publication plan](ROADMAP.md) and #33. Never publish weak candidates to fill a quota.
 - Each entry: distribution and module, use case, release/version and evidence date, practical example, caveats, primary source links, evidence status, conflicts of interest.
 - Distinguish documentation review, CPAN Testers reports and locally executed tests. Never claim that a code sample ran unless it was executed.
 - Age, low popularity and unavailable metrics are not defects on their own. Avoid unsupported negative judgments.
@@ -28,3 +28,13 @@
 - Present specific benefits such as core inclusion or a Pure Perl parser with primary documentation. Do not generalize those benefits to every CPAN module or every deployment environment.
 - Keep one recipe source for displayed/copied/downloaded code and execution checks. Publish the interpreter, module versions and the exact test scope; separate fixtures and example output from live service results.
 - Preserve the dated catalogue evidence and its unknown states. A successful small recipe is not a full test suite, support matrix, security review or production case study.
+
+## Adoption and disclosure / 利用実績と公表
+
+Prioritize widely used distributions. Compare [River](https://metacpan.github.io/metacpan-river/river.json) immediate counts, distinguish build/test from runtime use, and check downstream packaging and actual use where possible. Record the snapshot date. Count each distribution once. Neither dependency counts nor CPAN Testers reports measure people.
+
+Before submitting public changes, check release identity and integrity, CPANSA and official fixes against the exact version, and known dependency versions separately. Record dates, limits and unresolved questions. These checks do not constitute certification.
+
+Keep undisclosed concerns out of public commits, PRs, issue trackers, logs and deployments. Follow [CPANSec coordinated disclosure](https://security.metacpan.org/docs/report.html) privately. Confirm reporting and wait for authorized disclosure or an official announcement before publishing affected details. Link existing public reports without duplicate submissions.
+
+利用実績を優先し、配布版と依存先の公開勧告を別々に確認します。未公表の問題は非公開で調整し、公開可能になってから対象版、対応策、公式情報を掲載します。

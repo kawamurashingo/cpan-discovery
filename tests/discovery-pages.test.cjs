@@ -21,6 +21,9 @@ test('each release has linked HTML, JSON and sitemap entries', t => {
     assert.deepEqual(JSON.parse(file(rel+'evidence.json')),m);
     const page=file(rel+'index.html');
     assert.ok(page.includes(m.release_source));
+    assert.ok(page.includes("Declared runtime modules not satisfied by stock Perl"));
+    if(m.module==="Encode") assert.ok(page.includes("Perl 5.8.8: 1/3"));
+    if(m.module==="Data::Printer") assert.ok(page.includes("Perl 5.8.8: Not verified / 未確認"));
     assert.equal(JSON.parse(page.match(/application\/ld\+json">([^<]+)/)[1]).about.name,m.distribution);
   }
 });

@@ -1,5 +1,21 @@
 # Changelog
 
+## 2027-01-01 — CPAN River / 利用実績
+
+- Add five high-dependency distributions with checked examples and dated River counts. Keep build and test use distinct from production adoption.
+- 直接依存数をもとに5件追加。配布版の公開勧告と依存先の注意事項を区別。
+
+## 2027-01-01 — CPANSec guide / 乱数・ID
+
+- Add five modules covered by the [random data guide](https://security.metacpan.org/docs/guides/random-data-for-security.html), with separate filters for bytes and identifiers. Example runs measure lengths only. No audit certification is implied. Repository API responses were unavailable.
+- 乱数・IDの5件を追加。CPANSecのガイド掲載とセキュリティ監査を区別し、例は値を表示せず長さだけを確認。
+
+## 2026-12-31 — Ten candidates for review / 10件の掲載候補
+
+- Integrate the two evidence packets from #53 and #54 into the bilingual catalogue (35 → 45). Preserve prior observations and the updated test evidence from #60 and #61.
+- File::Copy::Recursive 0.45 needs review (39 FAIL reports out of 532, no declared Perl minimum). Log::Any test evidence and Test::Differences repository status remain unverified. HTTP::Date 6.08 falls outside the recorded affected range for earlier releases.
+- 日英の使用例と選択ガイドを追加。既存35件を保持し、テストの構造比較と例外・警告を分けました。公開実績は統合サイトの検証後に計上します。
+
 ## 2026-12-30 — Task filters / 用途の絞り込み
 
 - Add nine contextual filters for data, files and command-line work, with counts and shareable URLs. Existing category links and API records are unchanged.
