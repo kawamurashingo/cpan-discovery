@@ -2,6 +2,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {base,rows} = require('./discovery-data.cjs');
+const {runtimePrerequisites} = require('../app.js');
 const index = path.resolve(process.argv[2]);
 const out = path.dirname(index);
 const esc = s => String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
@@ -25,6 +26,7 @@ for (const [i,m] of rows.entries()) {
   const desc = id+' ('+esc(m.distribution)+') '+esc(m.version)+'. Declared Perl minimum: '+min+'. Sampled CPAN Testers reports: '+m.sampled_reports+'.';
   const guide = guides.get(m.module);
   const adoption = byModule.get(m.module).adoption;
+  const runtime = runtimePrerequisites(byModule.get(m.module));
   const pass = m.example_pass;
   const anchor = (url,label) => {
     if(!/^https:\/\//.test(url)) throw Error('Expected HTTPS source');
@@ -48,6 +50,9 @@ ${jsonld({'@type':'WebPage',url:m.url,name:m.module+' '+m.version,about:{'@type'
 ${adoption.snapshotDate && Number.isInteger(adoption.dependents) ? `<section><h2>CPAN River · 利用実績</h2><p>${anchor(adoption.source,m.distribution)} · ${adoption.dependents} directly dependent distributions · ${esc(adoption.snapshotDate)}</p><p>Includes build and test use. This is a distribution count. <span lang="ja">ビルドやテストも含む直接依存の配布数です。利用者数とは異なります。</span></p></section>` : ''}
 ${guide ? `<section><h2>${anchor(guide.url,guide.scope)}</h2><p>${esc(guide.en)}</p><p lang="ja">${esc(guide.ja)}</p><small>Guide coverage only · 監査認証を意味しません</small></section>` : ''}
 <section><h2>Declared minimum Perl · <span lang="ja">最低要件</span></h2><p>${m.minimum_source ? anchor(m.minimum_source,min) : min}</p><p>Check the declared requirement separately from test results. <span lang="ja">申告された要件と動作実績は別々に確認してください。</span></p></section>
+<section><h2>Declared runtime modules not satisfied by stock Perl · <span lang="ja">同梱版では不足する宣言上の実行時モジュール</span></h2>
+${runtime.map(r => `<p>Perl ${esc(r.targetPerl.slice(1))}: ${r.status === "verified" ? `${r.nonBundledOrInsufficientModuleCount}/${r.declaredModuleCount} · ${anchor(r.source, "META v2")} · ${esc(r.checkedAt)} · Module::CoreList ${esc(r.coreListVersion)}` : "Not verified / 未確認"}</p>`).join("")}
+<p>Declared direct module names only. Dynamic, transitive, build, test and optional dependencies are not assessed. Not an installation result or safety claim. <span lang="ja">宣言上の直接モジュール名数のみ。動的・間接・ビルド・テスト・任意依存、導入可否、安全性は別途確認が必要です。</span></p></section>
 <section><h2>CPAN Testers · <span lang="ja">テスト実績</span></h2>
 <p>${m.sampled_reports ? m.sampled_passes+' PASS / '+m.sampled_reports+' sampled reports · 抽出した報告の内訳' : 'No reports in this sample. <span lang="ja">収録した報告はありません。失敗を意味しません。</span>'}</p>
 ${pass ? '<p>'+anchor(pass.source,'Example PASS · Perl '+pass.perl+' · '+pass.os+' · '+pass.architecture)+' · '+esc(pass.reported_at.slice(0,10))+'</p>' : ''}
