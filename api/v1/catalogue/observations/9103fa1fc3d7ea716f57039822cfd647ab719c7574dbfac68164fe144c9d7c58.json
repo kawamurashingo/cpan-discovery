@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "sourceRevision": "d7b2f0c420a93ca47e77c6cc81e7ffd83feef7aa",
+  "sourceRevision": "c47b76540b9c446340c48afebe8744661cd8dc65",
   "observation": {
     "kind": "repository",
     "candidate": "Text::Diff",
