@@ -1,12 +1,13 @@
 "use strict";
 
 const DiscoverySearch = (() => {
-  const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", match: "all", sort: "relevance", lang: "en" });
+  const defaults = Object.freeze({ q: "", purpose: "all", perl: "", perlMode: "minimum", security: "all", maintenance: "all", adoption: "all", runtimeDeps: "all", match: "all", sort: "relevance", lang: "en" });
   const choices = {
     purpose: ["all", "debugging", "csv", "http", "json", "filesystem", "database", "errors", "dates", "data", "cli", "objects", "testing", "random", "build"], perlMode: ["minimum", "tested"],
     security: ["all", "no-listed", "affected", "history", "unknown", "stale"],
     maintenance: ["all", "release-year", "commit-year", "release-older", "archived", "unknown"],
     adoption: ["all", "dependents-100", "dependents-200", "core", "case-study", "unknown"],
+    runtimeDeps: ["all", "zero-5.8.8", "more-5.8.8", "unknown-5.8.8", "zero-5.40.1", "more-5.40.1", "unknown-5.40.1"],
     match: ["all", "any"], sort: ["relevance", "name", "release", "dependents"], lang: ["en", "ja"]
   };
   // Keep the original purpose URLs and catalogue/API categories intact.
@@ -89,6 +90,36 @@ const DiscoverySearch = (() => {
     }
     return url.href;
   }
+  const runtimeTargets = ["v5.8.8", "v5.40.1"];
+  const runtimeRecords = typeof DISCOVERY_RUNTIME_PREREQS !== "undefined"
+    ? DISCOVERY_RUNTIME_PREREQS : typeof module !== "undefined" && module.exports
+      ? require("./runtime-prereqs-data.js") : [];
+  function runtimePrerequisites(entry, records = runtimeRecords) {
+    // Distribution and release must both match. Never apply old metadata
+    // to a newer catalogue version, or assume absence means zero.
+    return runtimeTargets.map(target => {
+      const matches = records.filter(r => r.distribution === entry.distribution
+        && r.releaseVersion === entry.version && r.targetPerl === target);
+      const r = matches.length === 1 ? matches[0] : null;
+      const valid = r && r.status === "verified" && r.coreSnapshotKnown === true
+        && /^https:\/\/www\.cpan\.org\/authors\/id\//.test(r.source || "")
+        && /^[a-f0-9]{64}$/.test(r.sourceSha256 || "") && Number.isFinite(Date.parse(r.checkedAt))
+        && Number.isInteger(r.declaredModuleCount) && r.declaredModuleCount >= 0
+        && Number.isInteger(r.nonBundledOrInsufficientModuleCount)
+        && r.nonBundledOrInsufficientModuleCount >= 0
+        && r.nonBundledOrInsufficientModuleCount <= r.declaredModuleCount;
+      return valid ? r : { targetPerl: target, status: "unknown", declaredModuleCount: null,
+        nonBundledOrInsufficientModuleCount: null };
+    });
+  }
+  function runtimeMatches(entry, value) {
+    if (!value || value === "all") return true;
+    const [wanted, target] = value.split("-");
+    const r = runtimePrerequisites(entry).find(x => x.targetPerl === "v"+target);
+    const status = r?.status !== "verified" ? "unknown"
+      : r.nonBundledOrInsufficientModuleCount === 0 ? "zero" : "more";
+    return wanted === status;
+  }
   function matchesFacets(entry, state, catalog, now) {
     const topic = topics[state.purpose];
     if (topic && !topic.ids.includes(entry.id)) return false;
@@ -125,7 +156,7 @@ const DiscoverySearch = (() => {
     if (state.adoption === "core" && !adoption.core?.source) return false;
     if (state.adoption === "case-study" && !adoption.caseStudies?.some(study => study.source)) return false;
     if (state.adoption === "unknown" && (hasCount || adoption.core?.source || adoption.caseStudies?.some(study => study.source))) return false;
-    return true;
+    return runtimeMatches(entry, state.runtimeDeps);
   }
   function search(entries, input, catalog, now = Date.now()) {
     const state = cleanState(input), terms = words(state.q);
@@ -207,6 +238,7 @@ const DiscoverySearch = (() => {
         const { id, distribution, version, purpose, perl, release, maintenance, security, adoption, provenance } = entry;
         return {
           id, distribution, version, purpose, perl, release, maintenance, security, adoption, provenance,
+          runtimePrerequisites: runtimePrerequisites(entry),
           securityStatus: securityStatus(entry, catalog, now),
           sourceStatus: Object.fromEntries(["release", "repository", "tests", "security"]
             .map(kind => [kind, factStatus(entry, kind, now)]))
@@ -214,7 +246,7 @@ const DiscoverySearch = (() => {
       })
     };
   }
-  return { evidenceSnapshot, catalogueCoverage, legacyHeaderScope, topics, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
+  return { runtimePrerequisites, evidenceSnapshot, catalogueCoverage, legacyHeaderScope, topics, defaults, fold, compact, words, perlParts, comparePerl, securityStatus, factStatus, cleanState, fromURL, toURL, search };
 })();
 
 if (typeof module !== "undefined" && module.exports) module.exports = DiscoverySearch;
@@ -286,7 +318,27 @@ if (typeof document !== "undefined") (() => {
     maintenance.append(maintenanceData.commitDate && maintenanceData.source ? link(maintenanceData.commitDate, maintenanceData.source) : document.createTextNode(t.unknown));
     fact(t.maintenance, maintenance);
     fact(t.adoption, Number.isInteger(adoptionData.dependents) && adoptionData.dependents >= 0 ? `${adoptionData.dependents} ${t.dependents} (${entry.distribution})` : t.unknown);
+    const runtime = DiscoverySearch.runtimePrerequisites(entry);
+    const ja = language === "ja";
+    const runtimeLabel = ja ? "宣言上、同梱版では不足する実行時モジュール" : "Declared runtime modules not satisfied by stock Perl";
+    const runtimeLine = r => `Perl ${r.targetPerl.slice(1)}: ${r.status === "verified" ? r.nonBundledOrInsufficientModuleCount + "/" + r.declaredModuleCount : t.unknown}`;
+    fact(runtimeLabel, runtime.map(runtimeLine).join(" · "));
     const details = node("details", null, "evidence-details"); details.append(node("summary", t.facts));
+    details.append(node("h4", runtimeLabel), node("p", ja
+      ? "数字は、宣言された直接runtime requiresのうち対象Perlの同梱版が不足するモジュール名数 / 宣言されたモジュール名の総数です。配布物数、導入可否、安全性、間接依存やビルド・テスト・任意依存の確認ではありません。動的設定で追加される依存は未確認です。"
+      : "Numbers count declared direct runtime module names not satisfied by stock Perl / all declared direct runtime module names. Not a distribution count, installation result, safety claim, transitive, build, test or optional dependency assessment. Dynamic configuration may add requirements."));
+    for (const r of runtime) {
+      const p = node("p", runtimeLine(r) + (r.status === "verified"
+        ? ` · ${entry.distribution} ${r.releaseVersion} · Module::CoreList ${r.coreListVersion} · ${t.retrieved}: ${r.checkedAt} · `
+        : ""));
+      if (r.status === "verified") {
+        p.append(link("META v2", r.source));
+        p.append(document.createTextNode(r.perlRequirement
+          ? ` · Perl requires ${r.perlRequirement.requirement}: ${ja ? ({met:"充足",not_met:"未充足",unknown:"未確認"}[r.perlRequirement.status]) : r.perlRequirement.status}`
+          : (ja ? " · Perl自体の要求は未宣言" : " · Perl requirement not declared")));
+      }
+      details.append(p);
+    }
     const minimum = node("p", t.minimumNote + " " + t.checked + ": " + (perl.checkedAt || catalog.checkedAt) + ". ");
     if (perl.source) minimum.append(link(perl.basis === "metadata" ? "META.json" : "README", perl.source));
     details.append(minimum);
@@ -438,7 +490,7 @@ if (typeof document !== "undefined") (() => {
         if (control.value !== state[key]) control.value = state[key];
         for (const option of control.querySelectorAll("option")) {
           if (!option.dataset.baseLabel) option.dataset.baseLabel = option.textContent;
-          if (["security", "maintenance", "adoption"].includes(key)) {
+          if (["security", "maintenance", "adoption", "runtimeDeps"].includes(key)) {
             const count = DiscoverySearch.search(entries, { ...state, [key]: option.value }, catalog).length;
             option.textContent = `${option.dataset.baseLabel} (${count})`;
           }
@@ -479,7 +531,7 @@ if (typeof document !== "undefined") (() => {
       if (!result.length && !invalidPerl) {
         if (state.perlMode === "tested") relax.append(node("p", t.emptyTested));
         let suggestions = 0;
-        for (const key of ["purpose", "perlMode", "security", "maintenance", "adoption", "perl"]) {
+        for (const key of ["purpose", "perlMode", "security", "maintenance", "adoption", "runtimeDeps", "perl"]) {
           if (state[key] === DiscoverySearch.defaults[key]) continue;
           const count = DiscoverySearch.search(entries, { ...state, [key]: DiscoverySearch.defaults[key] }, catalog).length;
           if (!count || suggestions >= 3) continue;
