@@ -21,9 +21,13 @@ const DiscoverySearch = (() => {
     tables: {parent:"data", ja:"集計・表計算", en:"Lists & spreadsheets", ids:["List::Util","Spreadsheet::Read"]},
     files: {parent:"filesystem", ja:"読み書き・パス", en:"File I/O & paths", ids:["Path::Tiny","File::Slurper","File::Spec","IO::File"]},
     directories: {parent:"filesystem", ja:"階層・一時ファイル", en:"Directories & temp files", ids:["File::Path","File::Temp","File::Copy::Recursive"]},
+    locations: {parent:"filesystem", ja:"ホーム・付属データ", en:"Home & shared data", ids:["File::HomeDir","File::ShareDir"]},
     archives: {parent:"filesystem", ja:"アーカイブ", en:"Archives", ids:["Archive::Tar"]},
     options: {parent:"cli", ja:"引数・PATH", en:"Options & lookup", ids:["Getopt::Long","File::Which"]},
+    terminal: {parent:"cli", ja:"端末操作", en:"Terminal", ids:["Term::ReadKey"]},
     processes: {parent:"cli", ja:"実行・出力", en:"Execution & output", ids:["Capture::Tiny","IPC::System::Simple"]},
+    loading: {parent:"objects", ja:"モジュール読込", en:"Module loading", ids:["Module::Runtime","Module::Load"]},
+    roles: {parent:"objects", ja:"ロール", en:"Roles", ids:["Role::Tiny"]},
     structures: {parent:"testing", ja:"構造・文字列", en:"Structures & text", ids:["Test::Deep","Test::Differences"]},
     exceptions: {parent:"testing", ja:"例外・警告", en:"Exceptions & warnings", ids:["Test::Fatal","Test::Warnings","Test::Exception"]}
   };

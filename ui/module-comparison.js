@@ -79,7 +79,11 @@ const DiscoveryComparison = (() => {
     ["File::Spec", "OSに合わせてパスを組み立てる", "Build a path using platform conventions"],
     ["IO::File", "一時ファイルに書き込んで読み戻す", "Read and write a temporary file handle"],
     ["Carp", "呼び出し元に引数の誤りを伝える", "Report invalid arguments at the caller"],
-    ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"]
+    ["Test::Differences","文字列の不一致を差分付きで検証する","Assert text equality with diff diagnostics"],
+    ["File::HomeDir","OSに応じたユーザーのホームディレクトリを取得する","Find the user’s home directory across supported operating systems"],
+    ["File::ShareDir","インストール済みの配布物に付属するデータを探す","Find data shipped with an installed distribution"],
+    ["Term::ReadKey","対話型CLIの端末サイズやキー入力を扱う","Work with terminal dimensions and input"],
+    ["Module::Load","モジュール名から読み込む。クラスの返却が不要な場合","Load a known module by name when a returned class name is unnecessary"]
   ].map(([id,ja,en])=>[id,[ja,en]]));
   const starters = new Map([["json","JSON::PP"],["csv","Text::CSV_PP"],["http","HTTP::Tiny"],["dates","Time::Piece"],["filesystem","Path::Tiny"]]);
   function choices(entries, state, verdict) {

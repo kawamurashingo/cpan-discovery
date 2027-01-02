@@ -29,7 +29,7 @@ test('candidate examples are exact and bilingual, and observations remain versio
 });
 test('new object and testing groups are reachable and existing directory topic includes copy', () => {
   const ids = purpose => search.search(catalog.modules,{purpose},catalog).map(m=>m.id).sort();
-  assert.deepEqual(ids('objects'),['Module::Runtime','Role::Tiny']);
+  assert.deepEqual(ids('objects'),['Module::Load','Module::Runtime','Role::Tiny']);
   assert.ok(ids('testing').includes('Test::Deep'));
   assert.ok(ids('directories').includes('File::Copy::Recursive'));
   for (const purpose of ['objects','testing']) {
