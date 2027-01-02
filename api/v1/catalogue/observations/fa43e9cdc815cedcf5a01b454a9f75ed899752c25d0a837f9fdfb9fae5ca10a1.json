@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
+  "sourceRevision": "8f429487c7449f65fb32d102f73e37fe76866cc0",
   "observation": {
     "kind": "security",
     "candidate": "Text::Unidecode",
