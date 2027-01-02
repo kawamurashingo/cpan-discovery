@@ -1,0 +1,190 @@
+{
+  "scope": "Exact published archive sidecars; no install or code execution.",
+  "attempted": [
+    {
+      "path": "R/RE/REHSACK/File-HomeDir-1.006.tar.gz",
+      "source": "https://www.cpan.org/authors/id/R/RE/REHSACK/File-HomeDir-1.006.meta",
+      "retrieved_at": "2027-01-02T12:04:17.005237+00:00",
+      "http_status": 200,
+      "status": "observed",
+      "reason": null,
+      "raw_sha256": "9269ad329b7e5e59cc0b6ba0ca209493a69409855c80cd38577c1fdba98185cc",
+      "facts": {
+        "distribution": "File-HomeDir",
+        "version": "1.006",
+        "metaSpec": "2",
+        "dynamicConfig": 1,
+        "prereqsStatus": "declared",
+        "prereqs": {
+          "build": {
+            "requires": {}
+          },
+          "configure": {
+            "requires": {
+              "ExtUtils::MakeMaker": "0",
+              "POSIX": "0"
+            }
+          },
+          "develop": {
+            "requires": {
+              "Module::CPANTS::Analyse": "0.96",
+              "Test::CPAN::Changes": "0",
+              "Test::CheckManifest": "0",
+              "Test::Kwalitee": "0",
+              "Test::Perl::Critic": "0",
+              "Test::PerlTidy": "0",
+              "Test::Pod": "0",
+              "Test::Pod::Coverage": "0",
+              "Test::Pod::Spelling::CommonMistakes": "0",
+              "Test::Spelling": "0"
+            }
+          },
+          "runtime": {
+            "requires": {
+              "Carp": "0",
+              "Cwd": "3.12",
+              "File::Basename": "0",
+              "File::Path": "2.01",
+              "File::Spec": "3.12",
+              "File::Temp": "0.19",
+              "File::Which": "0.05",
+              "perl": "v5.8.3"
+            }
+          },
+          "test": {
+            "requires": {
+              "Test::More": "0.9"
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "R/RE/REHSACK/File-ShareDir-1.118.tar.gz",
+      "source": "https://www.cpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.meta",
+      "retrieved_at": "2027-01-02T12:04:20.077054+00:00",
+      "http_status": 200,
+      "status": "observed",
+      "reason": null,
+      "raw_sha256": "ff9468df37c9cd5edf6d6974a07ab3119524ff18fe446401aad6c2524fca1bbf",
+      "facts": {
+        "distribution": "File-ShareDir",
+        "version": "1.118",
+        "metaSpec": "2",
+        "dynamicConfig": 1,
+        "prereqsStatus": "declared",
+        "prereqs": {
+          "build": {
+            "requires": {
+              "ExtUtils::MakeMaker": "0",
+              "File::ShareDir::Install": "0.13"
+            }
+          },
+          "configure": {
+            "recommends": {
+              "File::ShareDir::Install": "0.08",
+              "inc::latest": "0.500"
+            },
+            "requires": {
+              "ExtUtils::MakeMaker": "0",
+              "File::ShareDir::Install": "0.13"
+            }
+          },
+          "develop": {
+            "requires": {
+              "File::ShareDir::Install": "0.08",
+              "Module::CPANTS::Analyse": "0.96",
+              "Test::CPAN::Changes": "0",
+              "Test::CheckManifest": "0",
+              "Test::Kwalitee": "0",
+              "Test::Perl::Critic": "0",
+              "Test::PerlTidy": "0",
+              "Test::Pod": "0",
+              "Test::Pod::Coverage": "0",
+              "Test::Pod::Spelling::CommonMistakes": "0",
+              "Test::Spelling": "0",
+              "inc::latest": "0.500"
+            }
+          },
+          "runtime": {
+            "recommends": {
+              "List::MoreUtils": "0.428",
+              "Params::Util": "1.07"
+            },
+            "requires": {
+              "Carp": "0",
+              "Class::Inspector": "1.12",
+              "File::Spec": "0.80",
+              "warnings": "0"
+            }
+          },
+          "test": {
+            "recommends": {
+              "CPAN::Meta": "2.11044"
+            },
+            "requires": {
+              "File::Path": "2.08",
+              "Test::More": "0.90"
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "J/JS/JSTOWE/TermReadKey-2.38.tar.gz",
+      "source": "https://www.cpan.org/authors/id/J/JS/JSTOWE/TermReadKey-2.38.meta",
+      "retrieved_at": "2027-01-02T12:04:22.649311+00:00",
+      "http_status": 200,
+      "status": "observed",
+      "reason": null,
+      "raw_sha256": "a891f85451b9a00b889a1b5487a4d28419578069dd2fa8c4b6dc26dc3fb850e8",
+      "facts": {
+        "distribution": "TermReadKey",
+        "version": "2.38",
+        "metaSpec": "2",
+        "dynamicConfig": 1,
+        "prereqsStatus": "declared",
+        "prereqs": {
+          "build": {
+            "requires": {
+              "ExtUtils::MakeMaker": "6.58"
+            }
+          },
+          "configure": {
+            "requires": {
+              "ExtUtils::MakeMaker": "6.58"
+            }
+          }
+        }
+      }
+    },
+    {
+      "path": "B/BI/BINGOS/Module-Load-0.40.tar.gz",
+      "source": "https://www.cpan.org/authors/id/B/BI/BINGOS/Module-Load-0.40.meta",
+      "retrieved_at": "2027-01-02T12:04:25.579504+00:00",
+      "http_status": 200,
+      "status": "observed",
+      "reason": null,
+      "raw_sha256": "9467843fbea915d1dc4b9651a2b9bdb82d5b16413964bb405b78584f4fd45540",
+      "facts": {
+        "distribution": "Module-Load",
+        "version": "0.40",
+        "metaSpec": "2",
+        "dynamicConfig": 1,
+        "prereqsStatus": "declared",
+        "prereqs": {
+          "build": {
+            "requires": {
+              "Test::More": "0.94"
+            }
+          },
+          "configure": {
+            "requires": {
+              "ExtUtils::MakeMaker": "0"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

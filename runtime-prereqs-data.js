@@ -1,5 +1,5 @@
 "use strict";
-// Generated from evidence/pause-meta-pilot-2026-12-29.json by tools/generate-runtime-prereqs.cjs.
+// Generated from evidence/pause-meta-pilot-2026-12-29.json, evidence/runtime-prereqs-files-terminal-2027-01-02.json by tools/generate-runtime-prereqs.cjs.
 const DISCOVERY_RUNTIME_PREREQS = [
   {
     "archivePath": "D/DA/DANKOGAI/Encode-3.25.tar.gz",
@@ -1268,6 +1268,444 @@ const DISCOVERY_RUNTIME_PREREQS = [
     "scope": "Declared direct runtime requires only; not a distribution count, installation, transitive dependency or safety assessment.",
     "source": "https://www.cpan.org/authors/id/L/LE/LEONT/File-Slurper-0.014.meta",
     "sourceSha256": "2cd9a6803752089a8cc74673e30581a7f5616a5f121f1bd0def9ae3d7533ab37",
+    "status": "verified",
+    "targetPerl": "v5.40.1"
+  },
+  {
+    "archivePath": "R/RE/REHSACK/File-HomeDir-1.006.tar.gz",
+    "checkedAt": "2027-01-02T12:04:17.005237+00:00",
+    "coreListVersion": "5.20250118_40",
+    "coreOnly": false,
+    "coreSnapshotKnown": true,
+    "declaredModuleCount": 7,
+    "distribution": "File-HomeDir",
+    "dynamicConfig": 1,
+    "modules": [
+      {
+        "bundledVersion": "1.04",
+        "module": "Carp",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "3.12",
+        "module": "Cwd",
+        "requirement": "3.12",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "2.74",
+        "module": "File::Basename",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "1.08",
+        "module": "File::Path",
+        "requirement": "2.01",
+        "status": "bundled_insufficient"
+      },
+      {
+        "bundledVersion": "3.12",
+        "module": "File::Spec",
+        "requirement": "3.12",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "0.16",
+        "module": "File::Temp",
+        "requirement": "0.19",
+        "status": "bundled_insufficient"
+      },
+      {
+        "bundledVersion": null,
+        "module": "File::Which",
+        "requirement": "0.05",
+        "status": "not_bundled"
+      }
+    ],
+    "nonBundledOrInsufficientModuleCount": 3,
+    "otherRelations": {
+      "build": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {},
+        "suggests": null
+      },
+      "configure": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "ExtUtils::MakeMaker": "0",
+          "POSIX": "0"
+        },
+        "suggests": null
+      },
+      "develop": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "Module::CPANTS::Analyse": "0.96",
+          "Test::CPAN::Changes": "0",
+          "Test::CheckManifest": "0",
+          "Test::Kwalitee": "0",
+          "Test::Perl::Critic": "0",
+          "Test::PerlTidy": "0",
+          "Test::Pod": "0",
+          "Test::Pod::Coverage": "0",
+          "Test::Pod::Spelling::CommonMistakes": "0",
+          "Test::Spelling": "0"
+        },
+        "suggests": null
+      },
+      "runtime": {
+        "conflicts": null,
+        "recommends": null,
+        "suggests": null
+      },
+      "test": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "Test::More": "0.9"
+        },
+        "suggests": null
+      }
+    },
+    "perlRequirement": {
+      "bundledVersion": null,
+      "module": "perl",
+      "requirement": "v5.8.3",
+      "status": "met"
+    },
+    "releaseVersion": "1.006",
+    "scope": "Declared direct runtime requires only; not a distribution count, installation, transitive dependency or safety assessment.",
+    "source": "https://www.cpan.org/authors/id/R/RE/REHSACK/File-HomeDir-1.006.meta",
+    "sourceSha256": "9269ad329b7e5e59cc0b6ba0ca209493a69409855c80cd38577c1fdba98185cc",
+    "status": "verified",
+    "targetPerl": "v5.8.8"
+  },
+  {
+    "archivePath": "R/RE/REHSACK/File-HomeDir-1.006.tar.gz",
+    "checkedAt": "2027-01-02T12:04:17.005237+00:00",
+    "coreListVersion": "5.20250118_40",
+    "coreOnly": false,
+    "coreSnapshotKnown": true,
+    "declaredModuleCount": 7,
+    "distribution": "File-HomeDir",
+    "dynamicConfig": 1,
+    "modules": [
+      {
+        "bundledVersion": "1.54",
+        "module": "Carp",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "3.91",
+        "module": "Cwd",
+        "requirement": "3.12",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "2.86",
+        "module": "File::Basename",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "2.18",
+        "module": "File::Path",
+        "requirement": "2.01",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "3.91",
+        "module": "File::Spec",
+        "requirement": "3.12",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "0.2311",
+        "module": "File::Temp",
+        "requirement": "0.19",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": null,
+        "module": "File::Which",
+        "requirement": "0.05",
+        "status": "not_bundled"
+      }
+    ],
+    "nonBundledOrInsufficientModuleCount": 1,
+    "otherRelations": {
+      "build": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {},
+        "suggests": null
+      },
+      "configure": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "ExtUtils::MakeMaker": "0",
+          "POSIX": "0"
+        },
+        "suggests": null
+      },
+      "develop": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "Module::CPANTS::Analyse": "0.96",
+          "Test::CPAN::Changes": "0",
+          "Test::CheckManifest": "0",
+          "Test::Kwalitee": "0",
+          "Test::Perl::Critic": "0",
+          "Test::PerlTidy": "0",
+          "Test::Pod": "0",
+          "Test::Pod::Coverage": "0",
+          "Test::Pod::Spelling::CommonMistakes": "0",
+          "Test::Spelling": "0"
+        },
+        "suggests": null
+      },
+      "runtime": {
+        "conflicts": null,
+        "recommends": null,
+        "suggests": null
+      },
+      "test": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "Test::More": "0.9"
+        },
+        "suggests": null
+      }
+    },
+    "perlRequirement": {
+      "bundledVersion": null,
+      "module": "perl",
+      "requirement": "v5.8.3",
+      "status": "met"
+    },
+    "releaseVersion": "1.006",
+    "scope": "Declared direct runtime requires only; not a distribution count, installation, transitive dependency or safety assessment.",
+    "source": "https://www.cpan.org/authors/id/R/RE/REHSACK/File-HomeDir-1.006.meta",
+    "sourceSha256": "9269ad329b7e5e59cc0b6ba0ca209493a69409855c80cd38577c1fdba98185cc",
+    "status": "verified",
+    "targetPerl": "v5.40.1"
+  },
+  {
+    "archivePath": "R/RE/REHSACK/File-ShareDir-1.118.tar.gz",
+    "checkedAt": "2027-01-02T12:04:20.077054+00:00",
+    "coreListVersion": "5.20250118_40",
+    "coreOnly": false,
+    "coreSnapshotKnown": true,
+    "declaredModuleCount": 4,
+    "distribution": "File-ShareDir",
+    "dynamicConfig": 1,
+    "modules": [
+      {
+        "bundledVersion": "1.04",
+        "module": "Carp",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": null,
+        "module": "Class::Inspector",
+        "requirement": "1.12",
+        "status": "not_bundled"
+      },
+      {
+        "bundledVersion": "3.12",
+        "module": "File::Spec",
+        "requirement": "0.80",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "1.05",
+        "module": "warnings",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      }
+    ],
+    "nonBundledOrInsufficientModuleCount": 1,
+    "otherRelations": {
+      "build": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "ExtUtils::MakeMaker": "0",
+          "File::ShareDir::Install": "0.13"
+        },
+        "suggests": null
+      },
+      "configure": {
+        "conflicts": null,
+        "recommends": {
+          "File::ShareDir::Install": "0.08",
+          "inc::latest": "0.500"
+        },
+        "requires": {
+          "ExtUtils::MakeMaker": "0",
+          "File::ShareDir::Install": "0.13"
+        },
+        "suggests": null
+      },
+      "develop": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "File::ShareDir::Install": "0.08",
+          "Module::CPANTS::Analyse": "0.96",
+          "Test::CPAN::Changes": "0",
+          "Test::CheckManifest": "0",
+          "Test::Kwalitee": "0",
+          "Test::Perl::Critic": "0",
+          "Test::PerlTidy": "0",
+          "Test::Pod": "0",
+          "Test::Pod::Coverage": "0",
+          "Test::Pod::Spelling::CommonMistakes": "0",
+          "Test::Spelling": "0",
+          "inc::latest": "0.500"
+        },
+        "suggests": null
+      },
+      "runtime": {
+        "conflicts": null,
+        "recommends": {
+          "List::MoreUtils": "0.428",
+          "Params::Util": "1.07"
+        },
+        "suggests": null
+      },
+      "test": {
+        "conflicts": null,
+        "recommends": {
+          "CPAN::Meta": "2.11044"
+        },
+        "requires": {
+          "File::Path": "2.08",
+          "Test::More": "0.90"
+        },
+        "suggests": null
+      }
+    },
+    "perlRequirement": null,
+    "releaseVersion": "1.118",
+    "scope": "Declared direct runtime requires only; not a distribution count, installation, transitive dependency or safety assessment.",
+    "source": "https://www.cpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.meta",
+    "sourceSha256": "ff9468df37c9cd5edf6d6974a07ab3119524ff18fe446401aad6c2524fca1bbf",
+    "status": "verified",
+    "targetPerl": "v5.8.8"
+  },
+  {
+    "archivePath": "R/RE/REHSACK/File-ShareDir-1.118.tar.gz",
+    "checkedAt": "2027-01-02T12:04:20.077054+00:00",
+    "coreListVersion": "5.20250118_40",
+    "coreOnly": false,
+    "coreSnapshotKnown": true,
+    "declaredModuleCount": 4,
+    "distribution": "File-ShareDir",
+    "dynamicConfig": 1,
+    "modules": [
+      {
+        "bundledVersion": "1.54",
+        "module": "Carp",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": null,
+        "module": "Class::Inspector",
+        "requirement": "1.12",
+        "status": "not_bundled"
+      },
+      {
+        "bundledVersion": "3.91",
+        "module": "File::Spec",
+        "requirement": "0.80",
+        "status": "bundled_sufficient"
+      },
+      {
+        "bundledVersion": "1.70",
+        "module": "warnings",
+        "requirement": "0",
+        "status": "bundled_sufficient"
+      }
+    ],
+    "nonBundledOrInsufficientModuleCount": 1,
+    "otherRelations": {
+      "build": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "ExtUtils::MakeMaker": "0",
+          "File::ShareDir::Install": "0.13"
+        },
+        "suggests": null
+      },
+      "configure": {
+        "conflicts": null,
+        "recommends": {
+          "File::ShareDir::Install": "0.08",
+          "inc::latest": "0.500"
+        },
+        "requires": {
+          "ExtUtils::MakeMaker": "0",
+          "File::ShareDir::Install": "0.13"
+        },
+        "suggests": null
+      },
+      "develop": {
+        "conflicts": null,
+        "recommends": null,
+        "requires": {
+          "File::ShareDir::Install": "0.08",
+          "Module::CPANTS::Analyse": "0.96",
+          "Test::CPAN::Changes": "0",
+          "Test::CheckManifest": "0",
+          "Test::Kwalitee": "0",
+          "Test::Perl::Critic": "0",
+          "Test::PerlTidy": "0",
+          "Test::Pod": "0",
+          "Test::Pod::Coverage": "0",
+          "Test::Pod::Spelling::CommonMistakes": "0",
+          "Test::Spelling": "0",
+          "inc::latest": "0.500"
+        },
+        "suggests": null
+      },
+      "runtime": {
+        "conflicts": null,
+        "recommends": {
+          "List::MoreUtils": "0.428",
+          "Params::Util": "1.07"
+        },
+        "suggests": null
+      },
+      "test": {
+        "conflicts": null,
+        "recommends": {
+          "CPAN::Meta": "2.11044"
+        },
+        "requires": {
+          "File::Path": "2.08",
+          "Test::More": "0.90"
+        },
+        "suggests": null
+      }
+    },
+    "perlRequirement": null,
+    "releaseVersion": "1.118",
+    "scope": "Declared direct runtime requires only; not a distribution count, installation, transitive dependency or safety assessment.",
+    "source": "https://www.cpan.org/authors/id/R/RE/REHSACK/File-ShareDir-1.118.meta",
+    "sourceSha256": "ff9468df37c9cd5edf6d6974a07ab3119524ff18fe446401aad6c2524fca1bbf",
     "status": "verified",
     "targetPerl": "v5.40.1"
   }

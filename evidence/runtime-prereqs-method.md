@@ -46,3 +46,18 @@ Example with the existing Encode 3.25 capture (2026-12-29 UTC):
 v5.8.8 has three declared module names, one non-bundled (`parent`); v5.40.1
 has the same three names, all with sufficient bundled versions. These are
 CoreList observations, not execution tests.
+
+## 2027-01-02 exact-version extension / 版固定の追加検証
+
+The [four captured sidecars](runtime-prereqs-files-terminal-2027-01-02.json)
+were retrieved from the published archive paths. Two have an explicit runtime
+requires map: File-HomeDir 1.006 (7 module names, 3 insufficient/non-bundled for
+5.8.8 and 1 for 5.40.1) and File-ShareDir 1.118 (4 module names, 1 for each).
+TermReadKey 2.38 and Module-Load 0.40 have a META v2 sidecar but no declared
+runtime requires map. They remain unknown, not zero. Build/configuration and
+optional declarations are not counted. The source date and SHA are preserved.
+
+4配布の公開済み版のMETA v2を確認。HomeDirは7名中3/1、ShareDirは4名中1/1
+（Perl 5.8.8/5.40.1の順）。TermReadKeyとModule-Loadは直接実行時requiresの
+明示マップがないため未確認のまま。ビルド・設定・任意依存は別。今回の追加は
+既存掲載の透明性向上であり、新規掲載件数ではない。
