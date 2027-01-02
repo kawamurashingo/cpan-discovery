@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "sourceRevision": "c47b76540b9c446340c48afebe8744661cd8dc65",
+  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
   "observation": {
     "kind": "security",
     "candidate": "Try::Tiny",

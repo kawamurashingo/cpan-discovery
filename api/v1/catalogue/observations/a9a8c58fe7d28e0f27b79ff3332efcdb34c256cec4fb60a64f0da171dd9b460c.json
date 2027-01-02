@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::HomeDir",
+    "distribution": "File-HomeDir",
+    "version": "1.006",
+    "retrievedAt": "2026-12-30T18:01:33.652Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/REHSACK/File-HomeDir-1.006",
+        "retrievedAt": "2026-12-30T18:01:33.652Z",
+        "sha256": "24249ba8cabad05a8671ce89eec309c47552a6f9e16ce303821f2f13ca1c163c",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "File-HomeDir",
+      "version": "1.006",
+      "name": "File-HomeDir-1.006",
+      "releasedAt": "2020-09-28T14:57:05Z",
+      "declaredPerl": "v5.8.3",
+      "minimumPerl": "5.8.3"
+    },
+    "dataSha256": "e96a8d6c7bccbe0c64523813972d68207e6742f051845511a333e639fe697f80",
+    "id": "a9a8c58fe7d28e0f27b79ff3332efcdb34c256cec4fb60a64f0da171dd9b460c"
+  }
+}

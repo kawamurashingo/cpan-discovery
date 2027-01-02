@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
+  "observation": {
+    "kind": "release",
+    "candidate": "File::ShareDir",
+    "distribution": "File-ShareDir",
+    "version": "1.118",
+    "retrievedAt": "2026-12-30T18:01:50.750Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/REHSACK/File-ShareDir-1.118",
+        "retrievedAt": "2026-12-30T18:01:50.750Z",
+        "sha256": "d228e883e3520bcb1372101d38b03dbbd67d8b668d383b252a9f2887ed50a69d",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "File-ShareDir",
+      "version": "1.118",
+      "name": "File-ShareDir-1.118",
+      "releasedAt": "2020-10-21T06:15:18Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "0569f4cadc37c796c4c43b547dd728b1f6e28db93c68985da06a987dc9181a7e",
+    "id": "ec46929401daf89b3a2e2104456094bbf880e9de21e3091e514b6165d534790b"
+  }
+}

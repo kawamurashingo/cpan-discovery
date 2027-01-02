@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
+  "observation": {
+    "kind": "release",
+    "candidate": "Term::ReadKey",
+    "distribution": "TermReadKey",
+    "version": "2.38",
+    "retrievedAt": "2026-12-30T18:02:06.798Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/JSTOWE/TermReadKey-2.38",
+        "retrievedAt": "2026-12-30T18:02:06.798Z",
+        "sha256": "e1a2123f2c8389d3359e3efed66efaf5ac00e5bb474c05619e822da798721e5e",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "TermReadKey",
+      "version": "2.38",
+      "name": "TermReadKey-2.38",
+      "releasedAt": "2019-01-05T11:57:09Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "e5ea29d07b92869fd76a24bf3125a289f2a8d24037ebd10b8497c7fc624024d9",
+    "id": "c716b426ef040532cc07e00056a98f123371eed67a2f13b20745fb76351cf4bb"
+  }
+}

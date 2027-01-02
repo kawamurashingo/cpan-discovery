@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
+  "observation": {
+    "kind": "release",
+    "candidate": "Module::Load",
+    "distribution": "Module-Load",
+    "version": "0.40",
+    "retrievedAt": "2026-12-30T18:02:26.063Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://fastapi.metacpan.org/v1/release/BINGOS/Module-Load-0.40",
+        "retrievedAt": "2026-12-30T18:02:26.063Z",
+        "sha256": "283ce5d5f266e080ddcdd90b750ef23ba60c436ffff7248416b60363feb36901",
+        "httpStatus": 200
+      }
+    ],
+    "status": "observed",
+    "error": null,
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": {
+      "distribution": "Module-Load",
+      "version": "0.40",
+      "name": "Module-Load-0.40",
+      "releasedAt": "2026-12-14T09:52:15Z",
+      "declaredPerl": null,
+      "minimumPerl": null
+    },
+    "dataSha256": "83c8ae4809294b8b0265d02f0510c9531b99be44a5e87e550a0143e6c33c4f24",
+    "id": "7d67a306b863bc2f143dc11c362e3a513bd2a0c86eed2a0164911dde682ac0c2"
+  }
+}

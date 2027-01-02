@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceRevision": "02df6a3f42e7674d7bbf42235da7d0af44d6a55c",
+  "observation": {
+    "kind": "repository",
+    "candidate": "File::ShareDir",
+    "distribution": "File-ShareDir",
+    "version": "1.118",
+    "retrievedAt": "2026-12-30T18:02:06.787Z",
+    "options": {},
+    "sources": [
+      {
+        "url": "https://api.github.com/repos/perl5-utils/File-ShareDir",
+        "retrievedAt": "2026-12-30T18:02:03.440Z",
+        "sha256": "bca19a973089cab6f5ac4ba70861269d8d70931bafb4ea52207ff511fb048960",
+        "httpStatus": 403
+      },
+      {
+        "url": "https://api.github.com/repos/perl5-utils/File-ShareDir/commits?per_page=1",
+        "retrievedAt": "2026-12-30T18:02:06.787Z",
+        "sha256": "bca19a973089cab6f5ac4ba70861269d8d70931bafb4ea52207ff511fb048960",
+        "httpStatus": 403
+      }
+    ],
+    "status": "unavailable",
+    "error": "http-403",
+    "preservation": "selected factual records; original response SHA-256 retained for re-fetch verification",
+    "data": null,
+    "dataSha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "id": "8b2b65bae295265f6759805aa791d3f3d9097b1d2453e1c68aabe33c26a72cce"
+  }
+}
